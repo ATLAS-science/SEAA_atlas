@@ -1,0 +1,64 @@
+# SEAA 2006
+# source: https://dblp.org/db/conf/euromicro/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+Moving Architectural Description from Under the Technology Lamppost | Nenad Medvidovic {Nenad Medvidovic Dblpgfxbhci}
+SPI - A Role for Method Engineering | Brian Henderson-Sellers {Brian Henderson-Sellers Dblpefxfeea}
+Dependable Communication - Vision or Illusion? | Erwin P. Rathgeb {Erwin P. Rathgeb Dblpfhxbfad}
+Composing Components in Design Phase using Exogenous Connectors | Kung-Kiu Lau {Kung-Kiu Lau Dblplxkungkiulau}; Ling Ling {Ling Ling Dblpejxgdid}; Zheng Wang {Zheng Wang Dblpwxzhengwangbf}
+A Component-Based Framework for Distributed Control Systems | Christo Angelov {Christo Angelov Dblpdfxeedi}; Xu Ke {Xu Ke Dblpbhxbibc}; Krzysztof Sierszecki {Krzysztof Sierszecki Dblpbdxghej}
+A Software Component Quality Model: A Preliminary Evaluation | Alexandre Alvaro {Alexandre Alvaro Dblpaxalexandrealvaro}; Eduardo Santana de Almeida {Eduardo Santana de Almeida Dblpaxeduardosantanadealmeida}; Silvio Romero de Lemos Meira {Silvio Romero de Lemos Meira Dblpmxsrdelemosmeira}
+Practical Verification of Component Substitutability Using Subtype Relation | Premysl Brada {Premek Brada Dblpccxgdbe}; Lukas Valenta {Lukas Valenta Dblpeixdhh}
+Semantic Annotation of Software Components | Peter Graubmann {Peter Graubmann Dblpjdxcfbe}; Mikhail Roshchin {Mikhail Roshchin Dblpchxgdhi}
+Model-typed Component Interfaces | Gernot Schmoelzer {Gernot Schmoelzer Dblpefxcdhe}; Egon Teiniker {Egon Teiniker Dblpdexjj}; Christian Kreiner {Christian Kreiner Dblpehxeefc}; Michael Thonhauser {Michael Thonhauser Dblpffxcjfh}
+Efficient Performance Models in Component-Based Software Engineering | Simonetta Balsamo {Simonetta Balsamo Dblpicxgddc}; Moreno Marzolla {Moreno Marzolla Dblpidxch}; Raffaela Mirandola {Raffaela Mirandola Dblpiaxbjb}
+A Method for Component-Based Software and System Development | Denis Hatebur {Denis Hatebur Dblpffxbfga}; Maritta Heisel {Maritta Heisel Dblphxmarittaheisel}; Jeanine Souquières {Jeanine Souquières Dblpjhxcedj}
+Compositional Performance Analysis of Component-Based Systems on Heterogeneous Multiprocessor Platforms | Egor Bondarev {Egor Bondarev Dblpfcxcefa}; Michel R. V. Chaudron {Michel R. V. Chaudron Dblpcxmrvchaudron}; Peter H. N. de With {Peter H. N. de With Dblpwxpeterhndewith}
+Real-Time Modelling of Distributed Component-Based Applications | Patricia López Martínez {Patricia López Martínez Dblpeexdhgh}; Julio L. Medina {Julio L. Medina Dblpjfxdfb}; José M. Drake {José M. Drake Dblpigxbcc}
+Architecture and Performance of XML-Based Componentization of the Symbian Smartphone Platform | Szabolcs Payrits {Szabolcs Payrits Dblpbbxegce}; Péter Dornbach {Péter Dornbach Dblpdexfbff}; Gábor Márton {Gábor Márton Dblpchxbjhi}
+A UML Profile and a Methodology for Real-Time Systems Design | Cesare Bartolini {Cesare Bartolini Dblpifxghfe}; Antonia Bertolino {Antonia Bertolino Dblpadxdjbj}; Guglielmo De Angelis {Guglielmo De Angelis Dblpefxfjaa}; Giuseppe Lipari {Giuseppe Lipari Dblpcaxehcg}
+Self-adjusting Component-Based Fault Management | Rong Su {Rong Su Dblpbixgfh}; Michel R. V. Chaudron {Michel R. V. Chaudron Dblpcxmrvchaudron}
+Using WS-BPEL to Implement Software Fault Tolerance for Web Services | Glen Dobson {Glen Dobson Dblphgxedfb}
+A Modeling Paradigm for Integrated Modular Avionics Design | Abdoulaye Gamatié {Abdoulaye Gamatié Dblpgxabdoulayegamatie}; Christian Brunette {Christian Brunette Dblpfdxebjh}; Romain Delamare {Romain Delamare Dblpehxgadg}; Thierry Gautier {Thierry Gautier Dblpeixbfhf}; Jean-Pierre Talpin {Jean-Pierre Talpin Dblpegxehji}
+A Classification of Disconnected Operation Techniques | Marija Mikic-Rakic {Marija Mikic-Rakic Dblpdixgjia}; Nenad Medvidovic {Nenad Medvidovic Dblpgfxbhci}
+A Review of Negotiation Techniques in Component Based Software Engineering | John Edward Hutchinson {John Edward Hutchinson Dblpbiexgjhc}; Gerald Kotonya {Gerald Kotonya Dblpcjxcjgj}
+Visualization of Areas of Interest in Component-Based System Architectures | Heorhiy Byelas {Heorhiy Byelas Dblpchxbehd}; Egor Bondarev {Egor Bondarev Dblpfcxcefa}; Alexandru C. Telea {Alexandru C. Telea Dblptxalexandrutelea}
+State of the Art and Practice of OpenSource Component Integration | Janne Merilinna {Janne Merilinna Dblpjaxdbfe}; Mari Matinlassi {Mari Matinlassi Dblpcgxcecj}
+Building Reconfigurable Component-Based OS with THINK | Juraj Polakovic {Juraj Polakovic Dblphhxdiga}; Ali Erdem Özcan {Ali Erdem Özcan Dblpaaxdgad}; Jean-Bernard Stefani {Jean-Bernard Stefani Dblpsxjbstefani}
+Architectural Knowledge in Product Line Engineering: An Industrial Case Stu | Deepak Dhungana {Deepak Dhungana Dblpcixbfdh}; Rick Rabiser {Rick Rabiser Dblprxrickrabister}; Paul Grünbacher {Paul Grünbacher Dblpgxpgrunbacher}; Herbert Prähofer {Herbert Prähofer Dblppxherbertpraehofer}; Christian Federspiel {Christian Federspiel Dblpcbxdige}; Klaus Lehner {Klaus Lehner Dblpifxffee}
+Software In-House Integration - Quantified Experiences from Industry | Rikard Land {Rikard Land Dblplxrikardland}; Peter Thilenius {Peter Thilenius Dblpjexechd}; Stig Larsson {Stig Larsson Dblphhxbjcfyc}; Ivica Crnkovic {Ivica Crnkovic Dblpcxivicacrnkovic}
+Software Process Definition & Improvement: An Industry Report | Michael Jester {Michael Jester Dblpfixgcfe}; Herb Krasner {Herb Krasner Dblpjgxbcjg}; Dewayne E. Perry {Dewayne E. Perry Dblppxdeperry}
+Experience Report: Using Internal CMMI Appraisals to Institutionalize Software Development Performance Improvement | Fredrik Ekdahl {Fredrik Ekdahl Dblpgexchfh}; Stig Larsson {Stig Larsson Dblphhxbjcfyc}
+All Things Considered: Inspecting Statecharts by Model Transformation | Michael Breen {Michael Breen Dblpgfxeaee}
+Practical Use of Software Reliability Methods in New Product Development | Raija Suikki {Raija Suikki Dblpfaxcigb}
+Software Defect Identification Using Machine Learning Techniques | Evren Ceylan {Evren Ceylan Dblpfhxbdba}; F. Onur Kutlubay {F. Onur Kutlubay Dblpifxdadi}; Ayse Basar Bener {Ayse Basar Bener Dblpffxcjjh}
+Agile Procurement and Dynamic Value for Money to Facilitate Agile Software Projects | Diane Jamieson {Diane Jamieson Dblpabxcbdd}; Kevin Vinsen {Kevin Vinsen Dblpjaxgggd}; Guy Callender {Guy Callender Dblpaaxfgab}
+Challenges of Acquisition Planning | Onur Demirörs {Onur Demirörs Dblpeixeedi}; Çigdem Gencel {Çigdem Gencel Dblpgjxfjhc}; Ayça Tarhan {Ayça Tarhan Dblpdhxdejd}
+Value-Based Selection of Requirements Engineering Tool Support | Matthias Heindl {Matthias Heindl Dblpcexcaed}; Franz Reinisch {Franz Reinisch Dblpbhxga}; Stefan Biffl {Stefan Biffl Dblpbxstefanbiffl}; Alexander Egyed {Alexander Egyed Dblpcaxffcj}
+Quest for a Silver Bullet: Creating Software Product Value through Requirements Selection | Sebastian Barney {Sebastian Barney Dblpcfxffbc}; Aybüke Aurum {Aybüke Aurum Dblpejxbgig}; Claes Wohlin {Claes Wohlin Dblpwxclaeswohlin}
+A Five-Step Method for Value-Based Planning and Monitoring of Systems Engineering Projects | Karl W. Wagner {Karl W. Wagner Dblphfxegdj}; Walter Dürr {Walter Dürr Dblpcaxeedg}
+Special Characteristics of Software and Software Markets - Implications for Managing Software Business | Mikko Rönkkö {Mikko Rönkkö Dblpfjxjef}; Päivi Pöyry {Päivi Pöyry Dblphgxjdc}
+A Linguistic Patterns Approach for Requirements Specification | Carlos Videira {Carlos Videira Dblpigxbdah}; David de Almeida Ferreira {David de Almeida Ferreira Dblpbaxhgda}; Alberto Rodrigues da Silva {Alberto Rodrigues da Silva Dblpjjxeece}
+Analyzing Change Impact in Object-Oriented Systems | M. K. Abdi {M. K. Abdi Dblpafxdcbh}; Hakim Lounis {Hakim Lounis Dblpejxjea}; Houari A. Sahraoui {Houari A. Sahraoui Dblpsxhouariasahraoui}
+Evolving Standard Process Reference Models for Product Line Development | Christoph Hoyer {Christoph Hoyer Dblpegxeihg}; Gerhard Chroust {Gerhard Chroust Dblpcxgerhardchroust}
+OWPL: A Gradual Approach for Software Process Improvement In SMEs | Simon Alexandre {Simon Alexandre Dblpdexfice}; Alain Renault {Alain Renault Dblpcaxfggb}; Naji Habra {Naji Habra Dblpdbxicf}
+Goal-Driven Agent-Oriented Software Processes | Carlos Cares {Carlos Cares Dblpcjxcabh}; Xavier Franch {Xavier Franch Dblpfxxavierfranch}; Enric Mayol {Enric Mayol Dblpfjxjbe}; Enrique Alvarez {Enrique Alvarez Dblpbaxehjh}
+Authentication in Stealth Distributed Hash Tables | Andrew MacQuire {Andrew MacQuire Dblpdbxdeif}; Andrew Brampton {Andrew Brampton Dblpjjxejbj}; Idris A. Rai {Idris A. Rai Dblpijxehhe}; Nicholas J. P. Race {Nicholas J. P. Race Dblprxnicholasjprace}; Laurent Mathy {Laurent Mathy Dblpabxdgec}
+Characterization of a Real Internet Radio Service | David Melendi {David Melendi Dblpecxghje}; Manuel Vilas {Manuel Vilas Dblpcixbabb}; Roberto García {Roberto García Dblpehxgjcyc}; Xabiel G. Pañeda {Xabiel G. Pañeda Dblppxxabielgpaneda}; Víctor G. García {Víctor G. García Dblpbfxbahf}
+Web Services Directory Based on Peer-to-Peer Technology | Joachim Götze {Joachim Götze Dblpcbxefga}; Markus Hillenbrand {Markus Hillenbrand Dblpijxebbg}; Paul Müller {Paul Müller Dblpmxpaulmullerb}
+Heuristic Algorithms for Efficient Wireless Multimedia Network Design | Vasilios Pasias {Vasilios Pasias Dblpijxbfjg}; Dimitris A. Karras {Dimitris A. Karras Dblpkxdimitrisakarras}; Rallis C. Papademetriou {Rallis C. Papademetriou Dblpaixiia}
+Co-operative Proxy Caching Algorithms for Time-Shifted IPTV Services | Tim Wauters {Tim Wauters Dblpedxbhhb}; Wim Van de Meerssche {Wim Van de Meerssche Dblpffxedaf}; Filip De Turck {Filip De Turck Dblpdaxiii}; Bart Dhoedt {Bart Dhoedt Dblpdjxcbb}; Piet Demeester {Piet Demeester Dblpdxpietdemeester}; Tom Van Caenegem {Tom Van Caenegem Dblpigxggg}; Erwin Six {Erwin Six Dblpejxgfdf}
+Towards Ethernet-Based Wireless Mesh Networks for Fast Moving Users | Filip De Greve {Filip De Greve Dblpgdxbhec}; Wim Vandenberghe {Wim Vandenberghe Dblpfhxcgj}; Filip De Turck {Filip De Turck Dblpdaxiii}; Ingrid Moerman {Ingrid Moerman Dblphhxfdff}; Piet Demeester {Piet Demeester Dblpdxpietdemeester}
+Signalling Management to Reduce Roaming Effects over Streaming Services | Manuel Vilas {Manuel Vilas Dblpcixbabb}; Xabiel G. Pañeda {Xabiel G. Pañeda Dblppxxabielgpaneda}; David Melendi {David Melendi Dblpecxghje}; Roberto García {Roberto García Dblpehxgjcyc}; Víctor G. García {Víctor G. García Dblpbfxbahf}
+BGP-like TE Capabilities for SHIM6 | Marcelo Bagnulo {Marcelo Bagnulo Dblpaexbb}; Alberto García-Martínez {Alberto García-Martínez Dblpdfxdabb}; Arturo Azcorra {Arturo Azcorra Dblpaxarturoazcorra}
+Evaluation of an Efficient Measurement Concept for P2P Multiprotocol Traffic Analysis | Holger Bleul {Holger Bleul Dblpjfxejj}; Erwin P. Rathgeb {Erwin P. Rathgeb Dblpfhxbfad}; Stefan Zilling {Stefan Zilling Dblpdexegab}
+Adaptive Error Resilience Tools for Improving the Quality of MPEG-4 Video Streams over Wireless Channels | Angela Belda {Angela Belda Dblpghxehbe}; Juan Carlos Guerri {Juan Carlos Guerri Dblpddxeedf}; Ana Pajares {Ana Pajares Dblpidxdbej}
+A Model for Service-Oriented Communication Systems | Bernd Reuther {Bernd Reuther Dblpgbxcfdh}; Dirk Henrici {Dirk Henrici Dblpgbxeihj}
+Adaptive Hybrid Broadcast for Data Dissemination in Time-Constrained Asymmetric Communication Environments | Jesús Fernández-Conde {Jesús Fernández-Conde Dblpigxcfbh}; Daniel Mozos {Daniel Mozos Dblpghxdjji}
+Dynamic Workflow Implementation Based on Synchronizers | Janusz Borkowski {Janusz Borkowski Dblpefxfaic}; Damian Kopanski {Damian Kopanski Dblphixgcja}; Marek S. Tudruj {Marek S. Tudruj Dblphbxgefc}
+With Collaborative Task Management towards Lightweight Distributed Engineering Processes | Sabine Kolvenbach {Sabine Kolvenbach Dblpjaxeaai}; Wolfgang Gräther {Wolfgang Gräther Dblpgxwolfganggrather}; Konrad Klöckner {Konrad Klöckner Dblpecxfcbe}
+Web-Based Coordination Support in Care Planning | Kurt Sandkuhl {Kurt Sandkuhl Dblpcjxgjba}; Anders Carstensen {Anders Carstensen Dblpecxfbec}
+Ajax Security in Groupware | Michael Sonntag {Michael Sonntag Dblpddxiig}
+From PRIMI to PRIMIFaces: Technical Concepts for Selective Information Disclosure | Tom Gross {Tom Gross Dblpgxtomgross}; Christoph Oemig {Christoph Oemig Dblpdhxeeeg}

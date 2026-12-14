@@ -1,0 +1,71 @@
+# SEAA 2000
+# source: https://dblp.org/db/conf/euromicro/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+#   + 1 items of the proceedings that dblp lacks, from OpenAlex/Crossref (read 2026-12-14); authors not in dblp are written by name only
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+# left out (a message of the chairs, front matter): Workshop Chairman's Introduction
+Software product improvement with inspection. A large-scale experiment on the influence of inspection processes on defect detection in software requirements documents | Stefan Biffl {Stefan Biffl Dblpbxstefanbiffl}; Michael Halling {Michael Halling Dblpiexebi}
+Continuous Discrete-Event Simulation of a Continuous-Media Server I/O Subsystem | Michael Weeks {Michael Weeks Dblpgdxgfjgyb}; Chris Bailey {Chris Bailey Dblpdcxbiiiyc}; Reza Sotudeh {Reza Sotudeh Dblphexedfc}
+On ATM Cell Batching and Its Effects on Bus Arbitration in a Conventional Multimedia Server | Martin Maierhofer {Martin Maierhofer Dblpfexdhig}; Christopher Bailey {Chris Bailey Dblpdcxbiiiyc}
+Supporting Cooperative Learning of Process Knowledge on the World Wide Web | Weigang Wang {Weigang Wang Dblpbbxfiai}; Jörg M. Haake {Jörg M. Haake Dblphxjorgmhaake}; Jessica Rubart {Jessica Rubart Dblpdgxcihg}; Daniel A. Tietze {Daniel A. Tietze Dblpcjxfeic}
+Quality of Service Issues in Distributed Learning Environments | Colin Allison {Colin Allison Dblpcixebci}; Hamish Lawson {Hamish Lawson Dblphhxbabb}; David McKechan {David McKechan Dblpfdxfhaf}; Alan Ruddle {Alan Ruddle Dblpfjxeeje}
+An OO Model to Generate Knowledge Structures for Authoring Instructional Hypermedia | H. Ainsley {H. Ainsley Dblpadxbaai}; Claude Ghaoui {Claude Ghaoui Dblpbjxcibb}; K. Whiteley {K. Whiteley Dblpefxgjcb}
+Digital Teaching, Learning and Program Supports - An Examination of Developments for Students in Higher Education | Bob McClelland {Bob McClelland Dblphcxgafb}
+Distributed Virtual Learning Environment: A Web-Based Approach | Christos Bouras {Christos Bouras Dblpbxchristosbouras}; Alexandros Philopoulos {Alexandros Philopoulos Dblpbexejge}
+A World Wide Web Based Architecture for the Implementation of a Virtual Laboratory | Francisco J. Gómez {Francisco J. Gómez Dblpfjxcgde}; Manuel Cervera {Manuel Cervera Dblpcfaxiiig}; Javier Martínez {Javier Martínez Dblphaxcibb}
+Supporting Tele-Teaching: Visualization Aspects | Oliver Brand {Oliver Brand Dblpegxejb}; Leo Petrak {Leo Petrak Dblpjjxbea}; Dirk Sturzebecher {Dirk Sturzebecher Dblpcixeffi}; Martina Zitterbart {Martina Zitterbart Dblpzxmzitterbart}
+Web Page Reuse Techniques: A Dynamic Referential Navigational Guide | Eng Huat Ng {Eng Huat Ng Dblpbgxghef}; Stu Wade {Stu Wade Dblpibxbeig}; Claude Ghaoui {Claude Ghaoui Dblpbjxcibb}
+Dynamic Reference to Support Authoring of Web Based Material | Vassilis Konstandinidis {Vassilis Konstandinidis Dblpgaxehfb}; Eng Huat Ng {Eng Huat Ng Dblpbgxghef}; Claude Ghaoui {Claude Ghaoui Dblpbjxcibb}
+Experience with the GESTALT On-Line Learning Support System | Almerindo Graziano {Almerindo Graziano Dblpbdxgdhd}; Paolo Maresca {Paolo Maresca Dblpjdxbcaj}; Stefano Russo {Stefano Russo Dblpcaxggf}
+A Universal Framework for Managing Metadata in the Distributed Dragon Slayer System | Horst F. Wedde {Horst F. Wedde Dblpwxhorstwedde}; Jens-Oliver P. Siepmann {Jens-Oliver P. Siepmann Dblpejxbgae}
+Agent-Based Adaptive Selection and Interaction to Z39.50 Servers | Camino Fernández {Camino Fernández Dblpgfxgcgi}; Ignacio Aedo {Ignacio Aedo Dblpaxignacioaedo}; Paloma Díaz {Paloma Díaz Dblpjaxgagh}; Vicente Matellán {Vicente Matellán Dblphexfbje}
+Visualizing Queries in a Distributed Digital Library System | László Kovács {László Kovács Dblpfjxbabj}; András Micsik {András Micsik Dblpifxcdic}; Balázs E. Pataki {Balázs E. Pataki Dblpjbxdghi}
+Verifying Sequence and Content for Safety Critical Hypermedia Systems | R. M. Newman {R. M. Newman Dblpnxrmnewman}
+Surfing the Web Using a Telephone Set | Chung-Ming Huang {Chung-Ming Huang Dblpdaxefag}; Ming-Yuhe Jang {Ming-Yuhe Jang Dblpgixghba}
+TITANS: A Component based Authoring Environment using XML to Facilitate Low Cost, High Quality Entry of the SME to E-Commerce | Colin C. Charlton {Colin C. Charlton Dblphgxcidi}; Janet Little {Janet Little Dblpcixdeda}; Ian Finch {Ian Finch Dblpjfxbhbf}; Irene Neilson {Irene Neilson Dblpjbxbifc}
+Designing Electronic Shops, Persuading Consumers to Buy | Claire Dormann {Claire Dormann Dblpicxddde}
+An Architecture for Virtual Reality, Audio, Video, Text & Document Handling in Applications Supporting Multi-Person Interactions | Samuli Pekkola {Samuli Pekkola Dblpcixefjb}; Mike Robinson {Mike Robinson Dblpahxgfhb}; Jonni Korhonen {Jonni Korhonen Dblpbhxdced}; Saku Hujala {Saku Hujala Dblpbfxbieg}; Tero Toivonen {Tero Toivonen Dblpfcxcbgf}; Markku-Juhani Olavi Saarinen {Markku-Juhani Olavi Saarinen Dblpigxjhjf}
+A Multi-Paradigm Layered Architecture for Synchronous Distance Learning | Khalil Drira {Khalil Drira Dblpaixbjde}; Thierry Villemur {Thierry Villemur Dblpjfxdhfb}; Véronique Baudin {Véronique Baudin Dblpjhxbjji}; Michel Diaz {Michel Diaz Dblpdfxejdf}
+An Object-Oriented Modelling of Co-operative Multimedia Systems | Gladys Diaz {Gladys Diaz Dblphjxghed}; Jean-Pierre Thomesse {Jean-Pierre Thomesse Dblpejxbied}; Zoubir Mammeri {Zoubir Mammeri Dblpedxfjea}
+Configuration of Network Architectures for Co-operative Systems | Houssein Adoud {Houssein Adoud Dblpjaxbcec}; Eric Rondeau {Eric Rondeau Dblpibxeeie}; Thierry Divoux {Thierry Divoux Dblpfaxdcfi}
+A Coordination Architecture for Internet Groupwork | Hans-Peter Dommel {Hans-Peter Dommel Dblpehxgigh}; J. J. Garcia-Luna-Aceves {J. J. Garcia-Luna-Aceves Dblpgxjjgarcialunaaceves}
+Evaluation of Pre-Developed Software for Usage in Safety-Critical Systems | Francesca Saglietti {Francesca Saglietti Dblpadxgiia}
+Deriving the Optimal Structure of N-Version Software under Resource Requirements and Cost/Timing Constraints | Igor V. Kovalev {Igor V. Kovalev Dblpbgdxchcd}; Karl-Erwin Großpietsch {Karl-Erwin Großpietsch Dblpibxgjid}
+'Alternative' Transportation Systems: Telematics Solutions? A Historical Overview and Present/Future Solutions for Dependable and Competitive Environments | Erwin Schoitsch {Erwin Schoitsch Dblpffxcihf}
+Logic Representation of Programs to Detect Arithmetic Anomalies | Fevzi Belli {Fevzi Belli Dblphexedcb}; Thomas Illgen {Thomas Illgen Dblpiexgbac}
+Software Testing Concept Used for MAS/C-Compiler | Miroslav Popovic {Miroslav Popovic Dblpgfxbbfh}; Vladimir Kovacevic {Vladimir Kovacevic Dblpcgxgfbf}; Miodrag R. Temerinac {Miodrag R. Temerinac Dblpbcixiiff}
+Integrating Groupware and CASE Capabilities for Improving Stakeholder Involvement in Requirements Engineering | Paul Grünbacher {Paul Grünbacher Dblpgxpgrunbacher}
+Process View on the Software Contracting In the Internet Business | Juhani Warsta {Juhani Warsta Dblpfgxdfbf}; Veikko Seppänen {Veikko Seppänen Dblpjexehhf}
+Is Management Commitment a Necessity After All in Software Process Improvement? | Pekka Abrahamsson {Pekka Abrahamsson Dblphbxfiaj}
+Computer Models for Strategic Business Process Optimization | Volkmar H. Haase {Volkmar H. Haase Dblpchxbghi}
+Software Product Improvement with Inspection | Stefan Biffl {Stefan Biffl Dblpbxstefanbiffl}; Michael Halling {Michael Halling Dblpiexebi}
+A New Perspective on Formal Testing Method for Real-Time Software | Jin-Cherng Lin {Jin-Cherng Lin Dblpcfxbibf}; Ian Ho {Ian Ho Dblpejxedai}
+Real-Time Visualisation of Object Structures for Semantic Validation | Peter R. Dietmüller {Peter R. Dietmüller Dblpibxbcd}; Markus Jöbstl {Markus Jöbstl Dblpfcxgfce}; Jörg R. Mühlbacher {Jörg R. Mühlbacher Dblpmxjorgrmuhlbacher}; W. Zwicknagl {W. Zwicknagl Dblpfexdhdi}
+Using Cost of Software Quality for a Process Improvement Initiative | Onur Demirörs {Onur Demirörs Dblpeixeedi}; Özkan Yildiz {Özkan Yildiz Dblpfexccei}; A. Selçuk Güceglioglu {A. Selçuk Güceglioglu Dblphfxegbc}
+Obstacles in Software Process Technology Evolution: Analysis of the Code Generation Case | Veikko Seppänen {Veikko Seppänen Dblpjexehhf}
+Tailoring ISO/IEC 12207 for Instructional Software Development | Onur Demirörs {Onur Demirörs Dblpeixeedi}; Elif Demirörs {Elif Demirörs Dblpjaxgija}; Ayça Tarhan {Ayça Tarhan Dblpdhxdejd}; Ali Yildiz {Ali Yildiz Dblpadxjaf}
+From VSC Attributes and Characteristics to SCM Challenges | Tua Rahikkala {Tua Rahikkala Dblpbexcecj}; Veikko Seppänen {Veikko Seppänen Dblpjexehhf}
+Chair's Introduction: European Software Day | Gerhard Chroust {Gerhard Chroust Dblpcxgerhardchroust}
+Using Rising Pitch as a Communication Metaphor: An Empirical Investigation | Dimitrios I. Rigas {Dimitrios I. Rigas Dblprxdimitrisirigas}; James L. Alty {James L. Alty Dblpedxdhbf}
+On the Computation Time of Three-Dimensional Digital Waveguide Mesh Acoustic Models | Guilherme Campos {Guilherme Campos Dblpacxgebf}; David M. Howard {David M. Howard Dblpjhxghggyb}
+Music Tagging Type Definitions: Systems for Music Representation and Retrieval | Carola Boehm {Carola Boehm Dblpffxbagb}; Donald MacLellan {Donald MacLellan Dblpfbxbbad}
+The Art of Rendering Sounds from Emergent Behaviour: Cellular Automata Granular Synthesis | Eduardo Reck Miranda {Eduardo Reck Miranda Dblpiexhfc}
+Real-Time Interfaces for Speech and Singing | Andy Hunt {Andy Hunt Dblpjfxbhcf}; David M. Howard {David M. Howard Dblpjhxghggyb}; Jim Worsdall {Jim Worsdall Dblpjgxfbch}
+Music Therapy and Electronic Technology | Andy Hunt {Andy Hunt Dblpjfxbhcf}; Ross Kirk {Ross Kirk Dblpghxegcd}; Mary Abbotson {Mary Abbotson Dblpcaxgabe}; Raymond Abbottson {Raymond Abbottson Dblpaaxgabh}
+Developing ICU-Talk - A Computer based Communication Aid for Patients in Intensive Care | Andrew Judson {Andrew Judson Dblpjxajudson}; Ian W. Ricketts {Ian W. Ricketts Dblpcexfegc}; Annalu Waller {Annalu Waller Dblpeaxdifa}; Norman Alm {Norman Alm Dblpcjxbgd}; Brian Gordon {Brian Gordon Dblpaixebgg}; Fiona MacAulay {Fiona MacAulay Dblpfbxhadg}; Jan K. Brodie {Jan K. Brodie Dblphjxdjdd}; Maria Etchels {Maria Etchels Dblpiaxcefe}; Audrey Warden {Audrey Warden Dblpjhxcicd}; Alfred J. Shearer {Alfred J. Shearer Dblphjxgege}
+The Role of Gesture in Environmental Control | Ross Kirk {Ross Kirk Dblpghxegcd}; Andy Hunt {Andy Hunt Dblpjfxbhcf}; Mark Hildred {Mark Hildred Dblphfxbagh}; Adrian Verity {Adrian Verity Dblpfbxdaaj}
+Java Interface to Human Anatomy Knowledge | Pietro Cerveri {Pietro Cerveri Dblpdjxdeee}; Marco Masseroli {Marco Masseroli Dblpdcxbadf}; Francesco Pinciroli {Francesco Pinciroli Dblpdcxecef}
+The Real Value of Statistics in Health Informatics. An Introduction to Bayesian Methods | Philip Young {Philip Young Dblpfgxcjjg}
+HOMER-D: A European Funded Project - From Conception to Implementation | C. A. Skouras {C. A. Skouras Dblpegxbbci}
+Automated Scoring of a Neuropsychological Test: The Rey Osterrieth Complex Figure | Richard Canham {Richard Canham Dblphcxfhgh}; Stephen L. Smith {Stephen L. Smith Dblpiaxgahiyc}; Andrew M. Tyrrell {Andrew M. Tyrrell Dblptxamtyrrell}
+Computer Analysis of Handwriting Dynamics during Dopamimetic Tests in Parkinson's Disease | W. G. K. Cobbah {W. G. K. Cobbah Dblphhxbai}; Michael C. Fairhurst {Michael C. Fairhurst Dblpgbxfij}
+The Development of a Portable Real-Time Display of Voice Source Characteristics | S. V. Batty {S. V. Batty Dblpbcxdjci}; Paul Edwin Garner {Paul Edwin Garner Dblpifxfjah}; David M. Howard {David M. Howard Dblpjhxghggyb}; P. Turner {P. Turner Dblpcbxdifj}; A. D. White {A. D. White Dblpcexcdji}
+Tumor Recognition in Endoscopic Video Images Using Artificial Neural Network Architectures | S. A. Karkanis {S. A. Karkanis Dblpkxsakarkanis}; Dimitrios K. Iakovidis {Dimitrios K. Iakovidis Dblpdcxgjdf}; Dimitrios E. Maroulis {Dimitrios E. Maroulis Dblpmxdimitriosemaroulis}; Nikiforos G. Theofanous {Nikiforos G. Theofanous Dblpcexgfgb}; George D. Magoulas {George D. Magoulas Dblpmxgeorgedmagoulas}
+Quantative 3D Modelling of the Left Ventrical from Ultrasound Images | B. C. Scowen {B. C. Scowen Dblpjixeddf}; Stephen L. Smith {Stephen L. Smith Dblpiaxgahiyc}; M. A. Vannan {M. A. Vannan Dblpfbxeiba}
+Automated Extraction of Image Segments from Clinically Diagnostic Hand-Drawn Geometric Shapes | Richard M. Guest {Richard M. Guest Dblpgxrichardmguest}; Michael C. Fairhurst {Michael C. Fairhurst Dblpgbxfij}; Jonathan M. Potter {Jonathan M. Potter Dblpgxjonathanmpotter}
+Bio-Inspired Systems: The Future for Medical Informatics? | Andrew M. Tyrrell {Andrew M. Tyrrell Dblptxamtyrrell}
+Parallel Multiplier Designs Utilizing A Non-Binary Logic Scheme | Rong Lin {Rong Lin Dblpacxebha}
+A Novel Suite of Tests for Evaluating One-Way Hash Functions for Electronic Commerce Applications | Dimitris A. Karras {Dimitris A. Karras Dblpkxdimitrisakarras}; Vasilios Zorkadis {Vasilios Zorkadis Dblpgfxgfbi}
+Efficient Image Compression of Medical Images Using the Wavelet Transform and Fuzzy c-means Clustering on Regions of Interest | Dimitris A. Karras {Dimitris A. Karras Dblpkxdimitrisakarras}; S. A. Karkanis {S. A. Karkanis Dblpkxsakarkanis}; Dimitrios E. Maroulis {Dimitrios E. Maroulis Dblpmxdimitriosemaroulis}

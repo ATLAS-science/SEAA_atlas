@@ -1,0 +1,104 @@
+# SEAA 1998
+# source: https://dblp.org/db/conf/euromicro/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+Simulation of a Component-Oriented Voter Library for Dependable Control Applications | Gholamreza Latif Shabgahi {Gholamreza Latif Shabgahi Dblphaxiibc}; Julian M. Bass {Julian M. Bass Dblpjcxfgdd}; Stuart Bennett {Stuart Bennett Dblpgfxejfi}
+The EFTOS Voting Farm: A Software Tool for Fault Masking in Message Passing Parallel Environments | Vincenzo De Florio {Vincenzo De Florio Dblpefxbeje}; Geert Deconinck {Geert Deconinck Dblpdxgeertdeconinck}; Rudy Lauwereins {Rudy Lauwereins Dblpffxfhgg}
+Generating Multiple Diverse Software Versions with Genetic Programming | Robert Feldt {Robert Feldt Dblpjhxidb}
+An Experimental Study about Diskless Checkpointing | Luís Moura Silva {L.M. Silva Dblpjexehde}; João Gabriel Silva {João Gabriel Silva Dblpbcxecd}
+Distributed Checkpoint Algorithms to Avoid Roll-Back Propagation | Franco Zambonelli {Franco Zambonelli Dblpfexdbea}
+Dynamic Acceptance Tests for Complex Controllers | R. Stroph {R. Stroph Dblpdaxdbed}; T. Clarke {T. Clarke Dblpfgxfaj}
+Fault Injection into VHDL Models: Analysis of the Error Syndrome of a Microcomputer System | Daniel Gil {Daniel Gil Dblpcfxbabh}; Juan Carlos Baraza {Juan Carlos Baraza Dblpbixehg}; J. V. Busquets {J. V. Busquets Dblpfjxfefc}; Pedro J. Gil {Pedro J. Gil Dblpifxdfia}
+On-the-Fly Model Checking of Program Runs for Automated Debugging | Maximilian Frey {Maximilian Frey Dblpaexdhge}; Bernd-Holger Schlingloff {Bernd-Holger Schlingloff Dblpghxehah}
+On the Effectiveness of Slicing Hierarchical State Machines: A Case Study | Mats Per Erik Heimdahl {Mats Per Erik Heimdahl Dblpgixgfe}; Jeffrey M. Thompson {Jeffrey M. Thompson Dblpcixgeje}; Michael W. Whalen {Michael W. Whalen Dblphaxfbij}
+Engineering Safe, Real-Time Distributed Control Systems | Peter R. Croll {Peter R. Croll Dblpbexfaej}; Chris Rudram {Chris Rudram Dblpjexefhi}; Colin Chambers {Colin Chambers Dblpaixddab}; Naoshi Uchihira {Naoshi Uchihira Dblpjbxeagj}
+Towards Standard-Based Specification and Design of Embedded Real-Time Systems | Roman Gumzej {Roman Gumzej Dblpijxfjai}; Matjaz Colnaric {Matjaz Colnaric Dblpchxcdee}; Domen Verber {Domen Verber Dblpdhxdibj}; Wolfgang A. Halang {Wolfgang A. Halang Dblpijxfaac}
+A 32-Bit Risc Processor with Concurrent Error Detection | Ali Maamar {Ali Maamar Dblpjdxcaij}; G. Russell {G. Russell Dblpifxbjfi}
+An Experimental Investigation of Message Latencies in the Totem Protocol in the Presence of Faults | Holger Karl {Holger Karl Dblpkxholgerkarl}; Matthias Werner {Matthias Werner Dblpafxjjgyb}; Lars Küttner {Lars Küttner Dblpcaxihd}
+Approaches for Scheduling of Triggered Transactions in Real-Time Active Database Systems | Kam-yiu Lam {Kam-yiu Lam Dblpbdxfhhb}; Tony S. H. Lee {Tony S. H. Lee Dblpfdxbgfh}
+Multi-View Specification of CSCW Applications | Marjeta Frey-Pucko {Marjeta Frey-Pucko Dblpiixjhg}; Maximilian Frey {Maximilian Frey Dblpaexdhge}
+Modeling and Querying Video Databases | Cyril Decleir {Cyril Decleir Dblpbbxcjcc}; Mohand-Said Hacid {Mohand-Said Hacid Dblphxmohandsaidhacid}; Jacques Kouloumdjian {Jacques Kouloumdjian Dblpagxdheb}
+Modeling Client/Server Interactions by Means of Dynamic Systems | F. Calzolari {F. Calzolari Dblpfexgfbc}; Paolo Tonella {Paolo Tonella Dblpfexchde}
+A Master-Medium-Based Interactive Synchronization Control Scheme for Distributed Multimedia Systems | Chung-Ming Huang {Chung-Ming Huang Dblpdaxefag}; Chian Wang {Chian Wang Dblpjixdaji}; Cheng-Yi Kuo {Cheng-Yi Kuo Dblpeexcigd}
+Improved Multimedia Server I/O Subsystems | Michael Weeks {Michael Weeks Dblpgdxgfjgyb}; Hadj Batatia {Hadj Batatia Dblpgjxdfih}; Reza Sotudeh {Reza Sotudeh Dblphexedfc}
+Address Resolution Model and Traffic Control for Multimedia Data Transmission with QoS Guarantees between ATM and Ethernet | Yu-Chang Chen {Yu-Chang Chen Dblpjhxdihj}; Chien-Chih Chang {Chien-Chih Chang Dblpehxcjje}; Wen-Shyong Hsieh {Wen-Shyong Hsieh Dblpcgxcgdg}; Chu-Sing Yang {Chu-Sing Yang Dblpfaxgfbg}
+Real-Time Disparity Information Compression in 3D Teleconferencing Systems | Dionysis Papadimatos {Dionysis Papadimatos Dblpchxcgcf}; Theodore Antonakopoulos {Theodore Antonakopoulos Dblpbaxcae}; Vassilios Makios {Vassilios Makios Dblpfbxga}
+Comparison between Optical SCM Systems for Multimedia Applications | Silvello Betti {Silvello Betti Dblpccxdfgd}; E. Bravi {E. Bravi Dblpagxcbib}; M. Giaconi {M. Giaconi Dblpiexfgjh}
+Dealing with One-Timer-Documents in Web Caching | Adam Belloum {Adam Belloum Dblpccxgdac}; Louis O. Hertzberger {Louis O. Hertzberger Dblphxlohertzberger}
+Efficient Memory Management in VOD Disk Array Servers Using Per-Storage-Device Buffering | Alberto García-Martínez {Alberto García-Martínez Dblpdfxdabb}; Jesús Fernández-Conde {Jesús Fernández-Conde Dblpigxcfbh}; Ángel Viña {Ángel Viña Dblpdjxbihj}
+The Sum-Absolute-Difference Motion Estimation Accelerato | Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}; Edwin A. Hakkennes {Edwin A. Hakkennes Dblpiexcdgg}; J. S. S. M. Wong {J. S. S. M. Wong Dblpdixfice}; Gerald G. Pechanek {Gerald G. Pechanek Dblpedxcbfb}
+Dimensioning of a Multimedia Switching Bus | Kimmo Kaario {Kimmo Kaario Dblpdaxbje}; Pertti Raatikainen {Pertti Raatikainen Dblpbhxbhbe}
+Retransmission Scheme for MPEG Streams in Mission Critical Multimedia Applications | Sugh-Hoon Lee {Sugh-Hoon Lee Dblpgexcidf}; Sungyoung Lee {Sungyoung Lee Dblpaixfhdgyb}
+PROMIS: A Reliable Real-Time Network Management Tool for Wide Area Networks | Eduardo Magaña {Eduardo Magaña Dblpiixbhjh}; Javier Aracil {Javier Aracil Dblpbdxgehg}; Jesús E. Villadangos {Jesús E. Villadangos Dblphexbhai}
+Design and Performance Evaluation of a Buffer Replacement Algorithm Utilizing Reference Interval Information | Jeong-Gook Koh {Jeong-Gook Koh Dblpdexjhi}; Gil-Yong Kim {Gil-Yong Kim Dblpgbxfdcb}
+Broadband Services in the Access Network: A Technical-Economic Comparison of Wired and Wireless Systems | Gaetano Vespasiano {Gaetano Vespasiano Dblpeixgaef}; Maria Stella Iacobucci {Maria Stella Iacobucci Dblpgcxccdb}; Pasquale Palma {Pasquale Palma Dblpajxciec}
+Designing Interactive Multimedia Learning Systems on the Web Using a New Graphical Navigational Design Technique | Eng Huat Ng {Eng Huat Ng Dblpbgxghef}; Stu Wade {Stu Wade Dblpibxbeig}
+Experiments with MHEG Player/Studio: An Interactive Hypermedia Visualization and Authoring System | Seungtaek Oh {Seungtaek Oh Dblphfxdcje}; Yung Yi {Yung Yi Dblpabxgg}; Seunghoon Jeong {Seunghoon Jeong Dblphcxbjbb}; Yanghee Choi {Yanghee Choi Dblpicxcaii}; Younghwa Ko {Younghwa Ko Dblpdbxgjdj}
+Integration of Image Processing and Automated Testing in a Manufacturing Client-Server Network | Perfecto Mariño {Perfecto Mariño Dblpmxpmarinoe}; Miguel Angel Domínguez {Miguel Angel Domínguez Dblpggxgjga}
+Using Sound to Communicate Program Execution | Dimitrios I. Rigas {Dimitrios I. Rigas Dblprxdimitrisirigas}; James L. Alty {James L. Alty Dblpedxdhbf}
+Image Compression Using the Wavelet Transform on Textural Regions of Interest | Dimitris A. Karras {Dimitris A. Karras Dblpkxdimitrisakarras}; S. A. Karkanis {S. A. Karkanis Dblpkxsakarkanis}; Basil G. Mertzios {B.G. Mertzios Dblpmxbasilgmertzios}
+A Methodology for Design of Large Hypermedia Systems | Bob Newman {B. Newman Dblpabxcgcg}
+Novel Internal Units for a Neural Network Based Adaptive Fuzzy Inference Systems | Nigel Steele {Nigel Steele Dblpcixcefg}; Andrej Dobnikar {Andrej Dobnikar Dblpidxcjib}
+A Transparent and Flexible Development Environment for Rapid Design of Cognitive Systems | Andreas König {Andreas König Dblpgbxdbaiyb}; Michael Eberhardt {Michael Eberhardt Dblpedxdgji}; Robert Wenzel {Robert Wenzel Dblpddxdjea}
+On Function Approximators Implementable as Layered Neural Networks | Ion Ciuca {Ion Ciuca Dblpijxfdja}
+On Feature Selection Methods in the Application of Neural Networks to Social Sciences | Dimitris A. Karras {Dimitris A. Karras Dblpkxdimitrisakarras}; I. J. Marmatsouri {I. J. Marmatsouri Dblpafxfgbe}; E. J. Hatzakis {E. J. Hatzakis Dblpidxedhi}; N. Paritsis {N. Paritsis Dblpghxdgai}
+Implementation of a RBF Network Based on Possibilistic Reasoning | Peter Glösekötter {Peter Glösekötter Dblphaxfhig}; Andreas Kanstein {Andreas Kanstein Dblpijxgbhe}; Stefan Jung {Stefan Jung Dblpabxghdf}; Karl Goser {Karl Goser Dblpdaxghia}
+A Novel Neural Network Training Technique Based on a Multi-Algorithm Constrained Optimization Strategy | Dimitris A. Karras {Dimitris A. Karras Dblpkxdimitrisakarras}; Isaac E. Lagaris {Isaac E. Lagaris Dblpbdxjjb}
+FPGA Based Implementation of a Hopfield Neural Network for Solving Constraint Satisfaction Problems | David Abramson {David Abramson Dblpajxgcad}; Kate A. Smith {Kate A. Smith Dblpsxkateasmith}; Paul Logothetis {Paul Logothetis Dblpbcxbfcd}; David J. Duke {David J. Duke Dblpajxbjif}
+Hybrid Number Representation for the FPGA-Realization of a Versatile Neuro-Processor | Harald Wüst {Harald Wüst Dblpabxeahd}; Klaus Kasper {Klaus Kasper Dblpjdxedfa}; Herbert Reininger {Herbert Reininger Dblpgaxbedh}
+Genetic Algorithm with Multistart Search for the p-Hub Median Problem | Melquíades Pérez Pérez {Melquíades Pérez Pérez Dblpcixcjbj}; Francisco Almeida {Francisco Almeida Dblpaaxcghb}; J. Marcos Moreno-Vega {J. Marcos Moreno-Vega Dblpbaxecbf}
+A Genetic Algorithm for Scheduling Tasks in a Real-Time Distributed System | Yannick Monnier {Yannick Monnier Dblphbxdbfe}; Jean-Pierre Beauvais {Jean-Pierre Beauvais Dblpbaxcchf}; Anne-Marie Déplanche {Anne-Marie Déplanche Dblpahxbej}
+Solving the Satisfiability Problem by a Parallel Celluar Genetic Algorithm | Gianluigi Folino {Gianluigi Folino Dblpfxgianluigifolino}; Clara Pizzuti {Clara Pizzuti Dblppxclarapizzuti}; Giandomenico Spezzano {Giandomenico Spezzano Dblpbaxdhj}
+Where is Knowledge in Computational Intelligence?: On the Reduction of the Knowledge Level to the Level Below | José Mira {José Mira Dblpmxjosemira}; Juan Carlos Herrero {Juan Carlos Herrero Dblpiaxcjjg}; Ana E. Delgado García {Ana E. Delgado García Dblpdxanaedelgado}
+A Fast Metric Approach to Feature Subset Selection | Tony Y. T. Chan {Tony Y. T. Chan Dblpdbxbife}
+An Abductive Method for Solving a Treatment Problem | Samuel Túnez {Samuel Túnez Dblpddxgiah}; Roque Marín {Roque Marín Dblpdexgeje}; Isabel María del Águila {Isabel María del Águila Dblpddxbfic}; Alfonso Bosch {Alfonso Bosch Dblpjjxibg}; Manuel Torres {Manuel Torres Dblptxmtorres}
+Improving the Performance of Fuzzy Systems by Using Local Partitioning | Jouni Raitamäki {Jouni Raitamäki Dblpgjxdege}
+A Structured Approach to Software Process Modelling | Xavier Franch {Xavier Franch Dblpfxxavierfranch}; Josep M. Ribó Balust {Josep M. Ribó Balust Dblphjxeejd}
+Towards Continuous Process Development: Designing SQA Function for Large Organisation Needs | Tapani Kilpi {Tapani Kilpi Dblpdgxfiah}
+Process-Product Unification in a Decentralized Environment: A Status Report | Akif Günes Koru {Akif Günes Koru Dblpebxffea}; Elif Demirörs {Elif Demirörs Dblpjaxgija}; Onur Demirörs {Onur Demirörs Dblpeixeedi}
+Process Improvement by Change of Paradigm in an Agriculture Company | R. Maier {R. Maier Dblpfdxcbhd}
+Managing Change in Software Development Using a Process Improvement Approach | W. Lam {W. Lam Dblphdxfgah}; V. Shankararaman {V. Shankararaman Dblphixbeda}
+CMOS - Change Management Of Software ESSI PIE nr. 23661 | Emilio Benedetti {Emilio Benedetti Dblpabxgfi}; Luisa Consolini {Luisa Consolini Dblpfaxhadh}
+A Change Process Model in an SCM Tool | Ivica Crnkovic {Ivica Crnkovic Dblpcxivicacrnkovic}
+Measuring the Effectiveness of Introducing New Methods in the Software Development Process | Michael Winokur {Michael Winokur Dblpahxgidf}; Arie Grinman {Arie Grinman Dblpbjxhcf}; Israel Yosha {Israel Yosha Dblpacxejjf}; Reuven Gallant {Reuven Gallant Dblpddxfecg}
+Software Process Improvement Planning with Neural Networks | Volkmar H. Haase {Volkmar H. Haase Dblpchxbghi}
+An Approach to Schedule Estimation and Tracking for Rapid Development Projects | Ignac Lovrek {Ignac Lovrek Dblpdbxijh}; Vjekoslav Sinkovic {Vjekoslav Sinkovic Dblpabxdehg}; Dejan Grahovac {Dejan Grahovac Dblpidxbdib}; Antun Caric {Antun Caric Dblpdcxfbba}
+Performance and Quality Aspects of Virtual Software Enterprises | Klaus D. Zesar {Klaus D. Zesar Dblpbexbibc}; Michael Zechner {Michael Zechner Dblpifxggib}; Peter Salhofer {Peter Salhofer Dblpjexdhdi}; Gerhard Schuster {Gerhard Schuster Dblpjfxghee}; Gerfried Muelleitner {Gerfried Muelleitner Dblpagxfffb}
+Test Tools for the Year 2000 Challenges | Hareton K. N. Leung {Hareton K. N. Leung Dblplxharetonknleung}
+Pragmatic Method for Interoperability Test Suite Derivation | Mazen Malek {Mazen Malek Dblpggxfdei}; Sarolta Dibuz {Sarolta Dibuz Dblpiixbigg}
+Test Selection Based on Implementation Specification | V. V. Ostapenko {V. V. Ostapenko Dblpbaxdhhg}
+Software Quality Assurance - Concepts and Misconceptions | Per Runeson {Per Runeson Dblpcexce}; Peter Isacsson {Peter Isacsson Dblphixdhfc}
+Does ISO 9001 Increase Software Development Maturity? | Anne Mette Jonassen Hass {Anne Mette Jonassen Hass Dblpfaxgcia}; Jørn Johansen {Jørn Johansen Dblpdexeeca}; Jan Pries-Heje {Jan Pries-Heje Dblpefxfihj}
+Practical Aspects on the Assessment of a Review Process | Janne Kiiskilä {Janne Kiiskilä Dblpgjxbbaf}
+Software Development Process Improvements by Metrics - A Taming of Chaos | Hans Erik Stokke {Hans Erik Stokke Dblpidxfgbd}
+A Survey of European Reuse Experiences: Initial Results | Michel Ezran {Michel Ezran Dblpbfxgfed}; Maurizio Morisio {Maurizio Morisio Dblpmxmauriziomorisio}; Colin Tully {Colin Tully Dblpidxgaej}
+A Multi-Tiered Classification Scheme for Component Retrieval | Ewan Smith {Ewan Smith Dblpfexdjf}; Adil Al-Yasiri {Adil Al-Yasiri Dblpfhxbijj}; Madjid Merabti {Madjid Merabti Dblpcjxdiei}
+A Reuse-Based Software Process Based on Domain Analysis and OO Framework | Elisabetta Morandin {Elisabetta Morandin Dblpaaxebfa}; Gianfranco Stellucci {Gianfranco Stellucci Dblpagxdabh}; Francesco Baruchelli {Francesco Baruchelli Dblpdaxiaf}
+A Product-Process Dependency Definition Method | Dirk Hamann {Dirk Hamann Dblphhxgfi}; Janne Järvinen {Janne Järvinen Dblpbjxdjej}; Andreas Birk {Andreas Birk Dblpbxandreasbirkaaab}; Dietmar Pfahl {Dietmar Pfahl Dblppxdietmarpfahl}
+Product-Based Software Process Improvement for Embedded Systems | Jorma Taramaa {Jorma Taramaa Dblpchxebcd}; Munish Khurana {Munish Khurana Dblpjexcjbf}; Pasi Kuvaja {Pasi Kuvaja Dblpedxhaci}; Jari Lehtonen {Jari Lehtonen Dblpaixjdj}; Markku Oivo {Markku Oivo Dblpejxciab}; Veikko Seppänen {Veikko Seppänen Dblpjexehhf}
+The Improvement of a Software Design Methodology by Encapsulating Knowledge from Code | Barry McCollum {Barry McCollum Dblpidxbgha}; Vaughan Purnell {Vaughan Purnell Dblpafxbchd}; Patrick H. Corr {Patrick H. Corr Dblphfxdfhc}; Peter Milligan {Peter Milligan Dblpcfxede}
+Improvement of Control Software for Automatic Logistic Systems Using Executable Environment Models | Christian Kreiner {Christian Kreiner Dblpehxeefc}; Christian Steger {Christian Steger Dblpfaxecdd}; Reinhold Weiss {Reinhold Weiss Dblpidxgche}
+From Design to Implementation Using the Parallel Program Generator | José R. P. Ribeiro {José R. P. Ribeiro Dblpgcxbida}; Nilton C. da Silva {Nilton C. da Silva Dblpbixfafe}; Roxana G. Morón {Roxana G. Morón Dblpaixcfid}; Célio Estevan Morón {Célio Estevan Morón Dblpbexdeeb}
+The World Wide Wait: Where Does the Time Go? | Colin Allison {Colin Allison Dblpcixebci}; Martin Bramley {Martin Bramley Dblpaixfbgf}; Jose Serrano {Jose Serrano Dblpdhxehdb}
+Two-Level Communication Protocol for a Web Operating System (WOS?) | Gilbert Babin {Gilbert Babin Dblpgaxdiba}; Peter G. Kropf {Peter G. Kropf Dblpkxpgkropf}; Herwig Unger {Herwig Unger Dblpajxcfaf}
+Wide-Area High-Performance Computing Using Workstations | Djamshid Tavangarian {Djamshid Tavangarian Dblpdcxgfh}; Peter Eschholz {Peter Eschholz Dblpcjxegfc}; Michael Koch {Michael Koch Dblpjjxgfjjybc}; Stephan Preuß {Stephan Preuß Dblpgdxbieg}
+SMP PCs: A Case Study on Cluster Computing | Antônio Augusto Fröhlich {Antônio Augusto Fröhlich Dblpedxgfcb}; Wolfgang Schröder-Preikschat {Wolfgang Schröder-Preikschat Dblpcgxgeii}
+Bulk Synchronous Parallel without Barriers | José L. Roda {José L. Roda Dblpddxccif}; Casiano Rodríguez {Casiano Rodríguez Dblpfbxfcgb}; Daniel González-Morales {Daniel González-Morales Dblpcbxgefe}; Francisco Almeida {Francisco Almeida Dblpaaxcghb}
+Scalability of Multicast Based Synchronization Methods | Bettina Schnor {Bettina Schnor Dblpbfxecjf}; Stefan Petri {Stefan Petri Dblpicxbjf}; Matthias Becker {Matthias Becker Dblpgjxddgj}
+User-Profile Adaptable Resource Management System for Workstation Cluster Architectures | Mahmoud Mofaddel {Mahmoud Mofaddel Dblpefxdfae}; Djamshid Tavangarian {Djamshid Tavangarian Dblpdcxgfh}
+The Pros and Cons of Web Programming | Ferenc Vajda {Ferenc Vajda Dblpadxcihf}
+Experiences with the Use of CORBA | Eila Niemelä {Eila Niemelä Dblpgdxhdfd}; Mikko Holappa {Mikko Holappa Dblpfixdfcc}
+Composite Objects: Real-Time Programming with CORBA | Andreas Polze {Andreas Polze Dblppxandreaspolze}; Lui Sha {Lui Sha Dblpghxfcic}
+Load Management with Mobile Agents | Wolfgang Obelöer {Wolfgang Obelöer Dblpiaxeigj}; Claus Grewe {Claus Grewe Dblpfhxfbhi}; Holger Pals {Holger Pals Dblpihxcdbf}
+A Real-Time IPC Service over ATM Networks for the Chorus Distributed System | Christophe Lizzi {Christophe Lizzi Dblpacxfihi}; Eric Gressier-Soudan {Eric Gressier-Soudan Dblpcbxeagh}
+Object Organization on a Single Broadcast Channel in a Global Information Sharing Environment | Ali R. Hurson {Ali R. Hurson Dblphxalirhurson}; Y. C. Chehadeh {Y. C. Chehadeh Dblpadxgbgf}; Les L. Miller {Les L. Miller Dblpmxleslielmiller}
+DRoPS: Kernel Support For Runtime Adaptable Protocols | R. S. Fish {R. S. Fish Dblpbcxedjj}; J. M. Graham {J. M. Graham Dblpdcxgchf}; Roger J. Loader {Roger J. Loader Dblpcdxbgfb}
+Managing Processes with Network Objects and Their Translation | Dmitry Arapov {Dmitry Arapov Dblpcjxdfaj}; Victor Ivannikov {Victor Ivannikov Dblpccxcdbh}; Alexey Ya. Kalinov {Alexey Ya. Kalinov Dblpcgxecji}; Alexey L. Lastovetsky {Alexey L. Lastovetsky Dblpiaxgidh}; Ilya Ledovskih {Ilya Ledovskih Dblpfbxgcg}
+Parallelization of Volume Visualization on Computer Networks | Moritz Schulé {Moritz Schulé Dblpidxejbh}; Michael Meißner {Michael Meißner Dblphixbfci}
+Regional Weather Prediction on Small Network of Workstations | Adrianos Lachanas {Adrianos Lachanas Dblpafxdcfh}; Paraskevas Evripidou {Paraskevas Evripidou Dblpggxdihd}; Silas C. Michaelides {Silas C. Michaelides Dblpedxedfa}
+A System for Cooperative Work in the Medical Domain | Edelhard Becker {Edelhard Becker Dblpibxbeic}; Roland Hoyss {Roland Hoyss Dblpgixcijc}; Thomas Grunert {Thomas Grunert Dblpcfxgggb}
+Advanced Hardware and Software Architectures for Computational Intelligence: Application to a Real World Problem | Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}; Matthias Rychetsky {Matthias Rychetsky Dblphgxbigj}; Stefan Ortmann {Stefan Ortmann Dblphhxgfae}
+@keynote Some Research Projects on Clusters of Personal Computers | Giovanni Chiola {Giovanni Chiola Dblpcxgiovannichiola}
+@keynote Keynote Speech: Design Testing and Evaluation Techniques for Software Reliability Engineering | Michael R. Lyu {Michael R. Lyu Dblplxmichaelrlyu}

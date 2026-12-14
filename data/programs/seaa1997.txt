@@ -1,0 +1,140 @@
+# SEAA 1997
+# source: https://dblp.org/db/conf/euromicro/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+#   + 44 items of the proceedings that dblp lacks, from OpenAlex/Crossref (read 2026-12-14); authors not in dblp are written by name only
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+Life-cycle for formal object-oriented specification models | Mario A. Bruno {Mario A. Bruno Dblpbixdicj}; Giacomo Bucci {Giacomo Bucci Dblpeaxgbjh}; Paolo Nesi {Paolo Nesi Dblphaxfaci}
+What's ahead in computer design? | Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}
+A mathematical programming method in test selection | Tibor Csöndes {Tibor Csöndes Dblpbhxbbh}; Balázs Kotnyek {Balázs Kotnyek Dblpajxhhf}
+Information Relationships and Measures An Analysis Apparatus for Efficient Information System Synthesis | Lech Józwiak {Lech Józwiak Dblpahxfada}
+To SPIRE or not to SPIRE-that is the question! | Gerhard Chroust {Gerhard Chroust Dblpcxgerhardchroust}; Paul Grünbacher {Paul Grünbacher Dblpgxpgrunbacher}; Erwin Schoitsch {Erwin Schoitsch Dblpffxcihf}
+Prototyping with attribute grammars and Prolog | Miroslav Švéda {Miroslav Svéda Dblpfhxdcgf}; M. Jankovsky
+Non-Disjoint Decomposition of Boolean Functions and Its Application in FPGA-oriented Technology Mapping | Mariusz Rawski {Mariusz Rawski Dblpijxgfea}
+Systematic development of industrial control systems using software/hardware engineering | Jeroen P. M. Voeten {Jeroen Voeten Dblphfxfijb}; P.H.A. van der Putten {P. H. A. van der Putten Dblpbdxceih}; M.P.J. Stevens {M. P. J. Stevens Dblpjjxgbie}
+Fast Minimization Of Multi-Output Boolean Functions In Sum-Of-Condition-Decoders Structures | Sanof Mohamed {Sanof Mohamed Dblpccxfae}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Lech Józwiak {Lech Józwiak Dblpahxfada}
+An application sharing object and behavior for collaboration based system | Ju Byoung Oh; Jin Suk Kim {Jin Suk Kim Dblphcxbhai}; Hye Kyu Kim
+Object Wrapper: An Object-Oriented Interface for Relational Databases | Sonia Bergamaschi {Sonia Bergamaschi Dblpbxsbergamaschi}; Alessandra Garuti {Alessandra Garuti Dblpifxfife}; Claudio Sartori {Claudio Sartori Dblpsxclaudiosartori}; Alberto Venuta {Alberto Venuta Dblpfdxddgb}
+A deadlock detection/resolution algorithm for the OR model | Jesús Villadangos {Jesús E. Villadangos Dblphexbhai}; F. Fariña {F. Fariña Dblpaexccej}; José Ramón González de Mendívil
+The Partial-Order Tree: A New Structure for Indexing on Complex Attributes in Object Oriented Databases | Krzysztof Goczyla {Krzysztof Goczyla Dblpihxfeaa}
+Vector-based analysis of motor activities in patients with Parkinson's disease | Stephen L. Smith {Stephen L. Smith Dblpiaxgahiyc}; Kathleen M. Shannon
+Efficient Calculation of Data Dependences in Programs with Pointers and Structures | Wolfram Amme {Wolfram Amme Dblpfaxchfh}; Eberhard Zehendner {Eberhard Zehendner Dblpzxezehendner}
+A classification approach to image structure segmentation based on the wavelet transform | D.A. Karras {Dimitris A. Karras Dblpkxdimitrisakarras}; Stavros A. Karkanis {S. A. Karkanis Dblpkxsakarkanis}; B.G. Mertzios {B.G. Mertzios Dblpmxbasilgmertzios}
+Multimedia and QoS extensions of distributed workflows | Alexander Schill {Alexander Schill Dblpfbxdjej}
+Interaction paradigms with educational hypermedia | David J. Moore {David J. Moore Dblpjexgccd}; Dave J. Hobbs {Dave J. Hobbs Dblphxdavejhobbs}; D. Mullier {D. Mullier Dblpegxdbae}; C. Bell {C. Bell Dblphfxcce}
+Minimizing buffer requirements in video-on-demand servers | Alberto García-Martínez {Alberto García-Martínez Dblpdfxdabb}; A. Molano {Anastasio Molano Dblpgfxcbjf}; D. Sanchez; Ángel Viña {Ángel Viña Dblpdjxbihj}
+Adapting the infrastructure provided by the World Wide Web for educational purposes | Calum Smeaton {Calum Smeaton Dblpdhxgbai}; Irene Neilson {Irene Neilson Dblpjbxbifc}
+An effective resource management for variable bit rate video-on-demand server | Sooncheol Kim; Cheol-Min Kim {Cheol-Min Kim Dblpbfbxfbbb}; Yookun Cho {Yookun Cho Dblpjcxegbc}
+Can music support interfaces to complex databases? | Dimitrios I. Rigas {Dimitrios I. Rigas Dblprxdimitrisirigas}; James L. Alty {James L. Alty Dblpedxdhbf}; F. W. Long {F. W. Long Dblpfexbaff}
+Definition and implementation of a TMN information model for legacy PDH equipments | D. Sanchez; Carmen Guerrero {Carmen Guerrero Dblpgfxci}; Ángel Viña {Ángel Viña Dblpdjxbihj}
+On the use of term trees for effective and efficient test pattern generation | Lech Józwiak {Lech Józwiak Dblpahxfada}
+Developing a municipal multimedia information system | Michael Weber {Michael Weber Dblpacxeceiyb}; M. Gumhold
+Communication software development model for telecontrol protocols | M. Piechowka; Stanisław Szejko; Wojciech E. Kozlowski {Wojciech E. Kozlowski Dblpdexbdjb}; O. Vahamaki {O. Vahamaki Dblpeixdcdj}
+Testing and Diagnostics of SIMD Arrays | Janusz Sosnowski {Janusz Sosnowski Dblpaixccea}
+Open communication with a fieldbus at petrol stations | Norbert Zisky {Norbert Zisky Dblpfixhaii}; Harald Schumny {Harald Schumny Dblphcxhahe}
+RT level testability analysis to reduce test application time | Zdenek Kotásek {Zdenek Kotásek Dblpfexejgi}; F. Zboril {F. Zboril Dblpegxccfi}
+Implementation and performance evaluation of the LRFU replacement policy | Dong‐Hee Lee {Dong‐Hee Lee Dblpgcxccje}; Jongmoo Choi {Jongmoo Choi Dblpgbxeehg}; Honggi Choe; Sam H. Noh {Sam H. Noh Dblpibxjha}; Sang Lyul Min {Sang Lyul Min Dblpdexfbaj}; Yookun Cho {Yookun Cho Dblpjcxegbc}
+Combining multimedia collaboration and workflow management | Michael Weber {Michael Weber Dblpacxeceiyb}; Siegfried Höck {Siegfried Höck Dblpghxcef}; Gerhard Partsch {Gerhard Partsch Dblpeexbcbe}; A. Scheller-Huoy; G. Schneider; Jean Schweitzer {Jean Schweitzer Dblpegxdafh}
+Assumptions and difficulties of software quality movement | Onur Demirörs {Onur Demirörs Dblpeixeedi}
+Development of reuse system for multimedia application based on OMG architecture | Yun-Seok Nam {Yun-Seok Nam Dblpbixgefc}; Jin-Suk Kim {Jin-Suk Kim Dblpdbxbaffe}; Sungbin Cho {Sungbin Cho Dblpbfxceec}
+A software assessment process for small software enterprises | Paul Grünbacher {Paul Grünbacher Dblpgxpgrunbacher}
+The effects of user behavior and Internet provider policy on the accessibility of SezamPro on-line system | Jelica Z. Protic {Jelica Z. Protic Dblpbfxdbia}; M. Prvulovic; D. Ristanovic
+The role of teamwork in software development: Microsoft case study | Elif Demirörs {Elif Demirörs Dblpjaxgija}; Gamze Sarmasik {Gamze Sarmasik Dblpaexgabg}; Onur Demirörs {Onur Demirörs Dblpeixeedi}
+Development of an object oriented framework for design and implementation of database powered distributed Web applications with the DEMETER project as a real-life example | Karl Michael Goschka {Karl Michael Goschka Dblpgxkarlmgoschka}; Eveline Riedling {Eveline Riedling Dblpjfxcifh}
+Software Process Improvement in Geographically Distributed Software Engineering: An Initial Evaluation | Zsolt Haag {Zsolt Haag Dblpjhxdabf}; Richard Foley {Richard Foley Dblpihxbaaf}; Julian Newman {Julian Newman Dblpcbxhhj}
+Pseudo real-time virtual reality Webcasting of a sailing regatta on Internet | Karolj Skala {Karolj Skala Dblpcfxgjii}; Zvonimir Zelenika; I. Nikolic; Branka Medved Rogina {Branka Medved Rogina Dblpfaxejeb}; Davor Kolaric
+Multimedia groupware design for a distributed government | Konrad Klöckner {Konrad Klöckner Dblpecxfcbe}; Peter Mambrey {Peter Mambrey Dblpdcxdggi}; Wolfgang Prinz {Wolfgang Prinz Dblppxwolfgangprinz}; Markus Sohlenkamp {Markus Sohlenkamp Dblpgfxbhjd}
+Fault-tolerant systems: the way biology does it! | César Ortega-Sánchez {Cesar Ortega-Sanchez Dblpjexcage}; Andy M. Tyrrell {Andrew M. Tyrrell Dblptxamtyrrell}
+The Common Interactions Abstractions Paradigm | Nomusa Dlodlo {Nomusa Dlodlo Dblpeaxdfbi}; Carl Bamford {Carl Bamford Dblpeaxfgbc}
+Testing fault-tolerant systems using a unified error model | Andy M. Tyrrell {Andrew M. Tyrrell Dblptxamtyrrell}; Julian Michael Bass {Julian M. Bass Dblpjcxfgdd}
+Designing an interface on the Web for an intelligent tutoring system | Dhiya Al-Jumeily {Dhiya Al-Jumeily Dblpfjxghhf}; Paul Strickland {Paul Strickland Dblpgfxedc}
+Determining the interface mechanism in a codesign system based on memory access characteristics | Luiza de Macedo Mourelle {Luiza de Macedo Mourelle Dblpcaxjjj}; Martyn D. Edwards {Martyn Edwards Dblpcjxifi}
+A framework for using multimedia for discussion-based education | David J. Moore {David J. Moore Dblpjexgccd}
+An evaluation of an object-based technique for hardware/software codesign | D. Sadler; D Lloyd
+Re-partitioning for hardware/software co-synthesis | Erik Stoy {Erik Stoy Dblpbixbfff}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+Interactive codesign for real-time embedded control systems: task graph generation from SA/VHDL models | Sien-An Ong {Sien-An Ong Dblpdjxdei}; Kari Tiensyrjä {Kari Tiensyrjä Dblpchxfjig}; Lech Józwiak {Lech Józwiak Dblpahxfada}
+An instrument for the characterization of voltage and temperature profile in NiCd and NiMH batteries | Giovanni Danese {Giovanni Danese Dblpgcxbdha}; Francesco Leporati {Francesco Leporati Dblpjfxbgf}; R. Lombardi {Remo Lombardi Dblpccxjhcc}; M. Nucita; G. Pedrazzini; Giulio Ricotti {Giulio Ricotti Dblpdaxdbga}
+Cycle precise core based hardware/software system simulation with predictable event propagation | Frédéric Pétrot {Frédéric Pétrot Dblpebxbaah}; Denis Hommais {Denis Hommais Dblpbaxcige}; Alain Greiner {Alain Greiner Dblpggxedej}
+Clock period optimization in a multiphase edge-clocked circuit constrained to a maximum number of phases | F. Fernandez {F. Fernandez Dblpchxgiji}; A. Sanchez {A. Sanchez Dblpdhxcfie}
+Integration of SDL and VHDL for HW/SW Codesign of Communication Systems | Chie Dou {Chie Dou Dblpjbxbjhi}
+Parallel spatio-temporal convolution scheme oriented for hardware real-time implementation | P. Brudło; Krzysztof Kuchciński {Krzysztof Kuchcinski Dblphixbcid}
+Minimizing energy consumption for handheld computers in Moby Dick | Paul Havinga {Paul J. M. Havinga Dblphxpauljmhavinga}; Gerard J.M. Smit {Gerard J. M. Smit Dblpsxgerardjmsmit}
+Software Process Modelling as Relationships between Tasks | Xavier Franch {Xavier Franch Dblpfxxavierfranch}; Josep M. Ribó Balust {Josep M. Ribó Balust Dblphjxeejd}
+An intelligent correlator based on a DSP | Giovanni Danese {Giovanni Danese Dblpgcxbdha}; Domenico Dotti; Francesco Leporati {Francesco Leporati Dblpjfxbgf}; M. Roveda
+Extending statecharts for representing parts and wholes | Luca Pazzi {Luca Pazzi Dblpbdxcjcd}
+A unifying approach to CoDesign | Sietse Achterop {Sietse Achterop Dblpdajxagie}; Lambert Spaanenburg {Lambert Spaanenburg Dblpsxlambertspaanenburg}
+Formal specification applied to industrial LAN's design | Perfecto Mariño {Perfecto Mariño Dblpmxpmarinoe}; Francisco Poza {Francisco Poza Dblpfgxciba}; Miguel Angel Domínguez {Miguel Angel Domínguez Dblpggxgjga}; Juan B. Nogueira {Juan B. Nogueira Dblphexhge}
+On-line testing of a discrete PID regulator-a case study | Uroš Kač {Uroš Kač Dblpcfxbhab}; Gregor Papa {Gregor Papa Dblpijxhfi}; Franc Novak {Franc Novak Dblpcaxbbje}; J. Silc {Jurij Silc Dblpggxehg}
+Design and synthesis of a generic board-level test controller | Jan Håkegård; Zebo Peng {Zebo Peng Dblppxzebopeng}
+A bridging solution for delivering multimedia services in CATV networks | Pertti Raatikainen {Pertti Raatikainen Dblpbhxbhbe}; Juha Zidbeck {Juha Zidbeck Dblpaaxdjbg}
+Functional units utilization in a multiple-instruction issue architecture | Anna Dolejsi Santos {Anna Dolejsi Santos Dblpebxhdeg}; A. Wolfe {A. Wolfe Dblpaexcef}; Edil S. T. Fernandes {Edil S. T. Fernandes Dblpejxbbdja}
+The Harpoon security system for helper programs on a Pocket Companion | Gerard J. M. Smit {Gerard J. M. Smit Dblpsxgerardjmsmit}; Paul J. M. Havinga {Paul J. M. Havinga Dblphxpauljmhavinga}; Daniël van Os {Daniël van Os Dblphjxbife}
+High-level synthesis using genetic algorithms for dynamically reconfigurable FPGAs | Xuejie Zhang {Xuejie Zhang Dblpgixdfccyc}; Kam-Wing Ng {Kam-Wing Ng Dblpnxkamwingng}; Gilbert H. Young {Gilbert H. Young Dblphjxfbaa}
+Diagnosis and time-out based escalation strategies for ATM networks | Saloua Ben Yahia {Saloua Ben Yahia Dblpgbxebhc}; Chantal Robach {Chantal Robach Dblpbfxbcfb}
+Future directions for motion detection based on the parallel computational intelligence of insects | Derek Abbott {Derek Abbott Dblpaxderekabbott}; Abdesselam Bouzerdoum {Abdesselam Bouzerdoum Dblpaaxfecb}; Kamran Eshraghian {Kamran Eshraghian Dblpdcgxgiaa}
+Occam: An Asynchronous Hardware Description Language? | Georgios K. Theodoropoulos {Georgios K. Theodoropoulos Dblpfbxhfbeyb}; G. Tsakogiannis {G. Tsakogiannis Dblpbjxeebf}; J. V. Woods {J. V. Woods Dblphgxdce}
+Memory hierarchy limitations in multiple-instruction-issue processor design | Lucian Vinţan {Lucian N. Vintan Dblpfdxcibb}; Gordon B. Steven {Gordon B. Steven Dblphexcfeh}
+The Application of the Formal Description Language LOTOS for the Design of Process Control Systems | Péter Wolkensdorfer {Péter Wolkensdorfer Dblpacxfjdh}; József Harangozó {József Harangozó Dblpjixdbdc}
+Fault-tolerant self-routing algorithms for hypercube based architectures | A. Castorino; Gianfranco Ciccarella {Gianfranco Ciccarella Dblpafxfihg}
+Slicing and non-slicing, unified and rotation independent, algebraic representation of floorplans | Claudia I. Horta {Claudia I. Horta Dblpbjxdfhf}; José A. Lima {José A. Lima Dblpcaxdaeh}
+Delayed branches versus dynamic branch prediction in a high-performance superscalar architecture | Colin Egan {Colin Egan Dblpafxcbhi}; F.L. Steven {F.L. Steven Dblpgcxfebc}; Gordon B. Steven {Gordon B. Steven Dblphexcfeh}
+A novel approach to loop parallelization | Vaughan Purnell {Vaughan Purnell Dblpafxbchd}; Patrick H. Corr {Patrick H. Corr Dblphfxdfhc}; Paul J. Milligan
+Tuning the GNU Instruction Scheduler to Superscalar Microprocessors | Andreas Unger {Andreas Unger Dblpcgxdaef}; Eberhard Zehendner {Eberhard Zehendner Dblpzxezehendner}
+Addendum To Session H2: Embedded Systems | Lorenzo Mezzalira {Lorenzo Mezzalira Dblphdxhdeh}
+Restructurization of control scenarios | Tiit Riismaa; Ingmar Randvee
+Performance Characterization of Quadrics Machines Based on HighLevel Languages | Paolo Cremonesi {Paolo Cremonesi Dblpadxdcdd}; Matteo Pugassi {Matteo Pugassi Dblpdbxccgd}
+An integrated testing and debugging environment for parallel and distributed programs | João Lourenço {João Lourenço Dblpbexdebi}; José C. Cunha {José C. Cunha Dblpcgxbhed}; Henryk Krawczyk {Henryk Krawczyk Dblpeexcedc}; Piotr Kuzora {Piotr Kuzora Dblpeexdhha}; Marcin Neyman {Marcin Neyman Dblphdxgfge}; Bogdan Wiszniewski {Bogdan Wiszniewski Dblpbdxcejd}
+Rerouting of Multicast Connections with Quality-of-Service Constraints | Roman Novak {Roman Novak Dblpbdxcehg}; Joze Rugelj {Joze Rugelj Dblpccxfiji}
+A new algorithm for monochromatic image compression | Carlos A. B. Mello {Carlos A. B. Mello Dblpeixgfgj}; L. R. F. Neto {L. R. F. Neto Dblpfbxcdgg}; Rafael Dueire Lins {Rafael Dueire Lins Dblpeexegbb}
+From serializable to causal transactions for collaborative applications | Michel Raynal {Michel Raynal Dblprxmichelraynal}; Gérard Thia-Kime {Gérard Thia-Kime Dblpgixccch}; Mustaque Ahamad {Mustaque Ahamad Dblphdxdbgc}
+Low Power Design of FSMs by State Assignment and Disabling Self-Loops | Manfred Koegst {Manfred Koegst Dblpbhxfgff}; Günter Franke {Günter Franke Dblpejxdbhi}; Steffen Rülke {Steffen Rülke Dblpgcxcfdf}; Klaus Feske {Klaus Feske Dblpbhxffbg}
+The need for Co-simulation in ASIC-verification | Stefan Sjöholm {Stefan Sjöholm Dblpadxcaai}; Lennart Lindh {Lennart Lindh Dblpijxgcha}
+Automating system construction by domain based approaches | Karlheinz Agsteiner {Karlheinz Agsteiner Dblpdhxfjaa}; Dieter Monjau {Dieter Monjau Dblpeaxebha}; Sören Schulze {Sören Schulze Dblpeexehcb}
+The WARPmemory prototype: design and performance | Vincent Habchi {Vincent Habchi Dblpcaxdjd}; Christoph Siegelin {Christoph Siegelin Dblpafxbfj}; Gérard Mouret {Gérard Mouret Dblpbexjgc}; Ulrich Finger {Ulrich Finger Dblpdhxcega}
+Optimal data allocation for processor-tree architectures | Fabio Ancona {Fabio Ancona Dblpeaxefff}; Rodolfo Zunino {Rodolfo Zunino Dblpcdxdgba}
+External/Internal Clock Synchronization in ATM-based Distributed Systems | Laurent George {Laurent George Dblpdaxcbgbyb}; Christophe Lizzi {Christophe Lizzi Dblpacxfihi}; Jacky Montiel {Jacky Montiel Dblpfixgaef}
+Integrating QoS management in a micro-kernel based UNIX operating system | Hong Quang Nguyen {Hong Quang Nguyen Dblpbgxbcga}; Christian Bac {Christian Bac Dblpbexfeih}; Guy Bernard {Guy Bernard Dblpehxefeg}
+An inter/intranet multimedia service for telemedicine | R. Della Bella {R. Della Bella Dblpeexddcg}; L. Iovieno {L. Iovieno Dblphhxbbbc}; M. Marcocci {M. Marcocci Dblpbcxgjde}; Carlotta Masciocchi {Carlotta Masciocchi Dblpcecxejie}; Frédéric Patricelli {Frédéric Patricelli Dblpchxdihg}
+An integrated approach to legacy data for multimedia applications | Han Namgoong {Han Namgoong Dblpcgxdghg}; Ki-Young Moon {Ki-Young Moon Dblpcdxecea}; In-Won Yoo {In-Won Yoo Dblpaexghfi}
+Simulating Systolic Arrays on MasPar Machines | Eberhard Zehendner {Eberhard Zehendner Dblpzxezehendner}
+Complete x86 instruction trace generation from hardware bus collect | P. Bosch {P. Bosch Dblpfcxfcf}; A. Carloganu {A. Carloganu Dblpfaxgaag}; Daniel Etiemble {Daniel Etiemble Dblphgxfhag}
+Performance evaluation of the memory hierarchy of a desktop PC using commodity chips with specific traces | A. Pavlov {A. Pavlov Dblpgaxejdh}; Jean-Luc Béchennec {Jean-Luc Béchennec Dblphgxecjf}; Daniel Etiemble {Daniel Etiemble Dblphgxfhag}
+HPO: a programming environment for object-oriented metacomputing | Antonio Corradi {Antonio Corradi Dblpjaxcdja}; Letizia Leonardi {Letizia Leonardi Dblpbaxgihc}; Franco Zambonelli {Franco Zambonelli Dblpfexdbea}
+Scheduling Parallel Loops for Processing Linear Lists | Wolfram Amme {Wolfram Amme Dblpfaxchfh}; Peter Braun {Peter Braun Dblpjaxbgdiyb}; Eberhard Zehendner {Eberhard Zehendner Dblpzxezehendner}
+Partitioning regular computational graphs | Jean Paul Stromboni {Jean Paul Stromboni Dblpadxdaeg}
+TLA-style Specification of a Mobile Network | Tatjana Kapus {Tatjana Kapus Dblpfixia}; Zmago Brezocnik {Zmago Brezocnik Dblpjexfcbe}
+An abstract model for temporal composition of multimedia data | Ludwik Kuzniarz {Ludwik Kuzniarz Dblpcgxfdc}; Maciej Piasecki {Maciej Piasecki Dblpffxfigb}
+Synchronization mechanisms for multimedia streams and their specification in timed LOTOS | Zdzislaw Splawski {Zdzislaw Splawski Dblpjcxdbbe}
+Employing disruptions for more efficient functionality decomposition in LOTOS | Monika Kapus-Kolar {Monika Kapus-Kolar Dblpifxcjbi}
+High performance in tree-based parallel architectures | Fabio Ancona {Fabio Ancona Dblpeaxefff}; Stefano Rovetta {Stefano Rovetta Dblpajxfdad}; Rodolfo Zunino {Rodolfo Zunino Dblpcdxdgba}
+Superscalar Extension for the Multris Processor | Unnikrishnan R. Nair {Unnikrishnan R. Nair Dblpfbxghaj}; Donna J. Quammen {Donna J. Quammen Dblpbbxddjd}; Daniel Tabak {Daniel Tabak Dblpjexia}
+Array partitioning to achieve defect tolerance | Fausto Distante {Fausto Distante Dblpicxdbef}; Mariagiovanna Sami {Mariagiovanna Sami Dblpagxbbab}; Renato Stefanelli {Renato Stefanelli Dblpbcxdafi}
+Hardware support for backward error recovery | Andrew M. Tyrrell {Andrew M. Tyrrell Dblptxamtyrrell}; M. J. Freeman {M. J. Freeman Dblpfixgca}
+A fast FPGA based coprocessor supporting hard real-time search | Christian Mandl {Christian Mandl Dblpdixcbfb}; Adolfo Fucci {Adolfo Fucci Dblpbjxcige}
+The Effects of Infrequent But Difficult Inputs Conditions on N-Version Programming | John A. Zinky {John A. Zinky Dblpifxgb}; Joshua Etkin {Joshua Etkin Dblpfbxeiec}
+Experimental Comparison of Voting Algorithms in Cases of Disagreement | Julian M. Bass {Julian M. Bass Dblpjcxfgdd}; Gholamreza Latif Shabgahi {Gholamreza Latif Shabgahi Dblphaxiibc}; Stuart Bennett {Stuart Bennett Dblpgfxejfi}
+Simple reading, implicit rejection and average function for fault-tolerant physical clock synchronization | Amor Bouzelat {Amor Bouzelat Dblpiaxbiec}; Zoubir Mammeri {Zoubir Mammeri Dblpedxfjea}
+Performability and Reliability Modeling of N Version Fault Tolerant Software in Real Time Systems | Katerina Goseva-Popstojanova {Katerina Goseva-Popstojanova Dblpgxkaterinagosevapopstojanova}; Aksenti Grnarov {Aksenti Grnarov Dblpghxccc}
+Enhanced lower entropy bounds with application to constructive learning | Valeriu Beiu {Valeriu Beiu Dblpegxeiec}
+Automatic determination of optimal network topologies based on information theory and evolution | Thomas Ragg {Thomas Ragg Dblpgexfjed}; Steffen Gutjahr {Steffen Gutjahr Dblpadxeidi}
+A heuristic approach to structural and parametric change in artificial neural networks | Santiago Rementeria {Santiago Rementeria Dblpbfxdjga}; Xabier Olabe {Xabier Olabe Dblpcdxccbb}
+Diagnosis information in meta-rule adaptive fuzzy systems | Tapio Rauma {Tapio Rauma Dblpdaxbijj}
+Computer intelligence | Tibor Vámos {Tibor Vámos Dblpijxeggf}
+Area-time performance of VLSI FIR filter architectures based on residue arithmetic | Vassilis Paliouras {Vassilis Paliouras Dblphgxfghf}; Thanos Stouraitis {Thanos Stouraitis Dblpeexdbbd}
+ArchMDSP: using DSPs for parallel image processing | Marcos Luiz Mucheroni {Marcos Luiz Mucheroni Dblpcbixdaea}; Célio Estevan Morón {Célio Estevan Morón Dblpbexdeeb}; José Hiroki Saito {José Hiroki Saito Dblpjaxcffj}
+A VLSI implementation of an arithmetic coder for image compression | Mercedes Peón {Mercedes Peón Dblpaaxedbf}; Roberto R. Osorio {Roberto R. Osorio Dblpgaxgdej}; Javier D. Bruguera {Javier D. Bruguera Dblpijxiag}
+New demands for invehicle networks | Markus Krug {Markus Krug Dblpfexgdjeye}; Anton V. Schedl {Anton V. Schedl Dblpebxefef}
+The Evolution of MML/MME towards Real Time and Heterogeneous Systems | Francesco Calzolari {Francesco Calzolari Dblpghxfiff}; Stefano Crespi Reghizzi {Stefano Crespi Reghizzi Dblpcxscrespireghizzi}; Luca Cicognani {Luca Cicognani Dblpjcxdebj}; Giorgio Bossi {Giorgio Bossi Dblpihxbfii}
+Interconnecting Low-Level Fieldbusses | Miroslav Svéda {Miroslav Svéda Dblpfhxdcgf}; Frantisek Zezulka {Frantisek Zezulka Dblpehxfbhf}
+Search for native conformations of organic molecules by genetic algorithms | Susanne Beiersdörfer {Susanne Beiersdörfer Dblpfdxcfhg}; Jürgen Hesser {Jürgen Hesser Dblpigxcjhf}; Jens B. Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}; Reinhard Männer {Reinhard Männer Dblpmxrmanner}; Andreas Schulz {Andreas Schulz Dblpbbxbgij}; Jürgen Wolfrum {Jürgen Wolfrum Dblpbdxdifg}
+Functional Partitioning for Hardware-Software Codesign using Genetic Algorithms | José Ignacio Hidalgo {José Ignacio Hidalgo Dblpjbxfeej}; Juan Lanchares {Juan Lanchares Dblpejxeebc}
+Empirical study of the interdependencies of genetic algorithm parameters | Michael O. Odetayo {Michael O. Odetayo Dblpbexeeai}
+EvA - A Tool for Optimization with Evolutionary Algorithms | Jürgen Wakunda {Jürgen Wakunda Dblpagxdbje}; Andreas Zell {Andreas Zell Dblpafxebjc}
+HiBRIC-MEM, a Memory Controller for PowerPC Based Systems | Mario Porrmann {Mario Porrmann Dblpdhxeggd}; Ulrich Rückert {Ulrich Rückert Dblpdgxdijdyb}; Karl Michael Marks {Karl Michael Marks Dblpeaxjde}; Jörg Landmann {Jörg Landmann Dblpecxccee}
+A RISC Microprocessor for Contactless Smart Cards | Christian Cormier {Christian Cormier Dblphhxbbgj}; Georges Grimonprez {Georges Grimonprez Dblpccxdbc}
+FPGA-based Automated Datapath Design | István Erényi {István Erényi Dblpjcxjfc}; István Vassányi {István Vassányi Dblpjixdgbj}; T. Nemes {T. Nemes Dblpbdxcghd}; É. Nikodemusz {É. Nikodemusz Dblpccxgagf}; Z. Katona {Z. Katona Dblpecxchai}
+Solving Real-Time Scheduling Problems with Hopfield-type Neural Networks | Miguel Pedro Silva {Miguel Pedro Silva Dblpejxcbig}; Carlos B. Cardeira {Carlos B. Cardeira Dblpidxceii}; Zoubir Mammeri {Zoubir Mammeri Dblpedxfjea}
+An optimized NFS implementation for an SPMD parallel environment | F. J. Valente {F. J. Valente Dblpccxgeia}; Ed Zaluska {Ed Zaluska Dblpiaxbaag}
+What computer architecture can learn from computational intelligence-and vice versa | Ronald Charles Moore {Ronald Charles Moore Dblpfaxeiee}; Bernd Klauer {Bernd Klauer Dblpdexcicj}; Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}
+Over Multiple Rule-blocks to Modular Nets | Lambert Spaanenburg {Lambert Spaanenburg Dblpsxlambertspaanenburg}; Walter J. Jansen {Walter J. Jansen Dblpfgxdjif}; J. A. G. Nijhuis {J. A. G. Nijhuis Dblpefxdcgc}

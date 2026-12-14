@@ -1,0 +1,80 @@
+# SEAA 2003
+# source: https://dblp.org/db/conf/euromicro/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+# left out (a message of the chairs, front matter): New Waves in Systems Architecture
+# left out (a message of the chairs, front matter): Message from the Organizing Chair
+Component-Based Software Engineering Track | Ivica Crnkovic {Ivica Crnkovic Dblpcxivicacrnkovic}
+Multimedia and Telecommunications Track | Andreas Mauthe {Andreas Mauthe Dblpfcxejf}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+Software Process and Product Improvement Track | Stefan Biffl {Stefan Biffl Dblpbxstefanbiffl}; Paul Grünbacher {Paul Grünbacher Dblpgxpgrunbacher}
+@keynote Trends in Technology | Christian W. Loesch {Christian W. Loesch Dblpbhxbjab}
+@keynote Managing eXtreme Projects | Giancarlo Succi {Giancarlo Succi Dblpbhxfgdb}
+Correct by Construction Components Or: Would Nasreddin Use Components? | Asuman Suenbuel {Asuman Suenbuel Dblpjbxgiag}
+@session Component-based development process | Ivica Crnkovic {Ivica Crnkovic Dblpcxivicacrnkovic}
+Process Modelling for Online Communications in Tendering Processes | Noor Maizura Mohamad Noor {Noor Maizura Mohamad Noor Dblpefxhghh}; K. Nadia Papamichail {K. Nadia Papamichail Dblpiixeebb}; Brian Warboys {Brian Warboys Dblpcaxghai}
+The Impact of Maintainability on Component-based Software Systems | Mari Matinlassi {Mari Matinlassi Dblpcgxcecj}; Eila Niemelä {Eila Niemelä Dblpgdxhdfd}
+The XIS Approach and Principles | Alberto Rodrigues da Silva {Alberto Rodrigues da Silva Dblpjjxeece}
+@session Component Models and Technologies | Merijn de Jonge {Merijn de Jonge Dblpfdxdbja}
+Towards A Classification Model for Component-Based Software Engineering Research | Gerald Kotonya {Gerald Kotonya Dblpcjxcjgj}; Ian Sommerville {Ian Sommerville Dblpsxiansommerville}; Steve Hall {Steve Hall Dblphgxhgb}
+Enforcing a lips Usage Policy for CORBA Components | Wayne DePrince Jr. {Wayne DePrince Jr. Dblpfdxbiaf}; Christine Hofmeister {Christine Hofmeister Dblphxchristinehofmeister}
+Architectural Configuration with EDOC and .NET Component Services | Iman Poernomo {Iman Poernomo Dblphfxbhif}; Ralf H. Reussner {Ralf H. Reussner Dblprxralfreussner}; Heinz W. Schmidt {Heinz W. Schmidt Dblpsxheinzwschmidt}
+Java-XCOM Component Integration on Linux Operating System | Ahmet Mutlu {Ahmet Mutlu Dblpjdxgcee}; Mustafa Ege {Mustafa Ege Dblpaexbhf}
+Package-Based Software Development | Merijn de Jonge {Merijn de Jonge Dblpfdxdbja}
+Whole-Part Relationships for Software Component Combination | Nicolas Belloir {Nicolas Belloir Dblpfdxejfb}; Jean-Michel Bruel {Jean-Michel Bruel Dblpfbxdbca}; Franck Barbier {Franck Barbier Dblpbdxefii}
+Testing Software Components Using Boundary Value Analysis | Muthu Ramachandran {Muthu Ramachandran Dblpdfxbjhj}
+From Component-Based to Service-Based Distributed Applications Assembly and Management | Ella Grishikashvili Pereira {Ella Grishikashvili Pereira Dblpcaxeefh}; Denis Reilly {Denis Reilly Dblpbifxbjfh}; N. Badr {N. Badr Dblpbhxidh}; A. Taleb-Bendiab {A. Taleb-Bendiab Dblpcixcdbd}
+Merging components and testing tools: The Self-Testing COTS Components (STECC) Strategy | Sami Beydeda {Sami Beydeda Dblpffxbfab}; Volker Gruhn {Volker Gruhn Dblpgxvolkergruhn}
+Quality Aspects in CBSE | Muthu Ramachandran {Muthu Ramachandran Dblpdfxbjhj}
+Modelling the performance of CORBA using Layered Queueing Networks | Tom Verdickt {Tom Verdickt Dblpgexdigc}; Bart Dhoedt {Bart Dhoedt Dblpdjxcbb}; Frank Gielen {Frank Gielen Dblpihxcbbc}; Piet Demeester {Piet Demeester Dblpdxpietdemeester}
+The Non-Technical Factors of Reusability | Panagiotis Kalagiakos {Panagiotis Kalagiakos Dblpaexbdi}
+Drivers and inhibitors to the development of a software component industry | Heiko Hahn {Heiko Hahn Dblpdaxcagh}; Klaus Turowski {Klaus Turowski Dblptxkturowski}
+@session Session | Konrad Klöckner {Konrad Klöckner Dblpecxfcbe}
+Information Logistic Applications for Information-on-Demand Scenarios: Concepts and Experiences from WIND Project | Stefan Jaksch {Stefan Jaksch Dblpbaxecfg}; Stefan Pfennigschmidt {Stefan Pfennigschmidt Dblpajxebji}; Kurt Sandkuhl {Kurt Sandkuhl Dblpcjxgjba}; Christoph Thiel {Christoph Thiel Dblphbxfbgg}
+A Web-Based Isosurface Extraction System for Heterogeneous Clients | Andrea Clematis {Andrea Clematis Dblpahxeifc}; Daniele D'Agostino {Daniele D'Agostino Dblpbbxejfi}; Walter De Marco {Walter De Marco Dblphaxbjjf}; Vittoria Gianuzzi {Vittoria Gianuzzi Dblpgxvittoriagianuzzi}
+Cooperative Agent-Supported Learning with WeLearn | Michael Sonntag {Michael Sonntag Dblpddxiig}; Susanne Loidl-Reisinger {Susanne Loidl-Reisinger Dblplxsusanneloidl}
+Community support and awareness enhancements for cooperative knowledge generation | Wolfgang Gräther {Wolfgang Gräther Dblpgxwolfganggrather}; Konrad Klöckner {Konrad Klöckner Dblpecxfcbe}; Sabine Kolvenbach {Sabine Kolvenbach Dblpjaxeaai}
+@session Multimedia and Telecommunications Track Session: P2P Content Distribution and Internet Telephony | Andreas Mauthe {Andreas Mauthe Dblpfcxejf}
+Design of a Distributed P2P-based Content Management Middleware | David Hausheer {David Hausheer Dblphgxdcih}; Burkhard Stiller {Burkhard Stiller Dblpaaxecjc}
+Distributed Replica Placement Algorithms for Peer-to-Peer Content Distribution Networks | Tim Wauters {Tim Wauters Dblpedxbhhb}; Jan Coppens {Jan Coppens Dblpihxcifb}; Thijs Lambrecht {Thijs Lambrecht Dblpfdxdgc}; Bart Dhoedt {Bart Dhoedt Dblpdjxcbb}; Piet Demeester {Piet Demeester Dblpdxpietdemeester}
+Sics ophone: A low-delay Internet telephony tool | Olof Hagsand {Olof Hagsand Dblpdcxcgbj}; Ian Marsh {Ian Marsh Dblpaaxbiaf}; Kjell Hanson {Kjell Hanson Dblpghxchgi}
+@session Session | Michael Zink {Michael Zink Dblpbexfajc}
+Color Texture Recognition in Video Sequences using Wavelet Covariance Features and Support Vector Machines | Dimitrios K. Iakovidis {Dimitrios K. Iakovidis Dblpdcxgjdf}; Dimitrios E. Maroulis {Dimitrios E. Maroulis Dblpmxdimitriosemaroulis}; S. A. Karkanis {S. A. Karkanis Dblpkxsakarkanis}; Ilias N. Flaounas {Ilias N. Flaounas Dblpibxbefb}
+@session Multimedia and Telecommunications Track Session: Content Delivery | David Hausheer {David Hausheer Dblphgxdcih}
+An Implementation of an Overlay Network Architecture Scheme for Streaming Media Distribution | Charalampos Z. Patrikakis {Charalampos Z. Patrikakis Dblpiixciei}; Y. Despotopoulos {Y. Despotopoulos Dblpfexcjdg}; Andreas M. Rompotis {Andreas M. Rompotis Dblpfdxbhie}; Nikolaos Minogiannis {Nikolaos Minogiannis Dblpagxdiba}; A. L. Lambiris {A. L. Lambiris Dblpgfxeegj}; A. D. Salis {A. D. Salis Dblpijxbage}
+Providing Interactive Video on Demand Services in Distributed Architecture | Bahjat Qazzaz {Bahjat Qazzaz Dblpdcxgfcj}; Remo Suppi {Remo Suppi Dblpjjxccba}; Fernando Cores {Fernando Cores Dblpajxeibd}; Ana Ripoll {Ana Ripoll Dblpchxcjbf}; Porfidio Hernández {Porfidio Hernández Dblpiaxhfj}; Emilio Luque {Emilio Luque Dblpjcxejec}
+A New Asynchronous Hybrid Mechanism for Video on Demand | Ramesh Yerraballi {Ramesh Yerraballi Dblpabxicd}; Xiaoru Zhao {Xiaoru Zhao Dblpaexbehd}; Jasmin Kanabar {Jasmin Kanabar Dblpiaxbgib}
+@session Multimedia and Telecommunications Track Session: Content Caching | Utz Roedig {Utz Roedig Dblpedxccic}
+Automated Delivery of Web Documents Through a Caching Infrastructure | Pablo Rodriguez {Pablo Rodriguez Dblprxpablorodriguez}; Ernst W. Biersack {Ernst W. Biersack Dblpexernstwbiersack}; Keith W. Ross {Keith W. Ross Dblprxkwross}
+A Caching Architecture for Content Delivery to Mobile Devices | Hayat Kara {Hayat Kara Dblpigxijh}; Christopher Edwards {Christopher Edwards Dblpfexiig}
+Polishing: A Technique to Reduce Variations in Cached Layer-Encoded Video | Michael Zink {Michael Zink Dblpbexfajc}; Oliver Heckmann {Oliver Heckmann Dblpcexfhbc}; Jens B. Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}; Andreas Mauthe {Andreas Mauthe Dblpfcxejf}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+@session Session on Agile Methods | Paul Grünbacher {Paul Grünbacher Dblpgxpgrunbacher}
+Extreme Programming: First Results from a Controlled Case Study | Pekka Abrahamsson {Pekka Abrahamsson Dblphbxfiaj}
+A Flyweight UML Modelling Tool for Software Development in Heterogeneous Environments | Martin Auer {Martin Auer Dblpdbxfhea}; T. Tschurtschenthaler {T. Tschurtschenthaler Dblpcixihh}; Stefan Biffl {Stefan Biffl Dblpbxstefanbiffl}
+Digging into the Fundamentals of Extreme Programming - Building the Theoretical Base for Agile Methods | Tuomo Kähkönen {Tuomo Kähkönen Dblpgjxdca}; Pekka Abrahamsson {Pekka Abrahamsson Dblphbxfiaj}
+Web Services Engineering | Schahram Dustdar {Schahram Dustdar Dblpdxsdustdar}
+Web Service Engineering with DIWE | Engin Kirda {Engin Kirda Dblpkxenginkirda}; Clemens Kerer {Clemens Kerer Dblpbaxeeaa}; Christopher Krügel {Christopher Krügel Dblpkxchristopherkruegel}; Roman Kurmanowytsch {Roman Kurmanowytsch Dblpagxihj}
+Service-Oriented Workflow: The DySCo Framework | Giacomo Piccinelli {Giacomo Piccinelli Dblpeixcbdf}; Anthony Finkelstein {Anthony Finkelstein Dblpfxafinkelstein}; Scott Lane Williams {Scott Lane Williams Dblpbaxfaag}
+Web Service Composition Languages: Old Wine in New Bottles? | Wil M. P. van der Aalst {Wil M. P. van der Aalst Dblpaxwilmpvanderaalst}; Marlon Dumas {Marlon Dumas Dblpdxmarlondumas}; Arthur H. M. ter Hofstede {Arthur H. M. ter Hofstede Dblphxahmterhofstede}
+An Empirical Study of an ER-Model Inspection Meeting | Caroline D. Rombach {Caroline D. Rombach Dblpabxghjh}; Oliver Kude {Oliver Kude Dblpgexbfa}; Aybüke Aurum {Aybüke Aurum Dblpejxbgig}; D. Ross Jeffery {D. Ross Jeffery Dblpjjxcjfh}; Claes Wohlin {Claes Wohlin Dblpwxclaeswohlin}
+High Quality Statecharts through Tailored, Perspective-Based Inspections | Christian Denger {Christian Denger Dblpgexgjjh}; Marcus Ciolkowski {Marcus Ciolkowski Dblpadxebcc}
+@session Session "Methods" | Karl-Erwin Großpietsch {Karl-Erwin Großpietsch Dblpibxgjid}
+Closing the Gap: From Nescience to Knowledge Management | Alexander Schatten {Alexander Schatten Dblpsxalexanderschatten}; Stefan Biffl {Stefan Biffl Dblpbxstefanbiffl}; A Min Tjoa {A Min Tjoa Dblptxamintjoa}
+Collecting, Integrating and Analyzing Software Metrics and Personal Software Process Data | Alberto Sillitti {Alberto Sillitti Dblpsxalbertosillitti}; Andrea Janes {Andrea Janes Dblpaexcjac}; Giancarlo Succi {Giancarlo Succi Dblpbhxfgdb}; Tullio Vernazza {Tullio Vernazza Dblpcexehej}
+A Fault-Driven Lightweight Process Improvement Approach | Kennet Henningsson {Kennet Henningsson Dblpecxcjja}; Thomas Birath {Thomas Birath Dblpdgxggcj}; Peter Molin {Peter Molin Dblphbxbgff}
+Introducing Systematic Reuse in Mainstream Software Process | Miguel A. Laguna {Miguel A. Laguna Dblpaixeahc}; Bruno González-Baixauli {Bruno González-Baixauli Dblpfgxbhcg}; Oscar López {Oscar López Dblpadxeihc}; Francisco José García-Peñalvo {Francisco José García-Peñalvo Dblphbxgjhj}
+Postproject Review as a Source for Improvement Proposals | Walter Dürr {Walter Dürr Dblpcaxeedg}; Franz Griesauer {Franz Griesauer Dblpdixcjje}; Alfred Werni {Alfred Werni Dblpfhxdjab}
+Three Aspects of Successful Software Development Projects "When are projects canceled, and why?" | Christina Wallin {Christina Wallin Dblpjbxeigc}; Ivica Crnkovic {Ivica Crnkovic Dblpcxivicacrnkovic}
+Key Decisions in Strategic New Product Development for Small Software Product Businesses | Jarno Vähäniitty {Jarno Vähäniitty Dblpjexgaab}
+@session Component Based Software Engineering - Short Paper Session | Asuman Suenbuel {Asuman Suenbuel Dblpjbxgiag}
+An architecture-based configuration system for distributed information and control systems | Torsten Fink {Torsten Fink Dblpfxtorstenfink}; Karsten Otto {Karsten Otto Dblpcgxcage}; Jan Schröter {Jan Schröter Dblpjcxceje}
+Specification of Customizable Business Components | Jörg Ackermann {Jörg Ackermann Dblpedxbgggyc}; Klaus Turowski {Klaus Turowski Dblptxkturowski}
+A General Model for Component-Based Software Reliability | Xiaoguang Mao {Xiaoguang Mao Dblpibxihcf}; Yongjin Deng {Yongjin Deng Dblpcajxffhh}
+Attaining Flexible Real-Time Systems by Bringing Together Component Technologies and Real-Time Systems Theory | Johan Fredriksson {Johan Fredriksson Dblpfbxcefa}; Mikael Åkerholm {Mikael Åkerholm Dblpjaxdaha}; Kristian Sandström {Kristian Sandström Dblpfexgbgc}; Radu Dobrin {Radu Dobrin Dblphcxjcc}
+@session Short Paper Session | Karl-Erwin Großpietsch {Karl-Erwin Großpietsch Dblpibxgjid}
+A Case Study Investigating the Characteristics of Verification and Validation Activities in the Software Development Process | Tomas Berling {Tomas Berling Dblpibxfcab}; Martin Höst {Martin Höst Dblpahxgfje}
+Utilizing Business Process Models for Requirements Elicitation | Onur Demirörs {Onur Demirörs Dblpeixeedi}; Çigdem Gencel {Çigdem Gencel Dblpgjxfjhc}; Ayça Tarhan {Ayça Tarhan Dblpdhxdejd}
+Integration of Software Systems - Process Challenges | Rikard Land {Rikard Land Dblplxrikardland}; Ivica Crnkovic {Ivica Crnkovic Dblpcxivicacrnkovic}; Christina Wallin {Christina Wallin Dblpjbxeigc}
+Object-Oriented Mutation to Asses the Quality of Tests | Anna Derezinska {Anna Derezinska Dblpbdxcjj}
+Web Service Standards and Real Business Scenario Challenges | Çigdem Patlak {Çigdem Patlak Dblpdfxeafi}; Ayse Basar Bener {Ayse Basar Bener Dblpffxcjjh}; Haluk Bingöl {Haluk Bingöl Dblpgixgdej}
