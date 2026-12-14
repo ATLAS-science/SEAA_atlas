@@ -21,6 +21,12 @@ To start an atlas for a new conference: copy the tools and `docs/index.html`, wr
 `data/atlas.yaml`, `data/workshops.yaml` and one programme file per year, then run
 `python3 tools/check_atlas.py && python3 tools/build_atlas.py --layout`.
 
+A workshop that is **always** held inside one conference gets no repository of its own: it lives in a folder
+of that conference's repository, for example `ulsi/` in the ISMVL atlas, with its data in `ulsi/data/` (the same
+files as above) and its page in `docs/ulsi/` (a copy of `docs/index.html`). The same tools build it when
+the environment variable `ATLAS_SUB` names the folder: `ATLAS_SUB=ulsi python3 tools/build_atlas.py`.
+Its exchange file is then `docs/ulsi/exchange.json`.
+
 ## The exchange file: `docs/exchange.json`
 
 Every build writes it. It is served by GitHub Pages at `<site>/exchange.json`, so any other
@@ -49,6 +55,13 @@ page or program can read it. Version 1:
   A poster is a work shown in a poster session (also: interactive presentations, late breaking
   results, a PhD forum); it is counted apart from the papers. A programme line `@poster Title | Authors`
   is a poster, and so is any paper in a session whose title says so (`POSTER_SESSION` in `tools/atlas_lib.py`).
+- `editions[].host` (only when set): the short id of another conference atlas that this edition was held
+  together with (same week, usually the same city), e.g. a Reed-Muller Workshop held with ISMVL:
+  `"host": "ismvl"`. In `data/workshops.yaml` it is the field `host`. The combined atlas draws a
+  workshop held inside a conference partly inside that conference's galaxy (fully inside when every
+  edition was held there; half inside when half of them were). An event that belongs to two conferences held
+  together names both, separated by a space, e.g. the Work in Progress session of DSD and SEAA:
+  `"host": "dsd seaa"`; the combined atlas puts its galaxy between the two galaxies.
 - `people[].dblp` (dblp person ids) and `people[].orcid` are filled when known.
   They are the safest way to say that two people of two conferences are one person.
 

@@ -59,8 +59,14 @@ so that every user of dblp gets the fix.
 
 - The papers of EUROMICRO 1975-1993 and 1995.
 - Sessions and session chairs (the proceedings list the papers only), except 2003.
-- The events DSD and SEAA hold together: the joint work-in-progress session and the workshops held with them.
+- The workshops held with DSD and SEAA.
 - Affiliations.
+
+The **Work in Progress (WiP) session** that DSD and SEAA hold together (short talks and posters on research
+that has not reached its final results yet, published in a separate WiP volume, since 2023 in the WiPiEC
+Journal) has an atlas of its own, kept with the DSD atlas: **https://zebozebo702.github.io/DSD_atlas/wip/**
+(data in https://github.com/ZeboZebo702/DSD_atlas/tree/main/wip/data). In the combined atlas of all
+conferences its galaxy lies between the DSD and the SEAA galaxies.
 
 ## One of several conference atlases
 
