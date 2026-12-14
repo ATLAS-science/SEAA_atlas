@@ -1,0 +1,83 @@
+# SEAA 1996
+# source: https://dblp.org/db/conf/euromicro/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+Quality-Driven Decision Making Methodology for System-Level Design | Lech Józwiak {Lech Józwiak Dblpahxfada}; Sien-An Ong {Sien-An Ong Dblpdjxdei}
+Behaviour-Preserving Transformations in SHE: A Formal Approach to Architecture Design | Jeroen Voeten {Jeroen Voeten Dblphfxfijb}; P. H. A. van der Putten {P. H. A. van der Putten Dblpbdxceih}; M. P. J. Stevens {M. P. J. Stevens Dblpjjxgbie}
+Considering Test Economics in the Process of Hardware/Software Partitioning | Ghassan Al Hayek {Ghassan Al Hayek Dblpjcxbdai}; Yves Le Traon {Yves Le Traon Dblpjfxfcag}; Chantal Robach {Chantal Robach Dblpbfxbcfb}
+Increasing the Effective Memory Bandwidth in Multivector Processors | Anna M. del Corral {Anna M. del Corral Dblpeexecac}; José M. Llabería {José M. Llabería Dblplxjmllaberia}
+Implementation of Processor Cells for Array Algorithms on FPGAs | István Vassányi {István Vassányi Dblpjixdgbj}; István Erényi {István Erényi Dblpjcxjfc}
+Mapping of Neural Networks onto Data Flow Graphs | Aziz Can Yuceturk {Aziz Can Yuceturk Dblpiexjag}; Bernd Klauer {Bernd Klauer Dblpdexcicj}; Stefan Zickenheiner {S. Zickenheiner Dblphixgied}; Ronald Charles Moore {Ronald Charles Moore Dblpfaxeiee}; Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}
+A Comprehensive Approach in Performance Evaluation for Modern Real-Time Operating Systems | Alberto García-Martínez {Alberto García-Martínez Dblpdfxdabb}; Jesús Fernández-Conde {Jesús Fernández-Conde Dblpigxcfbh}; Ángel Viña {Ángel Viña Dblpdjxbihj}
+An Algorithm for Scheduling Prioritized Tasks in a Hard Real-Time Environment | Joshua Etkin {Joshua Etkin Dblpfbxeiec}; José Fridman {José Fridman Dblpcbxfgic}
+A Formal Design and Implementation Method for Real-Time Embedded Systems | Steven Bradley {Steven Bradley Dblpadxbegi}; William Henderson {William Henderson Dblpdaxfag}; David Kendall {David Kendall Dblpijxhih}; Adrian Robson {Adrian Robson Dblpccxbdcf}; Stephen Hawkes {Stephen Hawkes Dblpchxeeej}
+A Design Assistant for Scheduling of Design Decisions | Reinhard Rauscher {Reinhard Rauscher Dblpchxbbaf}
+A Novel Circuit Extraction Tool Based on X-Spans and Y-Spans | João M. S. Alcântara {João M. S. Alcântara Dblpdaxeeag}; Carlo E. T. de Oliveira {Carlo E. T. de Oliveira Dblpdhxbeaj}; Manuel L. Anido {Manuel Lois Anido Dblpaxmanuelloisanido}
+Automating System-Level Design: From Specification to Architecture | Karlheinz Agsteiner {Karlheinz Agsteiner Dblpdhxfjaa}; Dieter Monjau {Dieter Monjau Dblpeaxebha}; Sören Schulze {Sören Schulze Dblpeexehcb}
+Effective SIMD Code Generation for the High-Level Declarative Data-Parallel Language 8 1/2 | Dominique De Vito {Dominique De Vito Dblpdixeijf}; Olivier Michel {Olivier Michel Dblpfexccja}
+Optimising Pseudoknotin FCMC | Genésio Gomes da Cruz Neto {Genésio Gomes da Cruz Neto Dblphhxbbae}; Ricardo Massa Ferreira Lima {Ricardo Massa Ferreira Lima Dblpdexdbha}; Rafael Dueire Lins {Rafael Dueire Lins Dblpeexegbb}; André L. M. Santos {André L. M. Santos Dblpsxandresantos}
+Application of the V-Ray Technology for Optimization of the TRFD and FL052 Perfect Club Benchmarks to CRAY Y-MP and CRAY T3D Supercomputers | Alexander S. Antonov {Alexander S. Antonov Dblpdixghha}; Vladimir V. Voevodin {Vladimir V. Voevodin Dblphixejeg}
+A Macro Expansion Approach to Embedded Processor Code Generation | Eero Lassila {Eero Lassila Dblpcbxifj}
+Functional Validation of Fault-Tolerant Asynchronous Algorithms | Jan Hlavicka {Jan Hlavicka Dblpajxcdia}; Stanislav Racek {Stanislav Racek Dblpeixbeh}; Pavel Smrha {Pavel Smrha Dblpejxbhbf}
+A Prototyping Technique with an Asychronous Specification Language | Miroslav Svéda {Miroslav Svéda Dblpfhxdcgf}
+Software Engineering in Control Using Objects and Services | Oliver Hammerschmidt {Oliver Hammerschmidt Dblpbdxdbjf}; Thomas Doersam {Thomas Doersam Dblpgjxcjbg}
+A Semantic Model of VHDL for Validating Rewriting Algebras | Sheetanshu L. Pandey {Sheetanshu L. Pandey Dblpfjxbcib}; Kothanda R. Subramanian {Kothanda R. Subramanian Dblpdcxedja}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+A Graph Rewriting Approach for Transformational Design of Digital Systems | Corrie Huijs {Corrie Huijs Dblpjhxgjab}
+Automatic Parallelization of a Petri Net-Based Design Representation for High-Level Synthesis | Peter Grün {Peter Grün Dblpeixfhed}; Petru Eles {Petru Eles Dblpexpetrueles}; Krzysztof Kuchcinski {Krzysztof Kuchcinski Dblphixbcid}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+Reachability and Timing Analysis in Data Flow Networks: A Case Study | B. Antal {B. Antal Dblpacxbfbf}; György Csertán {György Csertán Dblpjhxefgi}; István Majzik {István Majzik Dblpeaxcabd}; Andrea Bondavalli {Andrea Bondavalli Dblpdbxeebg}; Luca Simoncini {Luca Simoncini Dblpsxlucasimoncini}
+Efficient Simulation of Multiprocessors through Finite State Machines | Christoph Siegelin {Christoph Siegelin Dblpafxbfj}; Ciaran O'Donnell {Ciaran O'Donnell Dblpbcxcgej}; Ulrich Finger {Ulrich Finger Dblpdhxcega}
+A Hybrid Approach to Trace Generation for Performance Evaluation of Shared-Bus Multiprocessors | Roberto Giorgi {Roberto Giorgi Dblpdgxchhd}; Cosimo Antonio Prete {Cosimo Antonio Prete Dblphgxbdjj}; Luigi M. Ricciardi {Luigi M. Ricciardi Dblpaaxdifh}; Gianpaolo Prina {Gianpaolo Prina Dblpfcxeaab}
+A Novel Approach to Improve the Performance of Interconnection Networks with Hot - Spots | José M. García {José M. García Dblpjjxbhheyb}; A. Flores {A. Flores Dblpjhxdcdj}
+A Load Balancing System for Windows NT Networks | Leszek Borzemski {Leszek Borzemski Dblpagxbeai}; Arkadiusz Kieda {Arkadiusz Kieda Dblpcjxghih}
+A General Framework for Positioning, Evaluating and Selecting the New Generation of Development Tools | Jan Vanthienen {Jan Vanthienen Dblpjaxcidi}; Stephan Poelmans {Stephan Poelmans Dblphhxbehb}
+A Multi-Agent Environment for User Interface Design | Cecilia Inés Sosa Arias {Cecilia Inés Sosa Arias Dblpahxcfgh}; Beatriz Mascia Daltrini {Beatriz Mascia Daltrini Dblpaixeibc}
+Separating Application Functionality from the User Interface in a Distributed Environment | Nomusa Dlodlo {Nomusa Dlodlo Dblpeaxdfbi}; Carl Bamford {Carl Bamford Dblpeaxfgbc}
+Results Given by a New Evaluation System for Placement and Routing Heuristics | Reinhard Rauscher {Reinhard Rauscher Dblpchxbbaf}; Dieter Klawan {Dieter Klawan Dblpejxcbid}; Hans-Jürgen Bandelt {Hans-Jürgen Bandelt Dblpidxbdfh}
+A System for Heuristic Modifications on PLA - Specifications | Reinhard Rauscher {Reinhard Rauscher Dblpchxbbaf}; Andreas Krause {Andreas Krause Dblpihxbidbyh}
+Retiming for Circuits with Enable Registers | Hans-Georg Martin {Hans-Georg Martin Dblphbxcdaj}
+Transparency in a Replicated Network File System | Charles Changli Chin {Charles Changli Chin Dblpjjxfich}; Shang-Rong Tsai {Shang Rong Tsai Dblpchxefdc}
+Recovery Blocks and Algorithm-Based Fault Tolerance | Andrew M. Tyrrell {Andrew M. Tyrrell Dblptxamtyrrell}
+Communication Mechanism Independent Protocol Specification Based on CSP: A Case Study | Yong Sun {Yong Sun Dblpgexdddd}; Hongji Yang {Hongji Yang Dblphixefba}
+Software Monitoring and Debugging Using Compressed Signature Sequences | István Majzik {István Majzik Dblpeaxcabd}
+Preliminary Analysis Cycle for B-Method Software Development | Souâd Taouil-Traverson {Souâd Taouil-Traverson Dblpajxefbd}; Sylvie Vignes {Sylvie Vignes Dblpejxgeah}
+Pseudorandom versus Deterministic Testing of Intel 80x86 Processors | Janusz Sosnowski {Janusz Sosnowski Dblpaixccea}; A. Kusmierczyk {A. Kusmierczyk Dblpchxdec}
+On the Adequacy of Deriving Hardware Test Data from the Behavioral Specification | Ghassan Al Hayek {Ghassan Al Hayek Dblpjcxbdai}; Chantal Robach {Chantal Robach Dblpbfxbcfb}
+DELFIM: Error Detection by Thin Memory Protection | João Carlos Cunha {João Carlos Cunha Dblpfgxbaba}; João Gabriel Silva {João Gabriel Silva Dblpbcxecd}
+SCAN/BIST Techniques for Decreasing Test Storage and their implications to Test Pattern Generation | Roberto Bevacqua {Roberto Bevacqua Dblpjexejid}; Luca Guerrazzi {Luca Guerrazzi Dblpbcxffch}; Franco Fummi {Franco Fummi Dblpfaxcaij}
+N-Version Programming: A Unified Modeling Approach | Katerina Goseva-Popstojanova {Katerina Goseva-Popstojanova Dblpgxkaterinagosevapopstojanova}; Aksenti Grnarov {Aksenti Grnarov Dblpghxccc}
+Performance Evaluation of Testing Strategies in Parallel Systems | Oum-El-Kheir Benkahla {Oum-El-Kheir Benkahla Dblpehxgech}; F. Chevassu {F. Chevassu Dblpjcxfcjj}; B. Remy {B. Remy Dblpiixcbgj}; Chantal Robach {Chantal Robach Dblpbfxbcfb}
+Effective Approximate Fault Diagnosis of Systems with Inhomogeneous Test Invalidation | Tamás Bartha {Tamás Bartha Dblpihxich}
+Performance Analysis of Packet Switching Interconnection Networks with Finite Buffers | Aristotel Tentov {Aristotel Tentov Dblpbbxfbb}; Aksenti L. Grnarov {Aksenti L. Grnarov Dblpffxgchf}
+Multicast Routing Algorithms for Manhattan Street Network | Hoyoung Hwang {Hoyoung Hwang Dblphjxggdg}; Hyoungjun Kim {Hyoungjun Kim Dblpiexbegb}; Yanghee Choi {Yanghee Choi Dblpicxcaii}; Chongsang Kim {Chongsang Kim Dblphexbeag}
+Performance Comparison of Experimented Switching Architectures for ATM | Pertti Raatikainen {Pertti Raatikainen Dblpbhxbhbe}; Teleste Oy {Teleste Oy Dblpigxdifi}; Juha Zidbeck {Juha Zidbeck Dblpaaxdjbg}
+Connection Rerouting Method for General Application to Connection-Oriented Mobile Communication Net works | Minho Song {Minho Song Dblpjfxcccc}; Yanghee Choi {Yanghee Choi Dblpicxcaii}; Chongsang Kim {Chongsang Kim Dblphexbeag}
+Design and Performance of a Main Memory Hardware Data Compressor | Morten Kjelsø {Morten Kjelsø Dblpjbxggbb}; Mark Gooch {Mark Gooch Dblpfjxdcci}; Simon Jones {Simon Jones Dblpdixbbdbb}
+Performance Assessment of Contents Management in Multilevel On-Chip Caches | Pablo Ibáñez {Pablo Ibáñez Dblpccxghc}; Víctor Viñals {Víctor Viñals Dblpfcxfbc}
+Using Method Lookup Caches and Register Windowing to Speed Up Dynamically-Bound Object-Oriented Applications | Kanad Ghose {Kanad Ghose Dblpjdxegbg}; Kiran Raghavendra Desai {Kiran Raghavendra Desai Dblpbixgifg}; Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}
+Comparing Performances and Quality of Service of Group Communication Protocols | Elena Pagani {Elena Pagani Dblpaixdida}; Gian Paolo Rossi {Gian Paolo Rossi Dblpejxhdfyb}
+Experience of Adaptive Replication in Distributed File Systems | Giacomo Cabri {Giacomo Cabri Dblpfbxfjga}; Antonio Corradi {Antonio Corradi Dblpjaxcdja}; Franco Zambonelli {Franco Zambonelli Dblpfexdbea}
+A New Control Service Model Based on CORBA for Distributed Multimedia Objects | Han-Suk Choi {Han-Suk Choi Dblpadxcfaf}; Jae Soo Yoo {Jae Soo Yoo Dblpcgxgbjb}; Ok-Bae Chang {Ok-Bae Chang Dblpeixfdbh}
+Hardware/Software Co-Design of Communication Protocols | Stefan Fischer {Stefan Fischer Dblpfxstefanfischer}; Jacek Wytrebowicz {Jacek Wytrebowicz Dblpafxheg}; Stanislaw Budkowski {Stanislaw Budkowski Dblphbxdhib}
+Formal Specification of Communication Protocols Based on a Timed-SDL: Validation and Performance Prospects | Chie Dou {Chie Dou Dblpjbxbjhi}
+Formal Specification of Communication Protocols with Object-Based ECATNets | Mohamed Bettaz {Mohamed Bettaz Dblpcgxbgeb}; Mourad Maouche {Mourad Maouche Dblpjcxcbdb}; Kamel Barkaoui {Kamel Barkaoui Dblphexbfbf}
+The Design of a Specialised Processor for the Simulation of Sintering A. Postula | Adam Postula {Adam Postula Dblphaxbidg}; David Abramson {David Abramson Dblpajxgcad}; Paul Logothetis {Paul Logothetis Dblpbcxbfcd}
+Real-Time Scheduling Co-Processor in Hardware for Single and Multiprocessor Systems | Johan Stärner {Johan Stärner Dblpfgxgaeh}; Joakim Adomat {Joakim Adomat Dblpbhxfaig}; John Furunäs {John Furunäs Dblphdxcgfi}; Lennart Lindh {Lennart Lindh Dblpijxgcha}
+Design of a Hybrid Digital-Analog Neural Co-Processor for Signal Processing | Alexandre R. S. Romariz {Alexandre R. S. Romariz Dblpdbxcaf}; P. U. A. Ferreira {P. U. A. Ferreira Dblpgixdjhg}; J. V. Campêlo Jr. {J. V. Campêlo Jr. Dblpfjxfjjg}; Marcio L. Graciano Jr. {Marcio L. Graciano Jr. Dblpgixfihg}; José C. da Costa {José C. da Costa Dblpbbjxebdd}
+An FPGA-Based Square-Root Co-Processor | Vassilliy Tchoumatchenko {Vassilliy Tchoumatchenko Dblpijxedea}; Tania Vassileva {Tania Vassileva Dblpeixdcai}; P. Gurov {P. Gurov Dblpafxdifa}
+Parallel Set Operations with Visual Data | Petr Zemánek {Petr Zemánek Dblpaixehae}
+Parallel Approaches to the Segmentation of Free-Hand Drawings | Richard Canham {Richard Canham Dblphcxfhgh}; Stephen L. Smith {Stephen L. Smith Dblpiaxgahiyc}; Andrew M. Tyrrell {Andrew M. Tyrrell Dblptxamtyrrell}
+Efficient Program Composition on Parix by the Ensemble Methodology | John Yiannis Cotronis {John Yiannis Cotronis Dblpcxyanniscotronis}
+Paradigms for Parallel Dynamic Programming | Casiano Rodríguez {Casiano Rodríguez Dblpfbxfcgb}; José L. Roda {José L. Roda Dblpddxccif}; F. García {F. García Dblpdixddjc}; Francisco Almeida {Francisco Almeida Dblpaaxcghb}; Daniel González {Daniel González Dblpehxdfdg}
+The Design and Implementation of a Multimedia Storage Server to Support Video-on-Demand Applications | Anastasio Molano {Anastasio Molano Dblpgfxcbjf}; Alberto García-Martínez {Alberto García-Martínez Dblpdfxdabb}; Ángel Viña {Ángel Viña Dblpdjxbihj}
+Architecture and Implementation for Scalable Transfer of Live Videos in Multimedia Applications | Robert Hess {Robert Hess Dblpaixcbdf}; Tino Hutschenreuther {Tino Hutschenreuther Dblpdjxejib}; Ralf Lehmann {Ralf Lehmann Dblpccxcibc}; Alexander Schill {Alexander Schill Dblpfbxdjej}
+Automatic Scheduling of Applications with Temporal QoS Constraints: A Case Study | Jocelyne Farhat-Gissler {Jocelyne Farhat-Gissler Dblpjjxfjih}; Isabelle M. Demeure {Isabelle M. Demeure Dblpdxisabellemdemeure}
+Towards Extremely Fast Context Switching in a Block-Multithreaded Processor | Winfried Grünewald {Winfried Grünewald Dblpjaxjfj}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Low-Power Embedded Microprocessor Design | Christian Piguet {Christian Piguet Dblpcjxfhfd}; Thierry Schneider {Thierry Schneider Dblpcdaxjadh}; Jean-Marc Masgonty {Jean-Marc Masgonty Dblpfgxfdge}; Claude Arm {Claude Arm Dblpedxddhj}; Serge Durand {Serge Durand Dblpgexbdbd}; M. Stegers {M. Stegers Dblpfbxdehb}
+A Fast Capability Extension to a RISC Architecture | Kanad Ghose {Kanad Ghose Dblpjdxegbg}; Pavel Vasek {Pavel Vasek Dblpfixdeie}
+Broadcast with Time and Causality Constraints for Multimedia Applications | Roberto Baldoni {Roberto Baldoni Dblpbxrbaldoni}; Michel Raynal {Michel Raynal Dblprxmichelraynal}; Ravi Prakash {Ravi Prakash Dblppxraviprakash}; Mukesh Singhal {Mukesh Singhal Dblpsxmukeshsinghal}
+Causal Modeling of a Video-on-Demand System Using Predicate/Transition Net Formalism | Tino Pyssysalo {Tino Pyssysalo Dblpbixjce}; Leo Ojala {Leo Ojala Dblpdjxgafi}
+Statistical Admission Control in Video Servers with Variable Bit-Rate Streams and Constant Time Length Retrieva | Ernst W. Biersack {Ernst W. Biersack Dblpexernstwbiersack}; Frédéric Thiesse {Frédéric Thiesse Dblpefxcjib}
+Instruction Scheduling for a Superscalar Architecture | Roger Collins {Roger Collins Dblpjfxgcch}; Gordon B. Steven {Gordon B. Steven Dblphexcfeh}
+Load Balancing in Superscalar Architectures | Eliseu M. Chaves Filho {Eliseu M. Chaves Filho Dblpahxgfa}; Edil S. T. Fernandes {Edil S. T. Fernandes Dblpejxbbdja}; Andrew Wolfe {A. Wolfe Dblpaexcef}

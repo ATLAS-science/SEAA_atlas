@@ -1,0 +1,54 @@
+# SEAA 2007
+# source: https://dblp.org/db/conf/euromicro/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+A Taxonomy of Information Security for Service-Centric Systems | Pekka Savolainen {Pekka Savolainen Dblpibxbegf}; Eila Niemelä {Eila Niemelä Dblpgdxhdfd}; Reijo Savola {Reijo Savola Dblpcjxbhdg}
+Component-Based and Service-Oriented Software Engineering: Key Concepts and Principles | Hongyu Pei Breivold {Hongyu Pei Breivold Dblpfexgiec}; Magnus Larsson {Magnus Larsson Dblpfexegcf}
+A Component Model for Adaptive Middleware Services and Applications | Daniel Pakkala {Daniel Pakkala Dblpajxfgcd}; Juho Perälä {Juho Perälä Dblpjbxhgbh}; Eila Niemelä {Eila Niemelä Dblpgdxhdfd}
+Elastic Components: Addressing Variance of Quality Properties in Components | George Kakarontzas {George Kakarontzas Dblpifxdbfc}; Panagiotis Katsaros {Panagiotis Katsaros Dblpcaxcjch}; Ioannis Stamelos {Ioannis Stamelos Dblpcgxddeb}
+Improving service selection in component-based architectures with optimal stopping | Oliver Skroch {Oliver Skroch Dblpeaxegcg}; Klaus Turowski {Klaus Turowski Dblptxkturowski}
+Using a Configurator for Predictable Component Composition | Varvana Myllärniemi {Varvana Myllärniemi Dblphixffhj}; Mikko Raatikainen {Mikko Raatikainen Dblpcbxhda}; Tomi Männistö {Tomi Männistö Dblpdbxdgib}
+Using Model Differencing for Architecture-level Regression Testing | Henry Muccini {Henry Muccini Dblpmxhenrymuccini}
+Guiding Component-Based Hardware/Software Co-Verification with Patterns | Juncao Li {Juncao Li Dblpdhxcfei}; Fei Xie {Fei Xie Dblpfbxbdbg}; Huaiyu Liu {Huaiyu Liu Dblpiexdaic}
+Partial Verification of Software Components: Heuristics for Environment Construction | Pavel Parízek {Pavel Parízek Dblpgaxdece}; Frantisek Plásil {Frantisek Plásil Dblpacxfdhh}
+A Software Component Maturity Model (SCMM) | Alexandre Alvaro {Alexandre Alvaro Dblpaxalexandrealvaro}; Eduardo Santana de Almeida {Eduardo Santana de Almeida Dblpaxeduardosantanadealmeida}; Silvio Romero de Lemos Meira {Silvio Romero de Lemos Meira Dblpmxsrdelemosmeira}
+An Experimental Study in Domain Engineering | Eduardo Santana de Almeida {Eduardo Santana de Almeida Dblpaxeduardosantanadealmeida}; Alexandre Alvaro {Alexandre Alvaro Dblpaxalexandrealvaro}; Vinicius Cardoso Garcia {Vinicius Cardoso Garcia Dblpgxviniciuscardosogarcia}; Daniel Lucrédio {Daniel Lucrédio Dblphexdgbd}
+Compatibility and reuse in component-based systems via type and unit inference | Christian Kühnel {Christian Kühnel Dblpkxchristiankuhnel}; Andreas Bauer {Andreas Bauer Dblpbxandreasbauerc}; Michael Tautschnig {Michael Tautschnig Dblpbixbdcd}
+Platform Design for Software Product Lines of Data-intensive Systems | Gernot Schmoelzer {Gernot Schmoelzer Dblpefxcdhe}; Christian Kreiner {Christian Kreiner Dblpehxeefc}; Michael Thonhauser {Michael Thonhauser Dblpffxcjfh}
+Applying a Model-based Approach for Embedded System Development | Christian Bunse {Christian Bunse Dblpbcxgjig}; Hans-Gerhard Groß {Hans-Gerhard Groß Dblpbdxdjbd}; Christian Peper {Christian Peper Dblpecxgjbc}
+Component-Based Design of Safe Real-Time Kernels for Embedded Systems | Jesper Berthing {Jesper Berthing Dblpicxehhi}; Christo Angelov {Christo Angelov Dblpdfxeedi}
+A Scenario-based Approach to Increasing Service Availability at Runtime Reconfiguration of Component-based Systems | Jasminka Matevska {Jasminka Matevska Dblpmxjasminkamatevska}; Wilhelm Hasselbring {Wilhelm Hasselbring Dblphxwilhelmhasselbring}
+A Light-Weight Implementation Scheme of the Tree Morphing Protocol for Mobile Multicast Sources | Olaf Christ {Olaf Christ Dblpjfxbbib}; Thomas C. Schmidt {Thomas C. Schmidt Dblpsxtcschmidt}; Matthias Wählisch {Matthias Wählisch Dblpjbxfjhi}
+A Performance Evaluation of RSerPool Server Selection Policies in Varying Heterogeneous Capacity Scenarios | Thomas Dreibholz {Thomas Dreibholz Dblpbbxfjae}; Xing Zhou {Xing Zhou Dblpcdxgcggyb}; Erwin P. Rathgeb {Erwin P. Rathgeb Dblpfhxbfad}
+A Dynamic Forwarding Point (DFP) Control Scheme for Fast Handoff | Chung-Ming Huang {Chung-Ming Huang Dblpdaxefag}; Tz-Heng Hsu {Tz-Heng Hsu Dblpfexbjdg}; Meng-Shu Chiang {Meng-Shu Chiang Dblpiixbfij}
+Transit-Stub Architecture for Peer-to-Peer SIP | Lichun Li {Lichun Li Dblpbgxbcic}; Juwei Shi {Juwei Shi Dblpbaxfibe}; Wenjie Lin {Wenjie Lin Dblpjixdhjg}; Yao Wang {Yao Wang Dblphcxgci}; Yinong Li {Yinong Li Dblpjgxgec}; Yang Ji {Yang Ji Dblphcxbafgyb}
+Performance Analysis of Power Allocation with QoS Constraints in BLAST System | Jie Hu {Jie Hu Dblpjaxfage}; Xianzhong Xie {Xianzhong Xie Dblpiaxdbdf}; Xing Xu {Xing Xu Dblphgxide}
+Quality-of-Service Management in ASEMA System for Unicast MPEG4 Video Transmissions | Johannes Oikarinen {Johannes Oikarinen Dblpfexbbda}; Tomi Räty {Tomi Räty Dblpjhxcgaf}; Luo Miao {Luo Miao Dblpfdxgihi}; Markus Sihvonen {Markus Sihvonen Dblpajxbbij}
+Communication in Distributed Agile Development: A Case Study | Mikko Korkala {Mikko Korkala Dblpjdxbjfc}; Pekka Abrahamsson {Pekka Abrahamsson Dblphbxfiaj}
+Perceived Effects of Pair Programming in an Industrial Context | Jari Vanhanen {Jari Vanhanen Dblpejxgfbe}; Pekka Abrahamsson {Pekka Abrahamsson Dblphbxfiaj}
+Integrated Support for Product Configuration and Requirements Engineering in Product Derivation | Rick Rabiser {Rick Rabiser Dblprxrickrabister}; Deepak Dhungana {Deepak Dhungana Dblpcixbfdh}
+Aspects of Software Quality Assurance in Open Source Software Projects: Two Case Studies from Apache Project | Dindin Wahyudin {Dindin Wahyudin Dblpefxggfd}; Alexander Schatten {Alexander Schatten Dblpsxalexanderschatten}; Dietmar Winkler {Dietmar Winkler Dblpgaxcagh}; Stefan Biffl {Stefan Biffl Dblpbxstefanbiffl}
+Understanding Success and Failure Profiles of ERP Requirements Engineering: an Empirical Study | Maya Daneva {Maya Daneva Dblpbhxdhgb}
+Early Software Product Improvement with Sequential Inspection Sessions: An Empirical Investigation of Inspector Capability and Learning Effects | Dietmar Winkler {Dietmar Winkler Dblpgaxcagh}; Bettina Thurnher {Bettina Thurnher Dblpgaxfabe}; Stefan Biffl {Stefan Biffl Dblpbxstefanbiffl}
+Testing High-Reliability Software for Continuous Casting Steel Plants - Experiences and Lessons Learned from Siemens VAI | Stefan Larndorfer {Stefan Larndorfer Dblpfgxggfe}; Rudolf Ramler {Rudolf Ramler Dblpjfxecff}; Christian Federspiel {Christian Federspiel Dblpcbxdige}; Klaus Lehner {Klaus Lehner Dblpifxffee}
+Outlining Developers' Testing Process Model | Mira Kajko-Mattsson {Mira Kajko-Mattsson Dblpcaxa}; Therez Bjornsson {Therez Bjornsson Dblphfxehdb}
+Unifying Inspection Processes to Create a Framework to Support Static Quality Assurance Planning | Christian Denger {Christian Denger Dblpgexgjjh}; Frank Elberzhager {Frank Elberzhager Dblpaexecee}
+Experiences with Introducing a new Software Process Model at T-Systems | Frank Marschall {Frank Marschall Dblpgbxejjd}
+Evaluating the Internal Consistency of the Base Questions in the Express Process Appraisal | N. G. Lester {N. G. Lester Dblpdbxffjd}; F. George Wilkie {F. George Wilkie Dblpdaxbcgh}; Donald McFall {Donald McFall Dblpggxhid}; M. P. Ware {M. P. Ware Dblphdxedgj}
+A Comprehensive Planning Framework for Selecting and Customizing Quality Assurance Techniques | Frank Elberzhager {Frank Elberzhager Dblpaexecee}; Christian Denger {Christian Denger Dblpgexgjjh}
+Reflective and Refractive Variables: A Model for Effective and Maintainable Adaptive-and-Dependable Software | Vincenzo De Florio {Vincenzo De Florio Dblpefxbeje}; Chris Blondia {Chris Blondia Dblpijxbfag}
+Software Process Modeling and Execution: The UML4SPM to WS-BPEL Approach | Reda Bendraou {Reda Bendraou Dblphhxgdfe}; Andrey Sadovykh {Andrey Sadovykh Dblpgfxbfgg}; Marie-Pierre Gervais {Marie-Pierre Gervais Dblphgxdfid}; Xavier Blanc {Xavier Blanc Dblpdhxdbfjyb}
+A Two-Step Model for Defect Density Estimation | F. Onur Kutlubay {F. Onur Kutlubay Dblpifxdadi}; Burak Turhan {Burak Turhan Dblpgcxbjhe}; Ayse Basar Bener {Ayse Basar Bener Dblpffxcjjh}
+SensBution: A Rule-Based Peer-to-Peer Approach for Sensor-Based Infrastructures | Tom Gross {Tom Gross Dblpgxtomgross}; Thilo Paul-Stueve {Thilo Paul-Stueve Dblpehxddbh}; Tsvetomira Palakarska {Tsvetomira Palakarska Dblpbbxedja}
+Interactivity in Legal Web Courses through Direct Response Systems | Michael Sonntag {Michael Sonntag Dblpddxiig}
+Analysis of BPEL Data Dependencies | Yongyan Zheng {Yongyan Zheng Dblpjfxgba}; Jiong Zhou {Jiong Zhou Dblpdhxbjhc}; Paul Krause {Paul Krause Dblpeaxgaci}
+Dynamic re-negotiations of SLA in service composition scenarios | Giuseppe Di Modica {Giuseppe Di Modica Dblpfcxgdce}; Valerio Regalbuto {Valerio Regalbuto Dblpbbxe}; Orazio Tomarchio {Orazio Tomarchio Dblpedxfdhj}; Lorenzo Vita {Lorenzo Vita Dblpccxebah}
+An Architecture for Authorization in Grids using Shibboleth and VOMS | Ralf Groeper {Ralf Groeper Dblpacxgejb}; Christian Grimm {Christian Grimm Dblpdbxgagb}; Stefan Piger {Stefan Piger Dblpegxjfg}; Jan Wiebelitz {Jan Wiebelitz Dblpiixecjb}
+GridIJ - A Dynamic Grid Service Architecture for Scientific Image Processing | Alexander Frank {Alexander Frank Dblpeaxjgb}; Rainer Stotzka {Rainer Stotzka Dblpeixbecg}; Thomas Jejkal {Thomas Jejkal Dblpigxgce}; Volker Hartmann {Volker Hartmann Dblpfixcfab}; Michael Sutter {Michael Sutter Dblpjcxghdf}; Hartmut Gemmeke {Hartmut Gemmeke Dblpbjxcbec}
+Increase ICT Project Success with Concrete Scope Management | Carol Dekkers {Carol Dekkers Dblpjjxeaca}; Pekka Forselius {Pekka Forselius Dblpegxcehg}
+Acquiring Innovative Software Systems: Experiences from the Field | Onur Demirörs {Onur Demirörs Dblpeixeedi}; N. Alpay Karagöz {N. Alpay Karagöz Dblpbdexjgaj}; Çigdem Gencel {Çigdem Gencel Dblpgjxfjhc}
+Communicating Risk Information in Agile and Traditional Environments | Jaana Nyfjord {Jaana Nyfjord Dblpicxccg}; Mira Kajko-Mattsson {Mira Kajko-Mattsson Dblpcaxa}
+Scope Management of Non-Functional Requirements | Mohamad Kassab {Mohamad Kassab Dblpffxdjb}; Maya Daneva {Maya Daneva Dblpbhxdhgb}; Olga Ormandjieva {Olga Ormandjieva Dblpoxolgaormandjieva}
+Attribute Selection in Software Engineering Datasets for Detecting Fault Modules | Daniel Rodríguez {Daniel Rodríguez Dblpaaxhgdd}; Roberto Ruiz {Roberto Ruiz Dblpsxrobertoruizsanchez}; Juan Jose Cuadrado-Gallego {Juan Jose Cuadrado-Gallego Dblpcxjuanjosecuadradogallego}; Jesús S. Aguilar-Ruiz {Jesús S. Aguilar-Ruiz Dblpaxjesussaguilarruiz}; Miguel Garre {Miguel Garre Dblpbgxeeeb}

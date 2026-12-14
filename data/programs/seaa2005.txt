@@ -1,0 +1,62 @@
+# SEAA 2005
+# source: https://dblp.org/db/conf/euromicro/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 8 records with no authors.
+Developing Content-Intensive Applications with XML Documents, Document Transformations and Software Components | José Luis Sierra {José Luis Sierra Dblpsxjoseluissierra}; Alfredo Fernández-Valmayor {Alfredo Fernández-Valmayor Dblpiexcbfh}; Baltasar Fernández-Manjón {Baltasar Fernández-Manjón Dblphdxcbjg}; Antonio Navarro {Antonio Navarro Dblpnxantonionavarroaaab}
+Towards Development and Use of In-house Component Framework: Results and Expectations | Vladimir Lilov {Vladimir Lilov Dblpbbxfagd}; Sylvia Ilieva {Sylvia Ilieva Dblpedxfdaj}
+Towards a Components Grouping Technique within | Ana P. T. Bacelo Blois {Ana P. T. Bacelo Blois Dblpidxcai}; Cláudia Maria Lima Werner {Cláudia Maria Lima Werner Dblpwxcmlwerner}; Karin Becker {Karin Becker Dblpaaxdaia}
+Fine-grained Contract Negotiation for Hierarchical Software Components | Hervé Chang {Hervé Chang Dblpcxhervechang}; Philippe Collet {Philippe Collet Dblpiexbjgh}
+Modelling of Input-Parameter Dependency for Performance Predictions of Component-Based Embedded Systems | Egor Bondarev {Egor Bondarev Dblpfcxcefa}; Peter H. N. de With {Peter H. N. de With Dblpwxpeterhndewith}; Michel R. V. Chaudron {Michel R. V. Chaudron Dblpcxmrvchaudron}; Johan Muskens {Johan Muskens Dblpcgxdja}
+Analyzing Component-Based Systems Using the Self-Organizing Map | Heikki Verta {Heikki Verta Dblpbixfhdj}
+QoS-aware Mobile Middleware for Video Streaming | Sten Lundesgaard Amundsen {Sten Lundesgaard Amundsen Dblphcxcead}; Ketil Lund {Ketil Lund Dblpbdxfda}; Carsten Griwodz {Carsten Griwodz Dblpbhxfhdb}; Pål Halvorsen {Pål Halvorsen Dblpfgxeiac}
+A Framework to Specify Incremental Software Architecture Transformations | Olivier Barais {Olivier Barais Dblpjhxjeh}; Laurence Duchien {Laurence Duchien Dblpdxlaurenceduchien}; Anne-Françoise Le Meur {Anne-Françoise Le Meur Dblphjxecg}
+Enhancing the Management of a J2EE Application Server using a Component-Based Architecture | Takoua Abdellatif {Takoua Abdellatif Dblpcbxfbed}
+QoSOnt: a QoS Ontology for Service-Centric Systems | Glen Dobson {Glen Dobson Dblphgxedfb}; Russell Lock {Russell Lock Dblpbdxghjg}; Ian Sommerville {Ian Sommerville Dblpsxiansommerville}
+A Taxonomy of Software Component Models | Kung-Kiu Lau {Kung-Kiu Lau Dblplxkungkiulau}; Zheng Wang {Zheng Wang Dblpwxzhengwangbf}
+Composition Assessment Metrics for CBSE | Miguel Goulão {Miguel Goulão Dblpaaxgdac}; Fernando Brito e Abreu {Fernando Brito e Abreu Dblpiexfdie}
+Software Component Certification: A Survey | Alexandre Alvaro {Alexandre Alvaro Dblpaxalexandrealvaro}; Eduardo Santana de Almeida {Eduardo Santana de Almeida Dblpaxeduardosantanadealmeida}; Silvio Romero de Lemos Meira {Silvio Romero de Lemos Meira Dblpmxsrdelemosmeira}
+Surviving Errors in Component-Based Software | Titos Saridakis {Titos Saridakis Dblpfcxffdf}
+Patterns and Component-Oriented System Development | John Edward Hutchinson {John Edward Hutchinson Dblpbiexgjhc}; Gerald Kotonya {Gerald Kotonya Dblpcjxcjgj}
+The Audition Framework for Testing Web Services Interoperability | Antonia Bertolino {Antonia Bertolino Dblpadxdjbj}; Andrea Polini {Andrea Polini Dblpjaxdcj}
+Distribution of a Hierarchical Component in a Non-Connected Environment | Didier Hoareau {Didier Hoareau Dblphfxebia}; Yves Mahéo {Yves Mahéo Dblpbfxedef}
+A Hybrid Component-Based System Development Process | Egon Teiniker {Egon Teiniker Dblpdexjj}; Gernot Schmoelzer {Gernot Schmoelzer Dblpefxcdhe}; Joerg Faschingbauer {Joerg Faschingbauer Dblpcdxcefh}; Christian Kreiner {Christian Kreiner Dblpehxeefc}; Reinhold Weiss {Reinhold Weiss Dblpidxgche}
+How Agile COTS Selection Methods are (and can be)? | Fredy Navarrete {Fredy Navarrete Dblpfaxcgii}; Pere Botella {Pere Botella Dblphhxeafi}; Xavier Franch {Xavier Franch Dblpfxxavierfranch}
+Visual Assessment Techniques for Component-Based Framework Evolution | Lucian Voinea {Lucian Voinea Dblphcxfdfe}; Alexandru C. Telea {Alexandru C. Telea Dblptxalexandrutelea}
+Process Patterns for Software Systems In-house Integration and Merge Experiences from Industry | Rikard Land {Rikard Land Dblplxrikardland}; Ivica Crnkovic {Ivica Crnkovic Dblpcxivicacrnkovic}; Stig Larsson {Stig Larsson Dblphhxbjcfyc}
+The Impact of Process Workshop Involvement on the Use of an Electronic Process Guide: A Case Study | Nils Brede Moe {Nils Brede Moe Dblpcgxgdad}; Torgeir Dingsøyr {Torgeir Dingsøyr Dblpacxic}
+The Introduction and Use of a Tailored Unified Process A Case Study | Hans Westerheim {Hans Westerheim Dblpfbxeifg}; Geir Kjetil Hanssen {Geir Kjetil Hanssen Dblpdixedb}
+Case studies on Analyzing Software Architectures for Usability | Eelke Folmer {Eelke Folmer Dblpfgxbada}; Jan Bosch {Jan Bosch Dblpgaxgief}
+Design failure cost as a measure of a process measurement system (a method for building the system and evaluating the measure) | Karl W. Wagner {Karl W. Wagner Dblphfxegdj}; Walter Dürr {Walter Dürr Dblpcaxeedg}
+Improvement of Design Specifications with Inspection and Testing | Dietmar Winkler {Dietmar Winkler Dblpgaxcagh}; Bernhard Riedl {Bernhard Riedl Dblpaaxjhi}; Stefan Biffl {Stefan Biffl Dblpbxstefanbiffl}
+RUPSec : Extending Business Modeling and Requirements Disciplines of RUP for Developing Secure Systems | Pooya Jaferian {Pooya Jaferian Dblpgjxgdig}; Golnaz Elahi {Golnaz Elahi Dblpjbxbfgf}; Mohammad Reza Ayatollahzadeh Shirazi {Mohammad Reza Ayatollahzadeh Shirazi Dblpjbxijd}; Babak Sadeghian {Babak Sadeghian Dblphaxgccj}
+Software Security Analysis - Execution Phase Audit | Bengt Carlsson {Bengt Carlsson Dblpcjxffgj}; Dejan Baca {Dejan Baca Dblpjixdigg}
+Multi-level Configuration Management with Fine-grained Logical Units | Tien Nhut Nguyen {Tien Nhut Nguyen Dblpnxtiennhutnguyen}; Ethan V. Munson {Ethan V. Munson Dblpmxethanvmunson}; John Tang Boyland {John Tang Boyland Dblpbxjohntangboyland}; Cheng Thao {Cheng Thao Dblpaixhha}
+From Agile Software Development to Agile Businesses | Christoph Steindl {Christoph Steindl Dblpcgxefii}
+Agile Procurement: New Acquisition Approach to Agile Software Development | Diane Jamieson {Diane Jamieson Dblpabxcbdd}; Kevin Vinsen {Kevin Vinsen Dblpjaxgggd}; Guy Callender {Guy Callender Dblpaaxfgab}
+Naked Objects versus Traditional Mobile Platform Development: A Comparative Case Study | Heikki Keränen {Heikki Keränen Dblpefxggff}; Pekka Abrahamsson {Pekka Abrahamsson Dblphbxfiaj}
+Encouraging Self-Organization: Reflections on a Quality Improvement Workshop | Rudolf Ramler {Rudolf Ramler Dblpjfxecff}; Dagmar Auer {Dagmar Auer Dblpaexggf}
+An Outline of CM3: Emergency Problem Management | Mira Kajko-Mattsson {Mira Kajko-Mattsson Dblpcaxa}; Per Winther {Per Winther Dblpbhxbjdj}; Brian Vang {Brian Vang Dblpdcxcfhb}; Anne Petersen {Anne Petersen Dblpaexbjjg}
+Improving the admissibility of flows with bounded arrivals and bounded delay requirements in rate-controlled packet networks | Slim Abdellatif {Slim Abdellatif Dblpjexbaca}; Guy Juanole {Guy Juanole Dblpaixejeb}
+Using distributed admission control to support multimedia applications in MANET environments | Carlos Miguel Tavares Calafate {Carlos Miguel Tavares Calafate Dblpjdxcjbc}; Pietro Manzoni {Pietro Manzoni Dblpccxcjgh}; Manuel P. Malumbres {Manuel P. Malumbres Dblpifxegbh}
+Distributed P2P Merging Policy to Decentralize the Multicasting Delivery | Xiaoyuan Yang {Xiaoyuan Yang Dblpjfxbbehi}; Porfidio Hernández {Porfidio Hernández Dblpiaxhfj}; Ana Ripoll {Ana Ripoll Dblpchxcjbf}; Remo Suppi {Remo Suppi Dblpjjxccba}; Emilio Luque {Emilio Luque Dblpjcxejec}; Fernando Cores {Fernando Cores Dblpajxeibd}
+User Behaviour Analysis of a Video-On-Demand Service with a Wide Variety of Subjects and Lengths | Manuel Vilas {Manuel Vilas Dblpcixbabb}; Xabiel G. Pañeda {Xabiel G. Pañeda Dblppxxabielgpaneda}; Roberto García {Roberto García Dblpehxgjcyc}; David Melendi {David Melendi Dblpecxghje}; Víctor G. García {Víctor G. García Dblpbfxbahf}
+A Hybrid Spatial-Temporal Fine Granular Scalable Coding for Adaptive QoS Internet Video | Chung-Ming Huang {Chung-Ming Huang Dblpdaxefag}; Chung-Wei Lin {Chung-Wei Lin Dblpihxbb}
+Traffic Engineering from a Fiber To Service Area Access Network | Roberto García {Roberto García Dblpehxgjcyc}; Isabel Rodríguez {Isabel Rodríguez Dblpicxdahi}; Víctor G. García {Víctor G. García Dblpbfxbahf}; Xabiel G. Pañeda {Xabiel G. Pañeda Dblppxxabielgpaneda}; David Melendi {David Melendi Dblpecxghje}
+A Model for User Based Traffic Accounting | Ge Zhang {Ge Zhang Dblphaxgdggyf}; Bernd Reuther {Bernd Reuther Dblpgbxcfdh}
+Network traffic analyzing and monitoring locations in the IP Multimedia Subsystem | Tomi Räty {Tomi Räty Dblpjhxcgaf}; Jouko Sankala {Jouko Sankala Dblphexeih}; Markus Sihvonen {Markus Sihvonen Dblpajxbbij}
+The Mobile Telecommunications Industry: the Competition under the Hypothesis of Price Discrimination Strategy | Livio Cricelli {Livio Cricelli Dblpdcxfjgg}; Francesca Di Pillo {Francesca Di Pillo Dblpcdxhcj}; Massimo Gastaldi {Massimo Gastaldi Dblpdexedec}
+Nested Uniform Resource Identifiers | Manuel Urueña {Manuel Urueña Dblpidxgeaj}; David Larrabeiti {David Larrabeiti Dblpagxdccj}
+Voice over IP - Considerations for a Next Generation Architecture | Markus Hillenbrand {Markus Hillenbrand Dblpijxebbg}; Joachim Götze {Joachim Götze Dblpcbxefga}; Paul Müller {Paul Müller Dblpmxpaulmullerb}
+RSerPool - Providing Highly Available Services using Unreliable Servers | Thomas Dreibholz {Thomas Dreibholz Dblpbbxfjae}; Erwin P. Rathgeb {Erwin P. Rathgeb Dblpfhxbfad}
+ASQue: an agent communication language for ad-hoc wireless sensor networks | S. N. I. Mount {S. N. I. Mount Dblpmxsnimount}; Robert M. Newman {R. M. Newman Dblpnxrmnewman}; S. R. Lakin {S. R. Lakin Dblpcexciej}; R. J. Low {R. J. Low Dblpdaxfjgj}; Elena I. Gaura {Elena I. Gaura Dblpabxffif}
+A Tool for Reliability and Availability Prediction | Anne Immonen {Anne Immonen Dblpbcxjjh}; Antti Niskanen {Antti Niskanen Dblpccxebba}
+UML-based Design of Network Processors Applications | Antonia Bertolino {Antonia Bertolino Dblpadxdjbj}; Guglielmo De Angelis {Guglielmo De Angelis Dblpefxfjaa}; Raffaela Mirandola {Raffaela Mirandola Dblpiaxbjb}
+Component-based vs. Model-based Development: A Comparison in the Context of Vehicular Embedded Systems | Martin Törngren {Martin Törngren Dblpjfxbebb}; De-Jiu Chen {De-Jiu Chen Dblpdaxccbj}; Ivica Crnkovic {Ivica Crnkovic Dblpcxivicacrnkovic}
+A Tool Integration Platform for Multi-Disciplinary Development | Jad El-khoury {Jad El-khoury Dblpccxedhe}; Ola Redell {Ola Redell Dblpbbxeidj}; Martin Törngren {Martin Törngren Dblpjfxbebb}
+Model Interchange Using OMG Standards | Marcus Alanen {Marcus Alanen Dblpbfxdbaj}; Ivan Porres {Ivan Porres Dblpfcxfgbc}
+PRIMI-An Open Platform for the Rapid and Easy Development of Instant Messaging Infrastructures | Tom Gross {Tom Gross Dblpgxtomgross}; Christoph Oemig {Christoph Oemig Dblpdhxeeeg}
+Evolution of Web Computing Systems: Experiences from Web-Portal Projects | Andreas Billig {Andreas Billig Dblpccxeac}; Jan Gottschick {Jan Gottschick Dblpbfxedgb}; Kurt Sandkuhl {Kurt Sandkuhl Dblpcjxgjba}
+Interest Derivation through Keywords | Michael Sonntag {Michael Sonntag Dblpddxiig}; Andreas Putzinger {Andreas Putzinger Dblpegxeicd}
+A Toolbar for Efficient Interaction in Online Communities | Sabine Kolvenbach {Sabine Kolvenbach Dblpjaxeaai}; Wolfgang Gräther {Wolfgang Gräther Dblpgxwolfganggrather}; Konrad Klöckner {Konrad Klöckner Dblpecxfcbe}

@@ -1,0 +1,97 @@
+# SEAA 1994
+# source: OpenAlex (https://api.openalex.org/) and Crossref (https://api.crossref.org/), read 2026-12-14:
+#   the papers of the proceedings of SEAA 1994, which dblp does not list
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04)
+# A person is joined to a dblp person when the ORCID is on the person's dblp records, or exactly one
+# DSD/SEAA author of the years around it fits, or exactly one dblp person has the full name;
+# the others are written by name only. When dblp lists this year, this file is made again from dblp.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+The design of fault-tolerant real-time systems | Hermann Kopetz {Hermann Kopetz Dblpkxhermannkopetz}
+Mobility reduction based scheduling with allocation emphasis in datapath design | Shaojun Wei {Shaojun Wei Dblpdjxgbga}; Judith M. LeRoy; R.G. Crappe; T. Nancy
+CoDesign with the MCSE methodology | Jean Paul Calvez {Jean Paul Calvez Dblpfixccbi}; Olivier Pasquier {Olivier Pasquier Dblpfgxgje}; D. Isidoro; D. Jeuland
+A new approach in microcode optimization | Reinhard Rauscher {Reinhard Rauscher Dblpchxbbaf}
+Database retrieval techniques | Michael Taylor
+Efficient storage management for large dynamic objects | Byung-Yeon Hwang {Byung-Yeon Hwang Dblpjdxfgbh}; Inhwan Jung {Inhwan Jung Dblpdaxhdcf}; Songchun Moon {Songchun Moon Dblpeixffef}
+Tree query optimization in distributed object-oriented databases | Hyeokman Kim {Hyeokman Kim Dblpiixfbej}; Suk‐Ho Lee
+Spatial query processing in geographic database systems | Byung-Yeon Hwang {Byung-Yeon Hwang Dblpjdxfgbh}; Taekyung Byun {Taekyung Byun Dblpibxgeg}; Songchun Moon {Songchun Moon Dblpeixffef}
+An improved selection-based parallel range-join algorithm in hypercubes | Hong Shen {Hong Shen Dblphexdcehyb}
+Hyperplane partitioning of arrays based on eigenvector analysis | Luis Angel Barragan {Luis Angel Barragan Dblpcdxghjc}; Armando Roy {Armando Roy Dblpbdxfeca}
+High level synthesis based on formal methods | Werner Grass {Werner Grass Dblpjbxddgh}; Matthias Mutz {Matthias Mutz Dblpbixbac}; Wolf-Dieter Tiedemann {Wolf-Dieter Tiedemann Dblpajxecca}
+An exercise in formally based circuit synthesis from a behavioural specification in interval temporal logic | R. Elliott
+A formal semantic model to fit SIL for transformational design | Corrie Huijs {Corrie Huijs Dblpjhxgjab}; Thijs Krol {Thijs Krol Dblpkxthijskrol}
+Genetic processing of the traveling salesman problem with the associative architecture AM/sup 3/ | S. Zickenheiner {S. Zickenheiner Dblphixgied}; T. Nicolaou; Andreas Bleck {Andreas Bleck Dblpedxggig}; Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}
+A new hardware cache coherence scheme | J. Cheng; Ulrich Finger {Ulrich Finger Dblpdhxcega}; Ciaran O'Donnell {Ciaran O'Donnell Dblpbcxcgej}
+Implementation of hardware structures through configurable logic | Jonas Knopman {Jonas Knopman Dblpjdxed}; Edil S. T. Fernandes {Edil S. T. Fernandes Dblpejxbbdja}; A.C. Mesquita
+Developing software systems with domain oriented reuse | Adil Al-Yasiri {Adil Al-Yasiri Dblpfhxbijj}; Muthu Ramachandran {Muthu Ramachandran Dblpdfxbjhj}
+Slicing large programs to isolate reusable functions | Gerardo Canfora {Gerardo Canfora Dblpgdxeede}; Andrea De Lucia {Andrea De Lucia Dblpddxchif}; Giuseppe Antonio Di Lucca {Giuseppe Antonio Di Lucca Dblpdxgiuseppeadilucca}; Anna Rita Fasolino {Anna Rita Fasolino Dblpeaxgbhg}
+Language-oriented reusability | Muthu Ramachandran {Muthu Ramachandran Dblpdfxbjhj}
+Analysis of acyclic program behaviour in multiprocessor systems | Aristotel Tentov {Aristotel Tentov Dblpbbxfbb}; A. Grnarov
+Load balance facility in distributed MINIX system | Shang Rong Tsai {Shang Rong Tsai Dblpchxefdc}; Jyh-Tzong Chiou {Jyh-Tzong Chiou Dblpiaxhdeg}; Huan-Ting Jen
+A temporal logic language for debugging parallel programs | M. Frey {Maximilian Frey Dblpaexdhge}; Andreas Weininger {Andreas Weininger Dblpffxebji}
+Automated mapping among formalisms for heterogeneous specification environments | E. Roncaldier; G. Riccardi
+A design representation for hardware/software co-synthesis | Erik Stoy {Erik Stoy Dblpbixbfff}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+ULSB: a fast scheduling and binding algorithm for unrestricted libraries inside a RT space exploration strategy | P. Tabuenca; Pablo Sánchez {Pablo Sánchez Dblpdfxcgfi}; Eugenio Villar {Eugenio Villar Dblphixfgic}
+MAIN: Multiprocessor Architecture for Image Compression | Eduardo Laloya {Eduardo Laloya Dblpbdaxdbbc}; J. Navarro
+Transaction scheduling in multi-level secure database systems | Yonglak Sohn {Yonglak Sohn Dblphgxcbgh}; Songchun Moon {Songchun Moon Dblpeixffef}
+A framework for the automatic programming of advanced production machinery | Giles Eric Tewkesbury {Giles Eric Tewkesbury Dblpegxddci}; David Adrian Sanders {David Adrian Sanders Dblpfexjfbj}
+Computer assistance for a disabled user/operator to navigate a vehicle through a doorway | David Adrian Sanders {David Adrian Sanders Dblpfexjfbj}; Ian Stott {Ian Stott Dblpbdixebad}; G. A. Poland; Giles Eric Tewkesbury {Giles Eric Tewkesbury Dblpegxddci}; Howard Cawte
+A framework of classes for distributed controlling | Gerhard Eschelbeck {Gerhard Eschelbeck Dblpafxegie}; Jörg R. Mühlbacher {Jörg R. Mühlbacher Dblpmxjorgrmuhlbacher}
+The design and implementation of a class manager in an object management system | Fuqing Yang {Fuqing Yang Dblpahxcfcj}; Riri Huang {Riri Huang Dblpejxcdii}; Weizhong Shao {Weizhong Shao Dblpbaxcchj}
+Producing relational database schemata from an object oriented design | Panos Fitsilis {Panos Fitsilis Dblpeixecae}; Vassilis C. Gerogiannis {Vassilis C. Gerogiannis Dblphfxfdfe}; Achilles D. Kameas {Achilles D. Kameas Dblpfcxgabf}; G. Pavlides
+Integration of object oriented and concurrent programming | B. Newman {B. Newman Dblpabxcgcg}; Mitchell Payne
+Issues in real-time process controller realization | Klaas Brink {Klaas Brink Dblpbcaxdcej}; P.M. Bruijn; G. Frensel; J. van Katwijk; Hans Toetenel
+A set of parametric operators, algebraically defined for real time data processing | M. Bartolucci {M. Bartolucci Dblpccxcgef}; Paolo Guazzoni {Paolo Guazzoni Dblpfbxgbdi}; Giorgio Manfredi {Giorgio Manfredi Dblpiexhdeh}; Giacomo R. Sechi {Giacomo R. Sechi Dblpfdxcfeg}; Luisa Zetta {Luisa Zetta Dblpbcxgfid}
+Environment and tool for hard real-time systems design | L. Carcagno; Marianne de Michiel {Marianne de Michiel Dblpafxdca}; Daniel Dours {Daniel Dours Dblpgbxeggh}; R. Facca; B. Sautet
+How to compute temporal properties for real-time programs | E. Mesnard; Yvon Trinquet {Yvon Trinquet Dblpehxdiii}
+CMOS overcurrent test: BIC-monitor design, circuit partitioning and test patterns | H.T. Vierhaus {Heinrich Theodor Vierhaus Dblpgexbchf}; L. Muhlack; Uwe Glaser {Uwe Glaser Dblpbjxchgb}
+On the detection of delay faults starting from a functional description of a sequential circuit | Franco Fummi {Franco Fummi Dblpfaxcaij}
+CASTOR: a computer aided system testability optimizer | Cristiana Bolchini
+Testing of the ST9 Microcontroller | Francesco Andretta; Maurizio Peri {Maurizio Peri Dblpfbxeaia}; C. Pozzi
+A theory of engineering design | C. A. R. Hoare
+A high out-of-order issue symmetric superpipeline superscalar microprocessor | Stéphan Jourdan {Stéphan Jourdan Dblpejxddgi}; D. Carriere; Daniel Litaize {Daniel Litaize Dblpjaxeiaa}
+A study of associative dispatch in superscalar processors | Edil S. T. Fernandes {Edil S. T. Fernandes Dblpejxbbdja}; Nelson Q. Vasconcelos {Nelson Q. Vasconcelos Dblpbfbxagij}
+Implementing and optimising ΓCMC | Rafael Dueire Lins {Rafael Dueire Lins Dblpeexegbb}; Genésio Gomes da Cruz Neto {Genésio Gomes da Cruz Neto Dblphhxbbae}; R.F. Lima
+Performance analysis of object-oriented spatial access methods | Byung-Yeon Hwang {Byung-Yeon Hwang Dblpjdxfgbh}; Songchun Moon {Songchun Moon Dblpeixffef}
+Performance evaluation of hybrid access methods for efficient information retrieval | Jeong Ki Lee {Jeong Ki Lee Dblpdidxdich}; Jae Woo Chang
+Optimal configuration of nested attribute indexes in object-oriented databases | Sang Koo Seo; Yoon Joon Lee
+Distributed multicast routing mechanism for global point-to-point networks | Jože Rugelj {Joze Rugelj Dblpccxfiji}
+A counter-based reliable broadcast protocol | Ye‐In Chang; Ming-Hon Hwang {Ming-Hon Hwang Dblpdcxecgf}
+A ring based multicast service over a high speed deflection network | Elena Pagani {Elena Pagani Dblpaixdida}; Gian Paolo Rossi {Gian Paolo Rossi Dblpejxhdfyb}
+A public domain high performances portable ROM generator | Alain Greiner {Alain Greiner Dblpggxedej}; Frédéric Pétrot {Frédéric Pétrot Dblpebxbaah}
+TEDMOS-a CAD system for ASIC design on IBM-PC like computers | Manuel Lois Anido {Manuel Lois Anido Dblpaxmanuelloisanido}; Carlo Emmanoel Tolla de Oliveira {Carlo E. T. de Oliveira Dblpdhxbeaj}; Éber Assis Schmitz {Éber Assis Schmitz Dblpcbxijb}; João Borges {João Borges Dblpcdjxhafi}; Jonas Knopman {Jonas Knopman Dblpjdxed}
+A new approach to perform circuit verification using O(n) algorithms | R.B. Nunes; Manuel Lois Anido {Manuel Lois Anido Dblpaxmanuelloisanido}; C.E.T. Olivera
+An evaluation of the iHARP multiple instruction issue processor | F.L. Steven {F.L. Steven Dblpgcxfebc}; Gordon B. Steven {Gordon B. Steven Dblphexcfeh}; Liang Wang
+ADARC: a fine grain dataflow architecture with associative communication network | J. Strohschneider; Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}
+Design and performance of a highly pipelined bus for shared memory multiprocessor | Chang Yeol Choi {Chang Yeol Choi Dblpjixeebd}; Kee-Wook Rim {Kee-Wook Rim Dblpahxgbca}; Byung Kwan Park {Byung Kwan Park Dblpfjxibag}; Heonshik Shin {Heonshik Shin Dblpaixehij}
+The reuse of methods | Mark John Taylor {Mark John Taylor Dblpcjxhcad}; Muthu Ramachandran {Muthu Ramachandran Dblpdfxbjhj}
+Encapsulating multiple perspectives in interaction specification | Achilles D. Kameas {Achilles D. Kameas Dblpfcxgabf}; Vassilis C. Gerogiannis {Vassilis C. Gerogiannis Dblphfxfdfe}; K. Diplas; Panagiotis Pintelas {Panagiotis Pintelas Dblpbgcxhchb}
+The timed communicating state machine (TCSM) for communication protocols | Chung‐Ming Huang {Chung-Ming Huang Dblpdaxefag}; Shiun-Wei Lee {Shiun-Wei Lee Dblpbcxddj}; Jeng-Muh Hsu
+Analysis of a protocol handling system specification and its performance | L.P.M. Benders; H.M. van den Hoorn; M.P.J. Stevens {M. P. J. Stevens Dblpjjxgbie}
+An accuracy-driven complex arithmetic unit | Lambert Spaanenburg {Lambert Spaanenburg Dblpsxlambertspaanenburg}; Rudi van Drunen {Rudi van Drunen Dblpdxrudivandrunen}; A. Pops; A.C.W. Postma; R. Sytsma
+An efficient rotation circuit and its application in VLSI transform processors | H.C. Karathanasis; Emmanuel N. Frantzeskakis {Emmanuel N. Frantzeskakis Dblpbhxbaief}; I.C. Karathanasis; Alexis N. Birbas
+VLSI implementation of an edge detector based on Sobel operator | M. Bóo {Montserrat Bóo Dblphjxdjdh}; E. Antelo {E. Antelo Dblpeixcfhc}; J.D. Bruguera {Javier D. Bruguera Dblpijxiag}
+Evaluation of high-speed on-line backup architecture and UNIX design for mid-range UNIX computer system | Seung-Ju Jang {Seung-Ju Jang Dblpgdxceah}; Gil-Yong Kim {Gil-Yong Kim Dblpgbxfdcb}; Hae-Jin Kim {Hae-Jin Kim Dblpeixgdjj}
+Multi Windows: a dynamic register array concept for high-performance RISC processors | Timon Scholz {Timon Scholz Dblpdfixcgef}; Michael Schäfers
+An architecture for parallel interpretation: performance measurements | Mark L. Manwaring {Mark L. Manwaring Dblpfjxcccd}; M.F. Chowdhury {M.F. Chowdhury Dblpbbgxhade}; Veljko Malbaša {Veljko Malbaša Dblpafxdiad}
+A case-based reasoning approach to relational database schema design | Yong-Kee Paek {Yong-Kee Paek Dblphgxhdee}; Jungyun Seo {Jungyun Seo Dblphaxejfi}; Gil-Chang Kim {Gil-Chang Kim Dblpdaxdhda}
+Systematic generation method and efficient representation of proximity relations for fuzzy relational database systems | Chang Suk Kim; Soon Cheol Park {Soon Cheol Park Dblpjaxbdjf}; Sang Jo Lee
+The challenge of maintenance-results from an empirical study about knowledge based systems | Franz Lehner
+ASTRA: a multilayer parallel processing system | C.D. Anyanwu; I.P. Jalowiecki
+Evaluation of static program allocation schemes for macro data-flow computer | Aleksander Kvas {Aleksander Kvas Dblpbcxgjcf}; Milan Ojsteršek {Milan Ojsteršek Dblpdcxjgd}; Viljem Zumer {Viljem Zumer Dblpegxdjga}
+Multiple lift control system | Miroslav Švéda {Miroslav Svéda Dblpfhxdcgf}
+The 'diagonal function' in non-redundant residue number system | Giovanni Dimauro {Giovanni Dimauro Dblpagxfedg}; S. Impedovo; Giuseppe Pirlo {Giuseppe Pirlo Dblpaexfaab}
+Efficient mapping of cepstrum algorithms on a reconfigurable CORDIC system | P. Merakos; E.P. Mariatos; Michael Birbas {Michael Birbas Dblpdgxegh}; Alexis N. Birbas; E. Frantzeskakis; H.C. Karathanasis
+S&H circuits for fast AD converters | H. Pichler; Franz Pavuza; T. Sommer
+Development of concepts for a fully decentralized communications system in the area of command control | D. Eier; Michael Kunes {Michael Kunes Dblpccxfafe}; R. Schmit; Dietmar Dietrich {Dietmar Dietrich Dblpbixbjhg}; K. Urban
+A minimal window system architecture for distributed environment | Jinsoo Yoon {Jinsoo Yoon Dblpdghxccjh}; Yigal Hoffner {Yigal Hoffner Dblpdjxcebb}; Kilnam Chon {Kilnam Chon Dblpcjxgief}
+Design and performance evaluation of a parallel architecture for the Boltzmann machine | Alessandro De Gloria {Alessandro De Gloria Dblpgfxcggi}; Paolo Faraboschi {Paolo Faraboschi Dblpjjxeibi}
+Non-linear optimization: artificial neural network solution techniques applied to the optimum linear feedback control of linear discrete-time dynamic systems | G.-P.K. Economou; G.C. Anagnostopoulos; D.T. Theodosiou; Thanos Stouraitis {Thanos Stouraitis Dblpeexdbbd}; C.E. Goutis
+Fault tolerant capability of multi-layer perceptron neural network | Wen‐Shyong Hsieh {Wen-Shyong Hsieh Dblpcgxcgdg}; Buh-Yun Sher {Buh-Yun Sher Dblpcexdcbh}
+Simultaneous state encoding and communication cost optimization for FSM net design | Manfred Koegst {Manfred Koegst Dblpbhxfgff}; Werner Grass {Werner Grass Dblpjbxddgh}; Günter Franke {Günter Franke Dblpejxdbhi}; Klaus Feske {Klaus Feske Dblpbhxffbg}
+A unified approach for FSM synthesis on FPGA architectures | Luc Burgun {Luc Burgun Dblphcxdaje}; N. Dictus; E. Prado Lopes; C. Sarwary
+Synchronization issues of a customer premises network based on cell transmissions over fiber channel interfaces | Alex Maniatopoulos {Alex Maniatopoulos Dblpadxbjgg}; Theodore A. Antonakopoulos {Theodore Antonakopoulos Dblpbaxcae}; Vassilios Makios {Vassilios Makios Dblpfbxga}
+Wireless LAN architecture for mobile communications at millimeter wavelength | P. Bouchet; J. P. Mon; Francine Krief {Francine Krief Dblpjjxfaaf}; M. Schwartz
+A practical reconfiguration of a 2D massively parallel machine | C. Aktouf; Ch. Robach; G. Mazaré
+Fault-tolerant mapping onto VLSI/WSI processor arrays | Borut Robič; Jurij Šilc {Jurij Silc Dblpggxehg}
+On the optimum recovery of distributed programs | L.M. Silva {L.M. Silva Dblpjexehde}; J.G.D. da Silva

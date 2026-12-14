@@ -1,0 +1,71 @@
+# All SEAA conferences (Euromicro Conference on Software Engineering and Advanced Applications) and the
+# general EUROMICRO Conferences before them: SEAA counts its editions on from the EUROMICRO Conference
+# (EUROMICRO 1975 = 1st, EUROMICRO 1996 = 22nd, SEAA 2002 = 28th, SEAA 2026 = 52nd). The first Euromicro
+# meeting (Paris, June 1974) is not counted in this numbering.
+# Since 2002 SEAA is held together with DSD (the Euromicro Conference on Digital System Design): same place,
+# same days. Until 2004 the conference was called "EUROMICRO Conference"; the name SEAA is used since 2005.
+#
+# n        number of the conference
+# year     year it took place
+# dates    dates of the conference
+# place    city and country
+# web      where dates and place were read: the dblp record of the proceedings (1996-2007, 2009-2026), the Euromicro
+#          list of past conferences (https://euromicro.org/cms/index.php/events-and-conferences/history) for the
+#          others. EUROMICRO 1975-1993 and 1995 are not in dblp, Crossref or OpenAlex (their papers were printed in
+#          books and in the journal "Microprocessing and Microprogramming"), so they are named here, but their
+#          papers are not in the atlas yet.
+# program  the file in data/programs/ with its papers ("" = not added yet)
+# checked  true when dates and place were read on the proceedings' record or the conference's own pages
+
+- {n: 1, year: 1975, dates: "June 23-25, 1975", place: "Nice, France", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 2, year: 1976, dates: "October 12-14, 1976", place: "Venice, Italy", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 3, year: 1977, dates: "October 3-6, 1977", place: "Amsterdam, The Netherlands", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 4, year: 1978, dates: "October 17-19, 1978", place: "Munich, Germany", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 5, year: 1979, dates: "August 28-30, 1979", place: "Göteborg, Sweden", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 6, year: 1980, dates: "September 16-18, 1980", place: "London, UK", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 7, year: 1981, dates: "September 8-10, 1981", place: "Paris, France", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 8, year: 1982, dates: "September 5-9, 1982", place: "Haifa, Israel", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 9, year: 1983, dates: "September 13-16, 1983", place: "Madrid, Spain", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 10, year: 1984, dates: "August 27-30, 1984", place: "Copenhagen, Denmark", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 11, year: 1985, dates: "September 3-6, 1985", place: "Brussels, Belgium", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 12, year: 1986, dates: "September 15-18, 1986", place: "Venice, Italy", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 13, year: 1987, dates: "September 14-17, 1987", place: "Portsmouth, UK", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 14, year: 1988, dates: "August 29 - September 1, 1988", place: "Zürich, Switzerland", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 15, year: 1989, dates: "September 4-8, 1989", place: "Cologne, Germany", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 16, year: 1990, dates: "August 27-30, 1990", place: "Amsterdam, The Netherlands", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 17, year: 1991, dates: "September 2-5, 1991", place: "Vienna, Austria", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 18, year: 1992, dates: "September 14-17, 1992", place: "Paris, France", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 19, year: 1993, dates: "September 6-9, 1993", place: "Barcelona, Spain", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 20, year: 1994, dates: "September 5-8, 1994", place: "Liverpool, UK", web: "https://euromicro.org/cms/index.php/events-and-conferences/history and the IEEE proceedings (DOI 10.1109/EURMIC.1994)", program: "seaa1994.txt", checked: true}
+- {n: 21, year: 1995, dates: "September 4-7, 1995", place: "Como, Italy", web: "https://euromicro.org/cms/index.php/events-and-conferences/history", program: "", checked: false}
+- {n: 22, year: 1996, dates: "September 2-5, 1996", place: "Prague, Czech Republic", web: "https://dblp.org/db/conf/euromicro/euromicro1996.html", program: "seaa1996.txt", checked: true}
+- {n: 23, year: 1997, dates: "September 1-4, 1997", place: "Budapest, Hungary", web: "https://dblp.org/db/conf/euromicro/euromicro1997.html", program: "seaa1997.txt", checked: true}
+- {n: 24, year: 1998, dates: "August 25-27, 1998", place: "Västerås, Sweden", web: "https://dblp.org/db/conf/euromicro/euromicro1998.html", program: "seaa1998.txt", checked: true}
+- {n: 25, year: 1999, dates: "September 8-10, 1999", place: "Milan, Italy", web: "https://dblp.org/db/conf/euromicro/euromicro1999.html", program: "seaa1999.txt", checked: true}
+- {n: 26, year: 2000, dates: "September 5-7, 2000", place: "Maastricht, The Netherlands", web: "https://dblp.org/db/conf/euromicro/euromicro2000.html", program: "seaa2000.txt", checked: true}
+- {n: 27, year: 2001, dates: "September 4-6, 2001", place: "Warsaw, Poland", web: "https://dblp.org/db/conf/euromicro/euromicro2001.html", program: "seaa2001.txt", checked: true}
+- {n: 28, year: 2002, dates: "September 4-6, 2002", place: "Dortmund, Germany", web: "https://dblp.org/db/conf/euromicro/euromicro2002.html", program: "seaa2002.txt", checked: true}
+- {n: 29, year: 2003, dates: "September 3-5, 2003", place: "Belek-Antalya, Turkey", web: "https://dblp.org/db/conf/euromicro/euromicro2003.html", program: "seaa2003.txt", checked: true}
+- {n: 30, year: 2004, dates: "August 31 - September 3, 2004", place: "Rennes, France", web: "https://dblp.org/db/conf/euromicro/euromicro2004.html", program: "seaa2004.txt", checked: true}
+- {n: 31, year: 2005, dates: "August 30 - September 3, 2005", place: "Porto, Portugal", web: "https://dblp.org/db/conf/euromicro/euromicro2005.html", program: "seaa2005.txt", checked: true}
+- {n: 32, year: 2006, dates: "August 29 - September 1, 2006", place: "Cavtat/Dubrovnik, Croatia", web: "https://dblp.org/db/conf/euromicro/euromicro2006.html", program: "seaa2006.txt", checked: true}
+- {n: 33, year: 2007, dates: "August 28-31, 2007", place: "Lübeck, Germany", web: "https://dblp.org/db/conf/euromicro/euromicro2007.html", program: "seaa2007.txt", checked: true}
+- {n: 34, year: 2008, dates: "September 1-5, 2008", place: "Parma, Italy", web: "https://euromicro.org/cms/index.php/events-and-conferences/history and the IEEE proceedings (DOI 10.1109/SEAA.2008)", program: "seaa2008.txt", checked: true}
+- {n: 35, year: 2009, dates: "August 27-29, 2009", place: "Patras, Greece", web: "https://dblp.org/db/conf/euromicro/euromicro2009.html", program: "seaa2009.txt", checked: true}
+- {n: 36, year: 2010, dates: "September 1-3, 2010", place: "Lille, France", web: "https://dblp.org/db/conf/euromicro/euromicro2010.html", program: "seaa2010.txt", checked: true}
+- {n: 37, year: 2011, dates: "August 30 - September 2, 2011", place: "Oulu, Finland", web: "https://dblp.org/db/conf/euromicro/euromicro2011.html", program: "seaa2011.txt", checked: true}
+- {n: 38, year: 2012, dates: "September 5-8, 2012", place: "Cesme, Izmir, Turkey", web: "https://dblp.org/db/conf/euromicro/euromicro2012.html", program: "seaa2012.txt", checked: true}
+- {n: 39, year: 2013, dates: "September 4-6, 2013", place: "Santander, Spain", web: "https://dblp.org/db/conf/euromicro/euromicro2013.html", program: "seaa2013.txt", checked: true}
+- {n: 40, year: 2014, dates: "August 27-29, 2014", place: "Verona, Italy", web: "https://dblp.org/db/conf/euromicro/euromicro2014.html", program: "seaa2014.txt", checked: true}
+- {n: 41, year: 2015, dates: "August 26-28, 2015", place: "Madeira, Portugal", web: "https://dblp.org/db/conf/euromicro/euromicro2015.html", program: "seaa2015.txt", checked: true}
+- {n: 42, year: 2016, dates: "August 31 - September 2, 2016", place: "Limassol, Cyprus", web: "https://dblp.org/db/conf/euromicro/euromicro2016.html", program: "seaa2016.txt", checked: true}
+- {n: 43, year: 2017, dates: "August 30 - September 1, 2017", place: "Vienna, Austria", web: "https://dblp.org/db/conf/euromicro/euromicro2017.html", program: "seaa2017.txt", checked: true}
+- {n: 44, year: 2018, dates: "August 29-31, 2018", place: "Prague, Czech Republic", web: "https://dblp.org/db/conf/euromicro/euromicro2018.html", program: "seaa2018.txt", checked: true}
+- {n: 45, year: 2019, dates: "August 28-30, 2019", place: "Kallithea, Chalkidiki, Greece", web: "https://dblp.org/db/conf/euromicro/euromicro2019.html", program: "seaa2019.txt", checked: true}
+- {n: 46, year: 2020, dates: "August 26-28, 2020", place: "virtual event (organised from Kranj, Slovenia; planned for Portorož)", web: "https://dblp.org/db/conf/euromicro/euromicro2020.html", program: "seaa2020.txt", checked: true}
+- {n: 47, year: 2021, dates: "September 1-3, 2021", place: "Palermo, Italy (and online)", web: "https://dblp.org/db/conf/euromicro/euromicro2021.html", program: "seaa2021.txt", checked: true}
+- {n: 48, year: 2022, dates: "August 31 - September 2, 2022", place: "Maspalomas, Gran Canaria, Spain", web: "https://dblp.org/db/conf/euromicro/euromicro2022.html", program: "seaa2022.txt", checked: true}
+- {n: 49, year: 2023, dates: "September 6-8, 2023", place: "Golem (Durrës), Albania", web: "https://dblp.org/db/conf/euromicro/euromicro2023.html", program: "seaa2023.txt", checked: true}
+- {n: 50, year: 2024, dates: "August 28-30, 2024", place: "Paris, France", web: "https://dblp.org/db/conf/euromicro/euromicro2024.html", program: "seaa2024.txt", checked: true}
+- {n: 51, year: 2025, dates: "September 10-12, 2025", place: "Salerno, Italy", web: "https://dblp.org/db/conf/euromicro/euromicro2025.html", program: "seaa2025.txt", checked: true}
+- {n: 52, year: 2026, dates: "September 2-4, 2026", place: "Kraków, Poland", web: "https://dblp.org/db/conf/euromicro/euromicro2026-1.html", program: "seaa2026.txt", checked: true}

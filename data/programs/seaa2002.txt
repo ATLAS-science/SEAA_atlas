@@ -1,0 +1,59 @@
+# SEAA 2002
+# source: https://dblp.org/db/conf/euromicro/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+Local Components and Reuse of Legacy Code in the CORBA Component Model | Egon Teiniker {Egon Teiniker Dblpdexjj}; Stefan Mitterdorfer {Stefan Mitterdorfer Dblpafxghia}; Christian Kreiner {Christian Kreiner Dblpehxeefc}; Zsolt Kovács {Zsolt Kovács Dblpbixcbbc}; Reinhold Weiss {Reinhold Weiss Dblpidxgche}
+AspectCCM: An Aspect-Oriented Extension of the Corba Component Model | Pedro J. Clemente {Pedro J. Clemente Dblpahxchfa}; Juan Hernández Núñez {Juan Hernández Núñez Dblpeixceij}; Juan Manuel Murillo {Juan Manuel Murillo Dblpmxjuanmanuelmurillo}; Miguel A. Pérez {Miguel A. Pérez Dblpajxgjjj}; Fernando Sánchez {Fernando Sánchez Dblpgjxfhcj}
+Comparing JavaBeans and OSGi Towards an Integration of Two Complementary Component Models | Humberto Cervantes {Humberto Cervantes Dblpafxchjc}; Jean-Marie Favre {Jean-Marie Favre Dblpfxjeanmariefavre}
+Selecting Software Components with Multiple Interfaces | Luis Iribarne {Luis Iribarne Dblpdfxcfca}; José M. Troya {José M. Troya Dblptxjosemtroya}; Antonio Vallecillo {Antonio Vallecillo Dblpjexbdfb}
+Evaluation of Static Properties for Component-Based Architectures | Alexandre V. Fioukov {Alexandre V. Fioukov Dblpacxdbfa}; Evgeni M. Eskenazi {Evgeni M. Eskenazi Dblpihxgbdc}; Dieter K. Hammer {Dieter K. Hammer Dblpebxbaji}; Michel R. V. Chaudron {Michel R. V. Chaudron Dblpcxmrvchaudron}
+An Approach to Composition of EJB Components Using C2 Style | You-Hee Choi {You-Hee Choi Dblpjhxcaae}; Oh-Cheon Kwon {Oh-Cheon Kwon Dblpfjxcdhg}; Gyu-Sang Shin {Gyu-Sang Shin Dblphdxebji}
+Definition of a COTS Software Component Acquisition Process Framework: The Case of a Telecommunications Company | Pauliina Ulkuniemi {Pauliina Ulkuniemi Dblpjaxdgge}; Veikko Seppänen {Veikko Seppänen Dblpjexehhf}
+Evolution of the Use and Risks of Commercial Software Components | Päivi Kallio {Päivi Kallio Dblpdexecfg}; Tuomas Ihme {Tuomas Ihme Dblpdexhij}
+Automated Software Robustness Testing - Static and Adaptive Test Case Design Methods | Marcel Dix {Marcel Dix Dblpbixfghd}; Holger D. Hofman {Holger D. Hofman Dblpccxdcde}
+Component-Based Development of Networked Embedded Applications | Péter Völgyesi {Péter Völgyesi Dblpidxcgbf}; Ákos Lédeczi {Ákos Lédeczi Dblplxakosledeczi}
+Towards a Specification Technique for Component-Based Measurement and Control Software for Embedded Systems | Walter Maydl {Walter Maydl Dblpcdxfcjf}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Werner Grass {Werner Grass Dblpjbxddgh}
+Towards an Impact Analysis for Component Based Real-Time Product Line Architectures | Anders Wall {Anders Wall Dblpcbxca}; Magnus Larsson {Magnus Larsson Dblpfexegcf}; Christer Norström {Christer Norström Dblphhxcii}
+Approximate Retrieval of Incomplete and Formal Specifications Applied to Horizontal Reuse | Rebeca P. Díaz Redondo {Rebeca P. Díaz Redondo Dblpacxcfif}; José Juan Pazos-Arias {José Juan Pazos-Arias Dblpchxcjjc}; Ana Fernández Vilas {Ana Fernández Vilas Dblpebxjji}; Ana Belén Barragáns-Martínez {Ana Belén Barragáns-Martínez Dblpbxanabelenbarragansmartinez}
+The Evolutionary Approach to Semantics-Driven CBD Automation | Yu Jia {Yu Jia Dblpdjxgaeb}; Min Tan {Min Tan Dblpaixdjfh}; Yuqing Gu {Yuqing Gu Dblpbdxfcdc}
+Memory Conscious 3D Wavelet Transform | Gregorio Bernabé {Gregorio Bernabé Dblpfjxffcg}; José González {José González Dblpbcxbfaiyc}; José M. García {José M. García Dblpjjxbhheyb}; José Duato {José Duato Dblphgxchgg}
+Dynamic Task Scheduling with Speculative Approach and Its Application to Image Segmentation | Akiyoshi Wakatani {Akiyoshi Wakatani Dblpifxijb}
+Line to Form to Line - Transformations between 2D and 3D in Design and Documentation | Robert M. Newman {R. M. Newman Dblpnxrmnewman}; M. Tovey {M. Tovey Dblpcdxgbdi}; C. S. Porter {C. S. Porter Dblpbdxcgbf}; N. Bussard {N. Bussard Dblpicxchgc}
+Advanced Indexing and Retrieval in Present-Day Content Management Systems | Thomas Kunkelmann {Thomas Kunkelmann Dblpiexejca}; Roberto Brunelli {Roberto Brunelli Dblpbxrobertobrunelli}
+Performance Tradeoffs for Static Allocation of Zero-Copy Buffers | Pål Halvorsen {Pål Halvorsen Dblpfgxeiac}; Espen Jorde {Espen Jorde Dblpbjxfhaa}; Karl-André Skevik {Karl-André Skevik Dblpeaxbihb}; Vera Goebel {Vera Goebel Dblpgxveragoebel}; Thomas Plagemann {Thomas Plagemann Dblppxtplagemann}
+Owl: A New Multimedia Data Splitting Scheme for Cluster Video Server | Hai Jin {Hai Jin Dblpjixebfg}; Xiaofei Liao {Xiaofei Liao Dblpfgxeeac}
+Evolving Web-Based Delivery: Managing the Transition from VLE?s Designed by Academics to Commercial VLE's, The Post-Graduate Experience | Robert J. McClelland {Bob McClelland Dblphcxgafb}
+JMFMoD: A New System for Media on Demand Presentations | Ana Pajares {Ana Pajares Dblpidxdbej}; Juan Carlos Guerri {Juan Carlos Guerri Dblpddxeedf}; Angela Belda {Angela Belda Dblpghxehbe}; Juan José Cermeño {Juan José Cermeño Dblpggxebfd}; Carlos Enrique Palau {Carlos Enrique Palau Dblpjcxcdij}; Manuel Esteve {Manuel Esteve Dblpdixgiea}
+Multi-Decoder Digital Television Platform | Mehdi Rostami {Mehdi Rostami Dblpchcxgbba}; João Tavares {João Tavares Dblpbibxcihc}; Antonio Navarro {Antonio Navarro Dblpnxantonionavarroaaac}
+Applications for the Highly Parallel Mobile Multimedia Modem M3-DSP | Michael Hosemann {Michael Hosemann Dblpjgxbfah}; Gerhard P. Fettweis {Gerhard P. Fettweis Dblpfxgfettweis}; Vladimir Nikolajevic {Vladimir Nikolajevic Dblpcixgj}; Rene Nüssgen {Rene Nüssgen Dblpjcxgbjd}
+A Sum of Absolute Differences Implementation in FPGA Hardware | Stephan Wong {Stephan Wong Dblpbcxebec}; Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}; Sorin Cotofana {Sorin Cotofana Dblpcxsorincotofana}
+Hardware Implementation of the Subdivision Loop Algorithm | Ángel del Río {Ángel del Río Dblprxangeldelrio}; Montserrat Bóo {Montserrat Bóo Dblphjxdjdh}; Margarita Amor {Margarita Amor Dblphixjca}; Javier D. Bruguera {Javier D. Bruguera Dblpijxiag}
+Scalable Processing and Communication Performance in a Multi-Media Related Context | John Markus Bjørndalen {John Markus Bjørndalen Dblpaixdefi}; Otto J. Anshus {Otto J. Anshus Dblpjfxgeha}; Tore Larsen {Tore Larsen Dblpbaxbajg}; Lars Ailo Bongo {Lars Ailo Bongo Dblpfjxdiha}; Brian Vinter {Brian Vinter Dblpdaxcfcb}
+Using a Multi-Layer Approach to Tackle the Service Interaction Problem in Telephony Scenarios | Manuel Görtz {Manuel Görtz Dblpjgxbhed}; Ralf Ackermann {Ralf Ackermann Dblpjaxggid}; Martin Karsten {Martin Karsten Dblphhxdhde}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+Customer Choice in a Multi-Service Residential Access Network Environment | Eric Scharf {Eric Scharf Dblpejxbecc}; Peter Hamer {Peter Hamer Dblpdixeigf}; Konstantinos Smparounis {Konstantinos Smparounis Dblpbaxibc}; Wolfgang Payer {Wolfgang Payer Dblpgaxgghf}; John Ronan {John Ronan Dblpehxgica}; Micheal Crotty {Micheal Crotty Dblpdhxfegc}
+Hierarchical Broadca ting in the Future Mobile Internet | Cristian Hesselman {Cristian Hesselman Dblpebxbfei}; Henk Eertink {Henk Eertink Dblpbcxdaic}
+IP Version 6 - An Analysis of the Long Way from Concept to Large-Scale Deployment | Jörg Ottensmeyer {Jörg Ottensmeyer Dblphexchaj}
+Is Dynamic Multi-Rate Multicast Worthwhile the Effort? | Ivica Rimac {Ivica Rimac Dblpbhxfcac}; Jens B. Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+Process Awareness for Distributed Software Development in Virtual Teams | Schahram Dustdar {Schahram Dustdar Dblpdxsdustdar}; Harald C. Gall {Harald C. Gall Dblpgxharaldgall}
+A Groupware-Supported Inspection Process for Active Inspection Management | Michael Halling {Michael Halling Dblpiexebi}; Stefan Biffl {Stefan Biffl Dblpbxstefanbiffl}; Paul Grünbacher {Paul Grünbacher Dblpgxpgrunbacher}
+Introducing a GSS-Based Negotiation Approach at TACOM | Dan Turnas {Dan Turnas Dblpchxcfhh}; Perry Kloska {Perry Kloska Dblpdjxfcdg}; Michael Saboe {Michael Saboe Dblpbjxfife}
+Combining Models for Business Decisions and Software Development | Christina Wallin {Christina Wallin Dblpjbxeigc}; Stig Larsson {Stig Larsson Dblphhxbjcfyc}; Fredrik Ekdahl {Fredrik Ekdahl Dblpgexchfh}; Ivica Crnkovic {Ivica Crnkovic Dblpcxivicacrnkovic}
+Developing, Validating and Evolving an Approach to Product Line Benefit and Risk Assessment | Klaus Schmid {Klaus Schmid Dblpcjxdba}; Isabel John {Isabel John Dblpbixfgci}
+Using Model Checking to Test a Firewall : A Case Study | Padmanabhan Krishnan {Padmanabhan Krishnan Dblpacxcbaa}; Danita Hartley {Danita Hartley Dblpdaxgge}
+E-Commerce Website Quality Evaluation | Adriano Bessa Albuquerque {Adriano Bessa Albuquerque Dblpgexgfbf}; Arnaldo Dias Belchior {Arnaldo Dias Belchior Dblphexfade}
+FOCAL Point: A Framework for Deriving Business Models in e-Business | Werner Schoenfeldinger {Werner Schoenfeldinger Dblpbjjxgcjj}; Harald Bangerl {Harald Bangerl Dblpiaxffdd}; Heinz Nusser {Heinz Nusser Dblpgexgfjj}; Mandakini Pachauri {Mandakini Pachauri Dblphbxdech}
+Feasibility Analysis for Web Project Engineering Encoded as Rule-Based Expert System | Pablo Gervás {Pablo Gervás Dblpgxpablogervas}; Juan José Escribano Otero {Juan José Escribano Otero Dblpibxdbic}
+Software Process Improvement for Component-Based Software Engineering: An Introduction to the OOSPICE Project | Fritz Stallinger {Fritz Stallinger Dblpbcxbgag}; Alec Dorling {Alec Dorling Dblpbhxdafa}; Terence P. Rout {Terence P. Rout Dblpafxcjge}; Brian Henderson-Sellers {Brian Henderson-Sellers Dblpefxfeea}; Bruno Lefever {Bruno Lefever Dblpaixgjcf}
+Bridging the Gap from Process Modelling to Process Assessment: The OOSPICE Process Specification for Component-Based Software Engineering | Brian Henderson-Sellers {Brian Henderson-Sellers Dblpefxfeea}; Fritz Stallinger {Fritz Stallinger Dblpbcxbgag}; Bruno Lefever {Bruno Lefever Dblpaixgjcf}
+Assessing CBD - What's the Difference? | John Torgersson {John Torgersson Dblpfgxdbff}; Alec Dorling {Alec Dorling Dblpbhxdafa}
+Modeling of Service Availability | Bartholomäus Kellerer {Bartholomäus Kellerer Dblpjhxeifc}; Jürgen Neises {Jürgen Neises Dblpgjxbbhd}
+On the Development of an Open Standard for Highly Available Telecommunication Infrastructure Systems | Francis Tam {Francis Tam Dblpidxcagi}
+SPiCE in Action - Experiences in Tailoring and Extension | Ann Cass {Ann Cass Dblpbexgefd}; Christian Völcker {Christian Völcker Dblpdfxgbjb}; Philipp Sutter {Philipp Sutter Dblpjdxfafb}; Alec Dorling {Alec Dorling Dblpbhxdafa}; Hans Stienen {Hans Stienen Dblphaxhci}
+Software Development in Austria: Results of an Empirical Study among Small and Very Small Enterprises | Christian Hofer {Christian Hofer Dblpbexbbdc}
+The Personal Software Process: Experiences from Denmark | Pekka Abrahamsson {Pekka Abrahamsson Dblphbxfiaj}; Karlheinz Kautz {Karlheinz Kautz Dblpfixhjf}
+What Has Culture to do with SPI? | Kerstin V. Siakas {Kerstin V. Siakas Dblpefxfgea}
+Using Human Resource Management Suites To Exploit Team Process Improvement Models | Oktay Türetken {Oktay Türetken Dblpcaxfhfa}; Onur Demirörs {Onur Demirörs Dblpeixeedi}
+Soft Factors Impeding the Adoption of Process Models | Gerhard Chroust {Gerhard Chroust Dblpcxgerhardchroust}
+@keynote Multimedia and Human-Computer Interaction | Dick C. A. Bulterman {Dick C. A. Bulterman Dblpcixcbii}

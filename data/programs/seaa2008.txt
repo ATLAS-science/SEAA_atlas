@@ -1,0 +1,69 @@
+# SEAA 2008
+# source: OpenAlex (https://api.openalex.org/) and Crossref (https://api.crossref.org/), read 2026-12-14:
+#   the papers of the proceedings of SEAA 2008, which dblp does not list
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04)
+# A person is joined to a dblp person when the ORCID is on the person's dblp records, or exactly one
+# DSD/SEAA author of the years around it fits, or exactly one dblp person has the full name;
+# the others are written by name only. When dblp lists this year, this file is made again from dblp.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+Checking Session-Oriented Interactions between Web Services | Pavel Parízek {Pavel Parízek Dblpgaxdece}; Jiří Adámek {Jiří Adámek Dblpaxjiriadamek}
+Data Model Driven Enterprise Service Bus Interceptors | Michael Thonhauser {Michael Thonhauser Dblpffxcjfh}; Christian Kreiner {Christian Kreiner Dblpehxeefc}; Egon Teiniker {Egon Teiniker Dblpdexjj}; Gernot Schmoelzer {Gernot Schmoelzer Dblpefxcdhe}
+The WebComfort Framework: An Extensible Platform for the Development of Web Applications | João de Sousa Saraiva {João de Sousa Saraiva Dblpcfxbfbi}; Alberto Rodrigues da Silva {Alberto Rodrigues da Silva Dblpjjxeece}
+InCoME: Integrated Cost Model for Product Line Engineering | Jarley Palmeira Nobrega {Jarley Palmeira Nobrega Dblpifxdaab}; Eduardo Santana de Almeida {Eduardo Santana de Almeida Dblpaxeduardosantanadealmeida}; Sílvio R. L. Meira {Silvio Romero de Lemos Meira Dblpmxsrdelemosmeira}
+Managing the Life-cycle of Industrial Automation Systems with Product Line Variability Models | Roman Froschauer {Roman Froschauer Dblpcbxfifh}; Deepak Dhungana {Deepak Dhungana Dblpcixbfdh}; Paul Grünbacher {Paul Grünbacher Dblpgxpgrunbacher}
+A Case Study in Software Product Lines - The Case of the Mobile Game Domain | Leandro Marques Nascimento {Leandro Marques Nascimento Dblpibxifad}; Eduardo Santana de Almeida {Eduardo Santana de Almeida Dblpaxeduardosantanadealmeida}; Sílvio Romero de Lemos Meira {Silvio Romero de Lemos Meira Dblpmxsrdelemosmeira}
+Reconfigurable State Machine Components for Embedded Applications | Christo Angelov {Christo Angelov Dblpdfxeedi}; Ke Xu; Yu Guo {Yu Guo Dblpfdxdic}; Krzysztof Sierszecki {Krzysztof Sierszecki Dblpbdxghej}
+Introducing Component Based Software Engineering at an Embedded Systems Sub-Contractor | Mikael Åkerholm {Mikael Åkerholm Dblpjaxdaha}; Kristian Sandström {Kristian Sandström Dblpfexgbgc}; Ivica Crnković {Ivica Crnkovic Dblpcxivicacrnkovic}
+Component Design based on Model Executability | Franck Barbier {Franck Barbier Dblpbdxefii}; Eric Cariou {Eric Cariou Dblpfdxghgf}
+A Compositional Approach to Active and Passive Components | Kung-Kiu Lau {Kung-Kiu Lau Dblplxkungkiulau}; Ioannis Ntalamagkas {Ioannis Ntalamagkas Dblpajxbifa}
+A Fault-tolerance Framework for Distributed Component Systems | Brahim Hamid {Brahim Hamid Dblpgixfjdc}; Ansgar Radermacher {Ansgar Radermacher Dblpjfxdihh}; Patrick Vanuxeem {Patrick Vanuxeem Dblpjhxeabe}; Agnès Lanusse {Agnès Lanusse Dblpeexecie}; Sébastien Gérard {Sebastien Gerard Dblpgxsebastiengerard}
+Enhanced OSGi Bundle Updates to Prevent Runtime Exceptions | Přemek Brada {Premek Brada Dblpccxgdbe}
+A Method for the Resource Monitoring of OSGi-based Software Components | Tuukka Miettinen {Tuukka Miettinen Dblpbbxidh}; Daniel Pakkala {Daniel Pakkala Dblpajxfgcd}; Mika Hongisto {Mika Hongisto Dblpddxchdb}
+Service Coroner: A Diagnostic Tool for Locating OSGi Stale References | Kiev Santos da Gama {Kiev Gama Dblpegxdigg}; Didier Donsez {Didier Donsez Dblpacxcfha}
+Secure Grid Micro-Workflows Using Virtual Workspaces | Tim Dörnemann {Tim Dörnemann Dblpdjxdcbe}; Matthew Smith {Matthew Smith Dblpiixfiaiyb}; Ernst Juhnke {Ernst Juhnke Dblpbdxggba}; Bernd Freisleben {Bernd Freisleben Dblpfxberndfreisleben}
+Mapping Virtual Organizations in Grids to Peer-to-Peer Networks | Kay Dörnemann {Kay Dörnemann Dblpfcxegbi}; Dennis Meier {Dennis Meier Dblpdbxfdif}; Markus Mathés {Markus Mathés Dblpiexbae}; Bernd Freisleben {Bernd Freisleben Dblpfxberndfreisleben}
+GRAIL – A Tool for Accessing and Instrumenting WSRF–compliant Web Services | Thomas Jejkal {Thomas Jejkal Dblpigxgce}; Rainer Stotzka {Rainer Stotzka Dblpeixbecg}; Michael Sutter {Michael Sutter Dblpjcxghdf}
+Multimedia System for Emergency Services over TETRA-DVBT Networks | Román Belda {Román Belda Dblpfgxdeef}; Ismael de Fez {Ismael de Fez Dblpbdxghei}; Francisco Fraile {Francisco Fraile Dblpgdxbidb}; Víctor Murcia {Víctor Murcia Dblpfdxbgac}; Pau Arce {Pau Arce Dblpabxghjb}; Juan Carlos Guerri {Juan Carlos Guerri Dblpddxeedf}
+On Performance of 3GPP Service Triggering Mechanism in IMS Network | Zhaoyong Xun {Zhaoyong Xun Dblpbbxbfig}; Jianxin Liao {Jianxin Liao Dblpgaxejfb}; Xiaomin Zhu {Xiaomin Zhu Dblpajxebeeyb}
+Business Model Specific Charging Mechanism in Cognitive Radio | Gülfem Işıklar Alptekin {Gülfem Işıklar Alptekin Dblpegxfded}; Ayse Basar Bener {Ayse Basar Bener Dblpffxcjjh}
+Business Value through Product Line Engineering - A Case Study | Devesh Sharma {Devesh Sharma Dblpigxgjhe}; Aybüke Aurum {Aybüke Aurum Dblpejxbgig}; Barbara Paech
+A Method for Balancing Short- and Long-Term Investments: Quality vs. Features | Markus Lindgren {Markus Lindgren Dblpcexgcaa}; Anders Wall {Anders Wall Dblpcbxca}; Rikard Land {Rikard Land Dblplxrikardland}; Christer Norström {Christer Norström Dblphhxcii}
+A Framework for Simulation of Requirements Engineering Processes | Martin Höst {Martin Höst Dblpahxgfje}; Björn Regnell {Björn Regnell Dblpajxbcie}; Christofer Tingström {Christofer Tingström Dblpicxbica}
+Software Defect Prediction Using Call Graph Based Ranking (CGBR) Framework | Burak Turhan {Burak Turhan Dblpgcxbjhe}; Gozde Kocak {Gozde Kocak Dblphbxccja}; Ayşe Bener {Ayse Basar Bener Dblpffxcjjh}
+Towards a Defect Prevention Based Process Improvement Approach | Marcos Kalinowski {Marcos Kalinowski Dblpdixdhjc}; Guilherme Horta Travassos {Guilherme Horta Travassos Dblptxguilhermetravassos}; David N. Card {David N. Card Dblpjjxchfd}
+Defect Prediction using Combined Product and Project Metrics - A Case Study from the Open Source "Apache" MyFaces Project Family | Dindin Wahyudin {Dindin Wahyudin Dblpefxggfd}; Alexander Schatten {Alexander Schatten Dblpsxalexanderschatten}; Dietmar Winkler {Dietmar Winkler Dblpgaxcagh}; A Min Tjoa {A Min Tjoa Dblptxamintjoa}; Stefan Biffl {Stefan Biffl Dblpbxstefanbiffl}
+Understanding Decision-Making in Agile Software Development: A Case-study | Nils Brede Moe {Nils Brede Moe Dblpcgxgdad}; Aybüke Aurum {Aybüke Aurum Dblpejxbgig}
+Investigating UML- and Ontology-Based Approaches for Process Improvement in Developing Agile Multi-Agent Systems | Thomas Moser {Thomas Moser Dblphcxfgad}; Klemens Kunz {Klemens Kunz Dblpdbxecge}; Kamil Matoušek {Kamil Matoušek Dblpijxgibe}; Dindin Wahyudin {Dindin Wahyudin Dblpefxggfd}
+Migrating Industrial Systems towards Software Product Lines: Experiences and Observations through Case Studies | Hongyu Pei Breivold {Hongyu Pei Breivold Dblpfexgiec}; Stig Larsson {Stig Larsson Dblphhxbjcfyc}; Rikard Land {Rikard Land Dblplxrikardland}
+Requirements Prioritization Based on Benefit and Cost Prediction: A Method Classification Framework | Maya Daneva {Maya Daneva Dblpbhxdhgb}; Andrea Herrmann
+An Empirical Study into the State of Practice and Challenges in IT Project Portfolio Management | Egon Gleisberg {Egon Gleisberg Dblpjbxchaa}; Hendrik Zondag {Hendrik Zondag Dblpebxfdef}; Michel R. V. Chaudron {Michel R. V. Chaudron Dblpcxmrvchaudron}
+The Role of Experience in Software Testing Practice | Armin Beer {Armin Beer Dblpdcxcbag}; Rudolf Ramler {Rudolf Ramler Dblpjfxecff}
+Evaluating RUP Software Development Processes Through Visualization of Effort Distribution | Werner Heijstek {Werner Heijstek Dblpfexdhfj}; Michel R. V. Chaudron {Michel R. V. Chaudron Dblpcxmrvchaudron}
+Towards Efficient Software Component Evaluation: An Examination of Component Selection and Certification | Rikard Land {Rikard Land Dblplxrikardland}; Alexandre Álvaro {Alexandre Alvaro Dblpaxalexandrealvaro}; Ivica Crnković {Ivica Crnkovic Dblpcxivicacrnkovic}
+Web Browser as an Application Platform | Antero Taivalsaari {Antero Taivalsaari Dblpdixfffj}; Tommi Mikkonen {Tommi Mikkonen Dblpiaxfibe}; Dan H.H. Ingalls; Krzysztof Palacz {Krzysztof Palacz Dblpejxfefi}
+Evaluation of Task Pattern Use in Web-based Collaborative Engineering | Kurt Sandkuhl {Kurt Sandkuhl Dblpcjxgjba}; Jānis Stirna {Jānis Stirna Dblpigxfcba}
+Building Blocks for a Web Programming Language | Tuomas Turto {Tuomas Turto Dblpdexfabd}
+Let The Puppets Move! Automated Testbed Generation for Service-oriented Mobile Applications | Antonia Bertolino {Antonia Bertolino Dblpadxdjbj}; Guglielmo De Angelis {Guglielmo De Angelis Dblpefxfjaa}; Francesca Lonetti {Francesca Lonetti Dblpagxedaf}; Antonino Sabetta {Antonino Sabetta Dblpafxeaib}
+SEMF - Service Evolution Management Framework | Martin Treiber {Martin Treiber Dblpgcxgh}; Hong‐Linh Truong {Hong‐Linh Truong Dblpeixgaji}; Schahram Dustdar {Schahram Dustdar Dblpdxsdustdar}
+BPEL Workflows Combining Standard OGC Web Services and Grid-enabled OGC Web Services | Tino Fleuren {Tino Fleuren Dblpgfxcdfb}; Paul Friedrich Müller {Paul Friedrich Müller Dblpmxpaulmullerd}
+Service Consolidation with End-to-End Response Time Constraints | Jonatha Anselmi {Jonatha Anselmi Dblpjixgajf}; E. Amaldi {E. Amaldi Dblpaixbfbb}; Paolo Cremonesi {Paolo Cremonesi Dblpadxdcdd}
+Iterative Service Orchestration based on Dependability Attributes | Joachim Götze {Joachim Götze Dblpcbxefga}; Jochen M. Müller; Paul Friedrich Müller {Paul Friedrich Müller Dblpmxpaulmullerd}
+A Data Propagation Infrastructure for PLM | Falk Brauer {Falk Brauer Dblpgfxbgif}; Daniel Barisic; Guido Stromberg {Guido Stromberg Dblpcixgihb}; Mario Neugebauer {Mario Neugebauer Dblpdexfajf}
+Vimoware - A Toolkit for Mobile Web Services and Collaborative Computing | Hong‐Linh Truong {Hong‐Linh Truong Dblpeixgaji}; Łukasz Juszczyk; Shariq Bashir {Shariq Bashir Dblpbbxddba}; Atif Manzoor {Atif Manzoor Dblpgexbhc}; Schahram Dustdar {Schahram Dustdar Dblpdxsdustdar}
+SAIL: A Sensor Abstraction and Integration Layer for Context Awareness | Michele Girolami {Michele Girolami Dblpfhxgbgf}; Stefano Lenzi {Stefano Lenzi Dblpiexbjje}; Francesco Furfari {Francesco Furfari Dblpjcxbigd}; Stefano Chessa {Stefano Chessa Dblphexfaai}
+A Software Framework for Hard Real-Time Distributed Embedded Systems | Christo Angelov {Christo Angelov Dblpdfxeedi}; Krzysztof Sierszecki {Krzysztof Sierszecki Dblpbdxghej}; Feng Zhou
+Formal Analysis of a Distributed Fault Tolerant Clock Synchronization Algorithm for Automotive Communication Systems | Bo Zhang {Bo Zhang Dblpdgxccfjybj}
+Distributed Embedded Real-Time Systems and Beyond: A Vision of Future Road Vehicle Management | Horst F. Wedde {Horst F. Wedde Dblpwxhorstwedde}; Sebastian Lehnhoff {Sebastian Lehnhoff Dblpddxefab}; Christian Rehtanz {Christian Rehtanz Dblpcjxfijh}; Olav Krause {Olav Krause Dblpcgxbfjf}
+A Meta-model for the Assessment of Non-Functional Requirement Size | Mohamad Kassab {Mohamad Kassab Dblpffxdjb}; Maya Daneva {Maya Daneva Dblpbhxdhgb}; Olga Ormandjieva {Olga Ormandjieva Dblpoxolgaormandjieva}
+Evaluation of the Effect of Functional Similarities on Development Effort | Ozden Ozcan Top {Özden Özcan Top Dblpibxggfa}; Seçkin Tunalılar {Seçkin Tunalılar Dblpehxchif}; Onur Demirörs {Onur Demirörs Dblpeixeedi}
+IFPUG-COSMIC Statistical Conversion | Juan José Cuadrado-Gallego {Juan Jose Cuadrado-Gallego Dblpcxjuanjosecuadradogallego}; Luigi Buglione {Luigi Buglione Dblpfjxde}; Ricardo J. Rejas‐Muslera; Fernando Machado-Píriz
+Comparing Software Cost Prediction Models by a Visualization Tool | Nikolaos Mittas {Nikolaos Mittas Dblphdxeeie}; Lefteris Angelis {Lefteris Angelis Dblpbgxehid}
+A Case Study Using Web Objects and COSMIC for Effort Estimation of Web Applications | Filomena Ferrucci {Filomena Ferrucci Dblpgixgfdg}; Carmine Gravino {Carmine Gravino Dblpgcxbghd}; Sergio Di Martino {Sergio Di Martino Dblpcjxccfj}
+A Proposed Method for Release Planning from Use Case-based Requirements Specification | Ákos Szőke
+Complementing Measurements and Real Options Concepts to Support Inter-iteration Decision-Making in Agile Projects | Zornitza Racheva {Zornitza Racheva Dblpaixdeif}; Maya Daneva {Maya Daneva Dblpbhxdhgb}; Luigi Buglione {Luigi Buglione Dblpfjxde}
+A Metamodeling Approach to Estimate Software Size from Requirements Specifications | Silvia Abrahão {Silvia Abrahão Dblpaxsilviamaraabrahao}; Emilio Insfrán {Emilio Insfran Dblpixemilioinsfran}
+Outlining a Model Integrating Risk Management and Agile Software Development | Jaana Nyfjord {Jaana Nyfjord Dblpicxccg}; Mira Kajko‐Mattsson
+VieCAR - Enabling Self-adaptive Collaboration Services | Daniel Schall {Daniel Schall Dblpbbxbbcd}; Christoph Mayr‐Dorn; Schahram Dustdar {Schahram Dustdar Dblpdxsdustdar}; Ignazio Dadduzio {Ignazio Dadduzio Dblphixfega}
+@keynote Keynote (SEAA 2008) | Antonia Bertolino {Antonia Bertolino Dblpadxdjbj}
+@panel Panel: SOA and Quality Assurance | Ivica Crnković {Ivica Crnkovic Dblpcxivicacrnkovic}; Kung-Kiu Lau {Kung-Kiu Lau Dblplxkungkiulau}; Raffaela Mirandola {Raffaela Mirandola Dblpiaxbjb}

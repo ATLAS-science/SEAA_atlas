@@ -1,0 +1,77 @@
+# SEAA 1999
+# source: https://dblp.org/db/conf/euromicro/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+#   + 2 items of the proceedings that dblp lacks, from OpenAlex/Crossref (read 2026-12-14); authors not in dblp are written by name only
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+# left out (a message of the chairs, front matter): Workshop Chair Introduction: Music Technology and Audio Processing
+The Law of Requisite Holism Systemic versus Reductionistic versus Complex Thinking | Matjaz Mulej {Matjaz Mulej Dblphixecjf}
+AEM: availability enhancing middleware-a prototype for enhancing the availability of software applications | Soufiane Noureddine {Soufiane Noureddine Dblpbaxcijb}; Axel Lehmann {Axel Lehmann Dblpbibxceibyc}; M. Lautenbacher
+Software inspections-theory, new approaches and an experiment | Gerhard Chroust {Gerhard Chroust Dblpcxgerhardchroust}; H. Lexen
+Radical User Interfaces for Real-Time Control | Andy Hunt {Andy Hunt Dblpjfxbhcf}; Ross Kirk {Ross Kirk Dblpghxegcd}
+Motion Curves in Music: The Statistical Analysis of Midi Data | M. Das {M. Das Dblpgfxehje}; David M. Howard {David M. Howard Dblpjhxghggyb}; Stephen L. Smith {Stephen L. Smith Dblpiaxgahiyc}
+Using Music Performance Software with Flexible Control Interfaces for Live Performance by Severely Disabled Musicians | Tim Anderson {Tim Anderson Dblpdbxjjjg}
+A New Music Technology System to Teach Music | A. Lassauniere {A. Lassauniere Dblpaaxghjg}; J. Marchant {J. Marchant Dblpcdxgghd}; A. Close {A. Close Dblpdfxchfe}; G. E. Tewkesbury {Giles Eric Tewkesbury Dblpegxddci}; David A. Sanders {David Adrian Sanders Dblpfexjfbj}
+Project Patron: Exploiting a Digital Library for the Performing Arts | Jon Maslin {Jon Maslin Dblpjgxdghi}; Elizabeth Josephine Lyon {Elizabeth Josephine Lyon Dblphaxecga}
+Distance Learning Support for Teaching Musical Temperament | Paul Edwin Garner {Paul Edwin Garner Dblpifxfjah}; David M. Howard {David M. Howard Dblpjhxghggyb}
+A Novel Efficient Algorithm for Music Transposition | Bob Lawlor {Bob Lawlor Dblpebxfffj}; Anthony D. Fagan {Anthony D. Fagan Dblpgexfffd}
+"Perfect" Audio Signal Processing using Finite Field Transforms | James A. S. Angus {James A. S. Angus Dblpeaxegba}
+A Framework for Audio Analysis based on Classification and Temporal Segmentation | George Tzanetakis {George Tzanetakis Dblptxgeorgetzanetakis}; Perry R. Cook {Perry R. Cook Dblpddxgjcj}
+A Parallel Processing System for Polyphonic Singing Synthesis | Ian S. Gibson {Ian S. Gibson Dblpfexfaej}; David M. Howard {David M. Howard Dblpjhxghggyb}; Andrew M. Tyrrell {Andrew M. Tyrrell Dblptxamtyrrell}
+The Chorus Effect Revisited: Experiments in Frequency-Domain Analysis and Simulation of Ensemble Sounds | Daniel Kahlin {Daniel Kahlin Dblpjfxccba}; Sten Ternström {Sten Ternström Dblpeixhcb}
+Digital Waveguide Modelling of Room Acoustics: Comparing Mesh Topologies | David M. Howard {David M. Howard Dblpjhxghggyb}
+Workshop Chair Introduction: Dependable Computing Systems | Julian M. Bass {Julian M. Bass Dblpjcxfgdd}
+A Software Library, A Control Backbone and User-Specified Recovery Strategies to Enhance the Dependability of Embedded Systems | Geert Deconinck {Geert Deconinck Dblpdxgeertdeconinck}; Vincenzo De Florio {Vincenzo De Florio Dblpefxbeje}; Rudy Lauwereins {Rudy Lauwereins Dblpffxfhgg}; Ronnie Belmans {Ronnie Belmans Dblphgxddbd}
+Error Recovery using Forced Validity Assisted by Executable Assertions for Error Detection: An Experimental Evaluation | Martin Hiller {Martin Hiller Dblpfjxehge}
+Adaptive Majority Voter: A Novel Voting Algorithm for Real-Time Fault-Tolerant Control Systems | Gholamreza Latif Shabgahi {Gholamreza Latif Shabgahi Dblphaxiibc}; Stuart Bennett {Stuart Bennett Dblpgfxejfi}
+The Komodo Project: Thread-based Event Handling Supported by a Multithreaded Java Microcontroller | Jochen Kreuzinger {Jochen Kreuzinger Dblpbdxgcaj}; R. Marston {R. Marston Dblpgaxeddf}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}; C. Krakowski {C. Krakowski Dblpdgxchdb}
+Computer Know Thy Self!: A Biological Way to Look at Fault-Tolerance | Andrew M. Tyrrell {Andrew M. Tyrrell Dblptxamtyrrell}
+Decomposition Technique for Integrated Dependability Evaluation of Hardware-Software Systems Using Stochastic Activity Networks | Yudi Purwantoro {Yudi Purwantoro Dblpihxefjf}; Stuart Bennett {Stuart Bennett Dblpgfxejfi}
+An Experimental Comparison of Software Diagnosis Methods | Maisaa Khalil {Maisaa Khalil Dblpefxbaaj}; Oum-El-Kheir Benkahla {Oum-El-Kheir Benkahla Dblpehxgech}; Chantal Robach {Chantal Robach Dblpbfxbcfb}
+A Design Tool for Dependable Video on Demand Applications | Luigi Romano {Luigi Romano Dblpfjxdagc}; Antonio Coronato {Antonio Coronato Dblpefxdhca}; Antonino Mazzeo {Antonino Mazzeo Dblpegxca}; Nicola Mazzocca {Nicola Mazzocca Dblpcexcjbg}
+Workshop Chair Introduction: Software Process and Product Improvement | Gerhard Ghroust {Gerhard Ghroust Dblpbbxggfe}
+What the Softward Industry Says about the Practices Modelled in Current Softward Process Models? | Yingxu Wang {Yingxu Wang Dblpwxyingxuwang}; Graham King {Graham King Dblpdcxedfe}; Hakan Wickberg {Hakan Wickberg Dblpgcxecah}; Alec Dorling {Alec Dorling Dblpbhxdafa}
+The Role of 'Culture' in Successful Software Process Improvement | Helen Sharp {Helen Sharp Dblpsxhelensharp}; Mark Woodman {Mark Woodman Dblpjaxfgjd}; Fiona Hovenden {Fiona Hovenden Dblpdhxeiia}; Hugh Robinson {Hugh Robinson Dblpebxdbij}
+An Experiment to Improve Cost Estimation and Project Tracking for Software and Systems Integration Projects | Brian W. Chatters {Brian W. Chatters Dblpffxfcbj}; Peter Henderson {Peter Henderson Dblphxpeterhenderson}; Chris Rostron {Chris Rostron Dblpgjxbfa}
+Experiences from the Pilot Operation and Commissioning Phase of a SCM Process Improvement Program | Minna Nättinen {Minna Nättinen Dblpgdxcfji}; Tua Rahikkala {Tua Rahikkala Dblpbexcecj}; Antti Välimäki {Antti Välimäki Dblpjixghie}
+PSEEs Modelling for Supporting and Improving Collaborative Joint Software Development Projects | Pierre Fernand Tiako {Pierre Fernand Tiako Dblpbgxbgjj}; Jean-Claude Derniame {Jean-Claude Derniame Dblpeixdjgc}
+A Tool for Testing Hypermedia Systems | Hareton K. N. Leung {Hareton K. N. Leung Dblplxharetonknleung}
+A Distributed Tool for Commitment Specification and Management | Ayça Tarhan {Ayça Tarhan Dblpdhxdejd}; Elif Demirörs {Elif Demirörs Dblpjaxgija}; Onur Demirörs {Onur Demirörs Dblpeixeedi}
+Design Patterns for Component-Oriented Software Development | Karl Rege {Karl Rege Dblpdgxge}
+Extendable Object Visualisation for Software Reengineering | Jörg R. Mühlbacher {Jörg R. Mühlbacher Dblpmxjorgrmuhlbacher}; Peter R. Dietmüller {Peter R. Dietmüller Dblpibxbcd}; Markus Jöbstl {Markus Jöbstl Dblpfcxgfce}
+Validation of Object Oriented Models using Animation | Ian Oliver {Ian Oliver Dblpjjxebaa}; Stuart Kent {Stuart Kent Dblpiixgehf}
+Requirements Change: A Dissection of Management Issues | W. Lam {W. Lam Dblphdxfgah}; V. Shankararaman {V. Shankararaman Dblphixbeda}
+Capturing, Negotiating, and Evolving System Requirements: Bridging WinWin and the UML | José Parets-Llorca {José Parets-Llorca Dblpcaxeiah}; Paul Grünbacher {Paul Grünbacher Dblpgxpgrunbacher}
+Processing Requirements by Software Configuration Management | Ivica Crnkovic {Ivica Crnkovic Dblpcxivicacrnkovic}; Peter J. Funk {Peter J. Funk Dblpfxpeterfunk}; Magnus Larsson {Magnus Larsson Dblpfexegcf}
+Experience in Comparative Process Assessment with Multi-Process-Models | Yingxu Wang {Yingxu Wang Dblpwxyingxuwang}; Alec Dorling {Alec Dorling Dblpbhxdafa}; Hakan Wickberg {Hakan Wickberg Dblpgcxecah}; Graham King {Graham King Dblpdcxedfe}
+A Lean Metric Acquisition and Presentation Environment for the Assessment of a Test Process Improvement Experiment | Philipp Jocham {Philipp Jocham Dblphaxdigh}; Christian Kreiner {Christian Kreiner Dblpehxeefc}
+Automating SCM Metric Data Collection and Analysis in Virtual Software Corporations | Jussi Ronkainen {Jussi Ronkainen Dblpjhxcjgd}; Tua Rahikkala {Tua Rahikkala Dblpbexcecj}; Rod Blackwood {Rod Blackwood Dblphfxbhge}
+Multi-Agent Environment for Software Quality Assurance, AUTOQ | Hareton K. N. Leung {Hareton K. N. Leung Dblplxharetonknleung}; Connie Poon {Connie Poon Dblphbxdjfg}
+Workshop Chair Introduction: Multimedia and Telecommunications | Frédéric Patricelli {Frédéric Patricelli Dblpchxdihg}
+Semi-Structured Data Extraction and Schema Knowledge Mining | Enhong Chen {Enhong Chen Dblpahxcfi}; Xufa Wang {Xufa Wang Dblpgixddjc}
+Hardwired Paeth Codec for Portable Network Graphics (PNG) | Edwin A. Hakkennes {Edwin A. Hakkennes Dblpiexcdgg}; Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}
+A Dictionary-Adaptive Speech Driven User Interface for a Distributed Multimedia Platform | Johannes Peltola {Johannes Peltola Dblpiexfebe}; Johan Plomp {Johan Plomp Dblpehxbahj}; Tapio Seppänen {Tapio Seppänen Dblpeixgacd}
+Design of Distributed System Protocols based on Standard FDL's | Perfecto Mariño {Perfecto Mariño Dblpmxpmarinoe}; Miguel Angel Domínguez {Miguel Angel Domínguez Dblpggxgjga}; Francisco Poza {Francisco Poza Dblpfgxciba}; Juan B. Nogueira {Juan B. Nogueira Dblphexhge}
+Carrying ATM Cells over Ethernet | Juan M. Arco {Juan M. Arco Dblpfgxdhed}; Agustín Martínez-Hellín {Agustín Martínez-Hellín Dblpcegxehee}; Bernardo Alarcos {Bernardo Alarcos Dblphbxdeah}; Antonio García {Antonio García Dblpaaxcbigyd}; Daniel Meziat {Daniel Meziat Dblpcixcaj}
+Dealing with Non-Determinism in Communications within Java Applications | Alessio Bechini {Alessio Bechini Dblpdgxegec}; Raffaele Lapadula {Raffaele Lapadula Dblpadxeghh}; Cosimo Antonio Prete {Cosimo Antonio Prete Dblphgxbdjj}
+Delay Performance Measurements in Multimedia Switching | Timo Hämäläinen {Timo Hämäläinen Dblphxtimohamalainenc}
+Reconfigurable Computing: An Innovative Solution for Multimedia and Telecommunication Networks Simulation | Juanjo Noguera {Juanjo Noguera Dblpcexgfac}; Rosa M. Badia {Rosa M. Badia Dblpiixjcj}; Jordi Domingo-Pascual {Jordi Domingo-Pascual Dblpjbxbaee}; Josep Solé-Pareta {Josep Solé-Pareta Dblpejxdhgh}
+Improved Hard Acknowledgement Deadline Protocol in Real-Time RPC | Han Namgoong {Han Namgoong Dblpcgxdghg}; Myung-Joon Kim {Myung-Joon Kim Dblphbxfajg}
+Combining Motion Estimation with Feature Extraction in MPEG Video Coders | Pierpaolo Baglietto {Pierpaolo Baglietto Dblpbxpbaglietto}; Arrigo L. Frisiani {Arrigo L. Frisiani Dblpcixecih}
+Neural Network based Textural Labeling of Images in Multimedia Applications | S. A. Karkanis {S. A. Karkanis Dblpkxsakarkanis}; George D. Magoulas {George D. Magoulas Dblpmxgeorgedmagoulas}; Maria Grigoriadou {Maria Grigoriadou Dblpifxbgbc}; Dimitris A. Karras {Dimitris A. Karras Dblpkxdimitrisakarras}
+Communicating Spatial Information via a Multimedia-Auditory Interface | Dimitrios I. Rigas {Dimitrios I. Rigas Dblprxdimitrisirigas}; D. Hopwood {D. Hopwood Dblpafxgigb}; Dave Memery {Dave Memery Dblpdbxehch}
+Balancing the Multimedia Mix in a Large Scale Distance Education Course | Mark Woodman {Mark Woodman Dblpjaxfgjd}; Josie Taylor {Josie Taylor Dblpejxcdgi}
+Results of an Elliptic-Curve-Approach for Use in Cryptosystems | Reinhard Rauscher {Reinhard Rauscher Dblpchxbbaf}; Frank Bohnsack {Frank Bohnsack Dblphhxdeej}
+Workshop Chair Introduction : Special Session on Network Computing | Djamshid Tavangarian {Djamshid Tavangarian Dblpdcxgfh}; Ferenc Vajda {Ferenc Vajda Dblpadxcihf}
+Parallel Computing using Java Mobile Agents | Christoforos Panayiotou {Christoforos Panayiotou Dblppxchristoforospanayiotou}; George Samaras {George Samaras Dblpsxgeorgesamaras}; Evaggelia Pitoura {Evaggelia Pitoura Dblppxepitoura}; Paraskevas Evripidou {Paraskevas Evripidou Dblpggxdihd}
+PVM Parameter Tuning to Improve Communication in Distributed Applications | Maurizio Giordano {Maurizio Giordano Dblphgxgceg}; Mario Mango Furnari {Mario Mango Furnari Dblpahxeaib}; Francesco Vitobello {Francesco Vitobello Dblpiaxgiad}
+A Distributed Algorithm for k-way Graph Partitioning | Sandeep Koranne {Sandeep Koranne Dblpibxgbij}
+JFS: A Secure Distributed File System for Network Computers | Marcus O'Connell {Marcus O'Connell Dblpggxfhej}; Paddy Nixon {Paddy Nixon Dblpnxpaddynixon}
+Implementing Multiparty Interactions on a Network Computer | Rafael Corchuelo {Rafael Corchuelo Dblphdxdhhg}; David Ruiz {David Ruiz Dblpdgxfjbh}; Miguel Toro {Miguel Toro Dblpgbxdffg}; Antonio Ruiz Cortés {Antonio Ruiz Cortés Dblpcxantonioruizcortes}
+Locust - A Brokerage System for Accessing Idle Ressources for Web-Computing | Michael May {Michael May Dblpcdxgdaeyd}
+@invited The Future of Networking | Maurizio Decina {Maurizio Decina Dblpgcxbihd}
+@invited Two Heads Are Better Than One: Using Diversity to Make Software Dependable | Bev Littlewood {Bev Littlewood Dblpcaxfff}
+@invited The Role of the Improvement Manager. Critical Factors Affecting the Development of an Improvement Strategy: Leadership, Organization, Key-Process or Business Results? | GianAntonio Magnani {GianAntonio Magnani Dblpbgxbijg}
+@invited Music Technology and Audio Processing: Rall. or Accel. into the Millennium? | J. Sundberg {J. Sundberg Dblpdhxfddi}
+@invited Industrial Experience Report | G. Turnbull {G. Turnbull Dblpbhxchee}

@@ -1,0 +1,63 @@
+# SEAA 2001
+# source: https://dblp.org/db/conf/euromicro/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 2 records with no authors.
+# left out (a message of the chairs, front matter): Introduction: Workshop on Software Process and Product Improvement
+@keynote Software Reliability Engineering -- Risks, Challenges and Chances for Product and Process Improvement | Fevzi Belli {Fevzi Belli Dblphexedcb}
+@keynote New Horizons in User Experience Design for the New Computing | Daniel M. Russell {Daniel M. Russell Dblpiaxdeij}
+A Strategy for Managing Risk in Component-Based Software Development | Gerald Kotonya {Gerald Kotonya Dblpcjxcjgj}; Awais Rashid {Awais Rashid Dblpcgxddda}
+On Systematic Design of Protectors for Employing OTS Items | Peter T. Popov {Peter T. Popov Dblpijxibb}; Lorenzo Strigini {Lorenzo Strigini Dblpbjxgdhf}; Steve Riddle {Steve Riddle Dblpcgxeahf}; Alexander B. Romanovsky {Alexander B. Romanovsky Dblprxalexanderbromanovsky}
+Trading for COTS Components in Open Environments | Luis Iribarne {Luis Iribarne Dblpdfxcfca}; José M. Troya {José M. Troya Dblptxjosemtroya}; Antonio Vallecillo {Antonio Vallecillo Dblpjexbdfb}
+On the Implementation of OOD Frameworks in COM | Shui Ming Ho {Shui Ming Ho Dblpaexccga}; Kung-Kiu Lau {Kung-Kiu Lau Dblplxkungkiulau}
+Ensembles: Abstractions for a New Class of Design Problem | Kurt C. Wallnau {Kurt C. Wallnau Dblpjgxccah}; Judith A. Stafford {Judith A. Stafford Dblpsxjudithastafford}
+K-BACEE: Knowledge-Based Automated Component Ensemble Evaluation | Robert C. Seacord {Robert C. Seacord Dblpigxbajii}; David A. Mundie {David A. Mundie Dblpgcxefhc}; Somjai Boonsiri {Somjai Boonsiri Dblpgexhad}
+Components @ Work: Component Technology for Embedded Systems | Peter O. Müller {Peter O. Müller Dblpbexfafi}; Christian Stich {Christian Stich Dblpfexbibg}; Christian Zeidler {Christian Zeidler Dblpfhxdeac}
+GEODAS: An Industrial Experience with Component Frameworks for Data Acquisition and Analysis Systems | J. Serrano {J. Serrano Dblpgexebca}; D. Ravier {D. Ravier Dblpdaxdgag}; J. Fraga {J. Fraga Dblpicxdgjd}; Vicente Orjales {Vicente Orjales Dblphaxcaje}; Anastasio Molano {Anastasio Molano Dblpgfxcbjf}
+Developing Component-Based Software for Real-Time Systems | Janusz Zalewski {Janusz Zalewski Dblpjdxgdcj}
+An Architecture Line Structure for Command and Control Software | Tuomas Ihme {Tuomas Ihme Dblpdexhij}
+Improving Software Development Practices through Components | Andrea Valerio {Andrea Valerio Dblpijxcdhe}; Guido Cardino {Guido Cardino Dblpdjxcifi}; Vincenzo Di Leo {Vincenzo Di Leo Dblpgexggje}
+Helping Various Stakeholders to Understand a Very Large Component-Based Software | Rémy Sanlaville {Rémy Sanlaville Dblpjdxbgca}; Jean-Marie Favre {Jean-Marie Favre Dblpfxjeanmariefavre}; Yves Ledru {Yves Ledru Dblplxyvesledru}
+On Quality Attribute Based Software Engineering | Otto Preiss {Otto Preiss Dblpgbxeahf}; Jason Wong {Jason Wong Dblpjfxbjhi}; Alain Wegmann {Alain Wegmann Dblpwxawegmann}
+Designing and Building Software Federations | Jacky Estublier {Jacky Estublier Dblpiaxeejj}; Hervé Verjus {Hervé Verjus Dblpeaxbgfd}; Pierre-Yves Cunin {Pierre-Yves Cunin Dblpgbxefhb}
+Object Oriented Metrics Useful in the Prediction of Class Testing Complexity | Ilona Bluemke {Ilona Bluemke Dblpgfxgcia}
+Original Software Component Manufacturing: Survey of the State-of-the-Practice | Veikko Seppänen {Veikko Seppänen Dblpjexehhf}; Nina Helander {Nina Helander Dblpbdxij}; Eila Niemelä {Eila Niemelä Dblpgdxhdfd}; Seija Komi-Sirviö {Seija Komi-Sirviö Dblpecxfecc}
+Flexible Components with Frame Technology: A Case Study | Stanislaw Jarzabek {Stanislaw Jarzabek Dblpjxstanjarzabek}
+INTEGRAL Mission Control System (IMCS): Technology and Integrated Solutions for Supporting a Complex Scientific Mission | Gianpiero Di Girolamo {Gianpiero Di Girolamo Dblpifxcced}; Paolo Maldari {Paolo Maldari Dblpjixddje}; Francesco Croce {Francesco Croce Dblpfcxecii}; Michela Alberti {Michela Alberti Dblpijxcejg}
+Software Reliability Analysis in Designing Data Base Oriented Applications | Janusz Sosnowski {Janusz Sosnowski Dblpaixccea}; Jan Sabak {Jan Sabak Dblpabxccei}
+Reliability Analysis in N-Version Programming with Dependent Failures | Mustafa Ege {Mustafa Ege Dblpaexbhf}; M. Akif Eyler {M. Akif Eyler Dblpihxeede}; M. Ümit Karakas {M. Ümit Karakas Dblpedxgjjj}
+An Evolutionary and Adaptive Approach for n-Version Programming | Karl-Erwin Großpietsch {Karl-Erwin Großpietsch Dblpibxgjid}; Alexander B. Romanovsky {Alexander B. Romanovsky Dblprxalexanderbromanovsky}
+A New Approach for Increasing Efficiency and Flexibility of Distributed Applications | Bartosz Krysztop {Bartosz Krysztop Dblpgjxhch}; Henryk Krawczyk {Henryk Krawczyk Dblpeexcedc}
+Modeling and Analysis of Redundancy Management in Distributed Object-Oriented Systems by Using UML Statecharts | Gábor Huszerl {Gábor Huszerl Dblpaaxfgie}; István Majzik {István Majzik Dblpeaxcabd}
+Cost Estimation Driven Software Development Process | Orsolya Dobán {Orsolya Dobán Dblphgxfbge}; András Pataricza {András Pataricza Dblpbjxgccb}
+A Benchmark-Based Adaptable Software Process Model | Yingxu Wang {Yingxu Wang Dblpwxyingxuwang}; Hareton K. N. Leung {Hareton K. N. Leung Dblplxharetonknleung}
+Application of Poor Quality Indicator Model in an Emergent Software Organization | Onur Demirörs {Onur Demirörs Dblpeixeedi}; A. Selçuk Güceglioglu {A. Selçuk Güceglioglu Dblphfxegbc}
+Toward Maturity Model for eXtreme Programming | Jerzy R. Nawrocki {Jerzy R. Nawrocki Dblpnxjrnawrocki}; Bartosz Walter {Bartosz Walter Dblpjexfcfi}; Adam Wojciechowski {Adam Wojciechowski Dblpfexdecj}
+Decision and Risk Analysis for Process Evolution | Sami Beydeda {Sami Beydeda Dblpffxbfab}; Volker Gruhn {Volker Gruhn Dblpgxvolkergruhn}
+Using Reading Techniques to Focus Inspection Performance | Michael Halling {Michael Halling Dblpiexebi}; Stefan Biffl {Stefan Biffl Dblpbxstefanbiffl}; Thomas Grechenig {Thomas Grechenig Dblpcfxehcg}; Monika Köhle {Monika Köhle Dblpgdxdddj}
+Case Study: Formal Specification and Verification of Railway Interlocking System | Tomas Hlavaty {Tomas Hlavaty Dblpbjxbgb}; Libor Preucil {Libor Preucil Dblpddxehed}; Petr Stepan {Petr Stepan Dblpbaxegbg}
+A Debugger RTOS for Embedded Systems | Tankut Akgul {Tankut Akgul Dblpchxdaae}; Pramote Kuacharoen {Pramote Kuacharoen Dblpcixfjj}; Vincent John Mooney III {Vincent John Mooney III Dblpmxvincentjohnmooneyiii}; Vijay K. Madisetti {Vijay K. Madisetti Dblpdexdgdj}
+SEPAM -- CMM Implementation for Developing Telecommunications Systems | Marjeta Frey-Pucko {Marjeta Frey-Pucko Dblpiixjhg}; Roman Novak {Roman Novak Dblpbdxcehg}; Gorazd Kandus {Gorazd Kandus Dblpgcxeiag}
+Best Practice Approaches in Know-How and Technology Transfer Methods for Manufacturing SMEs | Wilfried Enzenhofer {Wilfried Enzenhofer Dblpgcxdbig}; Gerhard Chroust {Gerhard Chroust Dblpcxgerhardchroust}
+Improving the Technical Quality of a Universal Motor Using an Evolutionary Approach | Barbara Korousic-Seljak {Barbara Korousic-Seljak Dblpdjxgfje}; Gregor Papa {Gregor Papa Dblpijxhfi}; Boris Benedicic {Boris Benedicic Dblpjcxeehd}; Tomaz Kmecl {Tomaz Kmecl Dblpbaxghfg}
+Beyond Audio and Video: Multimedia Networking Support for Distributed, Immersive Virtual Environments | Kevin Jeffay {Kevin Jeffay Dblpjxkevinjeffay}; Thomas Hudson {Thomas Hudson Dblpadxceif}; Mark Parris {Mark Parris Dblpjhxbbfd}
+Computer-Vision-Based Human-Computer Interaction with a Back Projection Wall Using Arm Gestures | Christian Leubner {Christian Leubner Dblphhxgh}; Christian Brockmann {Christian Brockmann Dblpdaxbeaayb}; Heinrich Müller {Heinrich Müller Dblpmxheinrichmuller}
+Universal WWW Access for Heterogeneous Client Devices | Chung-Ming Huang {Chung-Ming Huang Dblpdaxefag}; Yu-Chang Chao {Yu-Chang Chao Dblpgfxdhei}
+Evaluation of a Zero-Copy Protocol Implementation | Karl-André Skevik {Karl-André Skevik Dblpeaxbihb}; Thomas Plagemann {Thomas Plagemann Dblppxtplagemann}; Vera Goebel {Vera Goebel Dblpgxveragoebel}; Pål Halvorsen {Pål Halvorsen Dblpfgxeiac}
+Delivering the Correct Multimedia in a Standards Dominated Environment | R. M. Newman {R. M. Newman Dblpnxrmnewman}
+An MBone-Based On-Demand System for Cooperative Off-line Learning | Giancarlo Fortino {Giancarlo Fortino Dblpfxgiancarlofortino}; Libero Nigro {Libero Nigro Dblpifxffgh}; Francesco Pupo {Francesco Pupo Dblpbdxbega}
+A Framework for Group Integrity Management in Multimedia Multicasting | Andreas Meissner {Andreas Meissner Dblpggxggda}; Lars C. Wolf {Lars C. Wolf Dblpwxlarscwolf}; Wolfgang Schönfeld {Wolfgang Schönfeld Dblpffxdjd}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+An Optimal Method for Allocating Buffer and Bandwidth for MPEG Traffic in a Network Node | Enrique Hernández-Orallo {Enrique Hernández-Orallo Dblpcexgcea}; Joan Vila i Carbó {Joan Vila i Carbó Dblpdjxbfah}
+The Multicall Service to Support Multimedia Services in the UMTS Networks | Pekka Ruuska {Pekka Ruuska Dblpjixfjgf}; Tapio Frantti {Tapio Frantti Dblpgdxhacc}
+Automatic TV Program Genre Classification Based on Audio Patterns | Radu S. Jasinschi {Radu S. Jasinschi Dblpdgxgcgh}; Jennifer Louie {Jennifer Louie Dblpcjxdabj}
+METID's E-Learning Portal | Ignazio Locatelli {Ignazio Locatelli Dblpbjxebjg}; Rosanna Guida {Rosanna Guida Dblpfixdcgi}; Alberto Colorni {Alberto Colorni Dblpefxfeac}; Ada Giannatelli {Ada Giannatelli Dblpabxdjif}
+Experiments Using Speech, Non-Speech Sound and Stereophony as Communication Metaphors in Information Systems | Dimitris I. Rigas {Dimitrios I. Rigas Dblprxdimitrisirigas}; Dave Memery {Dave Memery Dblpdbxehch}; Hongnian Yu {Hongnian Yu Dblpgfxgehc}
+Efficient Large-Scale Multichannel Audio Coding | Frode Eika Sandnes {Frode Eika Sandnes Dblpsxfrodeeikasandnes}
+VLSI Implementation of Fractal Image Compression Processor for Moving Pictures | Hideki Yamauchi {Hideki Yamauchi Dblpghxdifg}; Yoshinori Takeuchi {Yoshinori Takeuchi Dblpcdxbce}; Masaharu Imai {Masaharu Imai Dblpffxdbec}
+Implementation of Convolution Operation on General Purpose Processors | Ernest Jamro {Ernest Jamro Dblpgixeich}; Kazimierz Wiatr {Kazimierz Wiatr Dblpbexbjea}
+Topological Zoo: Mathematical Visualization in Virtual Environment | Martin Göbel {Martin Göbel Dblphhxgfff}; Igor N. Nikitin {Igor N. Nikitin Dblpdfxdhia}; Stanislav V. Klimenko {Stanislav V. Klimenko Dblpbjxdde}; Lialia Nikitina {Lialia Nikitina Dblpadxbfea}
+XEDU, A Framework for Developing XML-Based Didactic Resources | Félix Buendía {Félix Buendía Dblpbxfelixbuendia}; Julio Sahuquillo {Julio Sahuquillo Dblpfjxggej}; José-Vicente Benlloch {José-Vicente Benlloch Dblpahxhefc}; José A. Gil {José A. Gil Dblpgcxdifa}; M. Agustí {M. Agustí Dblpgcxefee}; Paloma Díaz {Paloma Díaz Dblpjaxgagh}
+Communities of Professionals: An Innovative Experience in a Distance Learning Perspective | Stefano Micelli {Stefano Micelli Dblpiixdbic}; Marco Bettiol {Marco Bettiol Dblpagxcjig}
+WEB-Based Cooperation with BSCW: A Case Study | Konrad Klöckner {Konrad Klöckner Dblpecxfcbe}
+Self-Designing User Interfaces | Frode Eika Sandnes {Frode Eika Sandnes Dblpsxfrodeeikasandnes}
