@@ -21,10 +21,11 @@ intro: >-
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
   Not complete yet: the papers of EUROMICRO 1975-1993 and 1995 (printed books and journal issues, in no open
-  database yet), sessions and session chairs, and the joint events of DSD and SEAA (work-in-progress session,
-  workshops). The papers of EUROMICRO 1994, the short papers of EUROMICRO 1997 and SEAA 2008 are not in dblp:
-  they come from the OpenAlex records of their proceedings. In 1998-2000 the digital design part of the
-  EUROMICRO Conference (volume 1 of the proceedings) is in the DSD atlas.
+  database yet), sessions and session chairs, and the workshops held with DSD and SEAA. The papers of
+  EUROMICRO 1994, the short papers of EUROMICRO 1997 and SEAA 2008 are not in dblp: they come from the
+  OpenAlex records of their proceedings. In 1998-2000 the digital design part of the EUROMICRO Conference
+  (volume 1 of the proceedings) is in the DSD atlas. The joint Work in Progress session of DSD and SEAA has
+  an atlas of its own: https://zebozebo702.github.io/DSD_atlas/wip/
 talks_note: >-
   The keynotes and invited talks printed in the proceedings are shown with a label and counted apart from
   the papers; turn them off with the box “talks, panels and session chairs”. Session chairs will come later.
