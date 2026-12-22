@@ -4,8 +4,8 @@ id: seaa                       # short id, lower case; ids of papers start with 
 short: SEAA
 name: Euromicro Conference on Software Engineering and Advanced Applications
 edition_word: conference       # "workshop" or "symposium" or "conference"
-repo: https://github.com/ZeboZebo702/SEAA_atlas
-site: https://zebozebo702.github.io/SEAA_atlas/
+repo: https://github.com/ATLAS-science/SEAA_atlas
+site: https://atlas-science.github.io/SEAA_atlas/
 intro: >-
   Every circle is a person who wrote at least one paper at SEAA (the Euromicro Conference on Software
   Engineering and Advanced Applications) or at the general EUROMICRO Conference it grew out of. EUROMICRO
@@ -25,7 +25,7 @@ gaps: >-
   EUROMICRO 1994, the short papers of EUROMICRO 1997 and SEAA 2008 are not in dblp: they come from the
   OpenAlex records of their proceedings. In 1998-2000 the digital design part of the EUROMICRO Conference
   (volume 1 of the proceedings) is in the DSD atlas. The joint Work in Progress session of DSD and SEAA has
-  an atlas of its own: https://zebozebo702.github.io/DSD_atlas/wip/
+  an atlas of its own: https://atlas-science.github.io/DSD_atlas/wip/
 talks_note: >-
   The keynotes and invited talks printed in the proceedings are shown with a label and counted apart from
   the papers; turn them off with the box “talks, panels and session chairs”. Session chairs will come later.

@@ -1,13 +1,13 @@
 # SEAA Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/SEAA_atlas/**
+**Open the atlas: https://atlas-science.github.io/SEAA_atlas/**
 
 A map of the people of **SEAA (the Euromicro Conference on Software Engineering and Advanced Applications)**
 and of the general **EUROMICRO Conference** it grew out of. EUROMICRO met every year since 1975 on
 microprocessors, computer architecture and software; since 2005 the conference is called SEAA and is about
 software engineering. SEAA counts its editions on from EUROMICRO (EUROMICRO 1975 = 1st, SEAA 2026 = 52nd).
 Since 2002 it is held together with **DSD**, the Euromicro conference on digital system design (same place,
-same days); DSD has its own atlas: https://github.com/ZeboZebo702/DSD_atlas.
+same days); DSD has its own atlas: https://github.com/ATLAS-science/DSD_atlas.
 
 - Every circle is a person who wrote a paper at SEAA or EUROMICRO.
 - A line joins two people who wrote a paper together. A thicker line means more joint papers.
@@ -64,14 +64,14 @@ so that every user of dblp gets the fix.
 
 The **Work in Progress (WiP) session** that DSD and SEAA hold together (short talks and posters on research
 that has not reached its final results yet, published in a separate WiP volume, since 2023 in the WiPiEC
-Journal) has an atlas of its own, kept with the DSD atlas: **https://zebozebo702.github.io/DSD_atlas/wip/**
-(data in https://github.com/ZeboZebo702/DSD_atlas/tree/main/wip/data). In the combined atlas of all
+Journal) has an atlas of its own, kept with the DSD atlas: **https://atlas-science.github.io/DSD_atlas/wip/**
+(data in https://github.com/ATLAS-science/DSD_atlas/tree/main/wip/data). In the combined atlas of all
 conferences its galaxy lies between the DSD and the SEAA galaxies.
 
 ## One of several conference atlases
 
 This atlas is built with the same tools and the same data format as the other conference atlases
-(for example the [IWLS Authors Atlas](https://github.com/ZeboZebo702/IWLS_ATLAS)). Every build also writes
+(for example the [IWLS Authors Atlas](https://github.com/ATLAS-science/IWLS_ATLAS)). Every build also writes
 [`docs/exchange.json`](docs/exchange.json) in the shared format described in
 [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that a combined atlas can follow one person
 across conferences.
